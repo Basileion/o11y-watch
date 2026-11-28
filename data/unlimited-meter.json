@@ -1,0 +1,81 @@
+{
+ "checked": "2026-11-28",
+ "dataset": "data/vendors.json: 73 vendors, rows last checked 2026-11-07",
+ "method": "Vendor rows whose free_tier, pricing_model or change text says unlimited or no limits. Excluded: Last9 and Splunk (their rows say they list no free limits, which states nothing) and UptimeRobot (the word is about commercial-use terms). 8 of 73 remain. Each row was re-read on the vendor's own page on 2026-11-28 and the quotes are verbatim.",
+ "rows": [
+  {
+   "id": "logrocket",
+   "vendor": "LogRocket",
+   "url": "https://logrocket.com/pricing",
+   "unlimited": "analytics events, error events, logs",
+   "unlimited_quote": "Analytics, logs, and errors are always unlimited",
+   "billed": "sessions captured",
+   "kind": "saas"
+  },
+  {
+   "id": "newrelic",
+   "vendor": "New Relic",
+   "url": "https://newrelic.com/pricing",
+   "unlimited": "basic users, hosts",
+   "unlimited_quote": "Unlimited free basic users",
+   "unlimited_quote2": "unlimited hosts at no additional cost",
+   "billed": "GB ingested + full platform users",
+   "kind": "saas"
+  },
+  {
+   "id": "uptrace",
+   "vendor": "Uptrace",
+   "url": "https://uptrace.dev/pricing",
+   "unlimited": "users, services, hosts",
+   "unlimited_quote": "Unlimited users, services, and hosts",
+   "billed": "GB ingested",
+   "kind": "saas"
+  },
+  {
+   "id": "glitchtip",
+   "vendor": "GlitchTip",
+   "url": "https://glitchtip.com/pricing",
+   "unlimited": "projects, team members",
+   "unlimited_quote": "Unlimited projects",
+   "billed": "events per month",
+   "kind": "saas",
+   "unlimited_quote2": "Unlimited team members"
+  },
+  {
+   "id": "honeybadger",
+   "vendor": "Honeybadger",
+   "url": "https://www.honeybadger.io/plans/",
+   "unlimited": "projects (users on paid tiers)",
+   "unlimited_quote": "Unlimited Projects",
+   "billed": "errors per month",
+   "kind": "saas"
+  },
+  {
+   "id": "graylog",
+   "vendor": "Graylog Open",
+   "url": "https://graylog.org/pricing/",
+   "unlimited": "log volume (self-hosted)",
+   "unlimited_quote": "No volume restrictions",
+   "billed": "your own servers",
+   "kind": "selfhost"
+  },
+  {
+   "id": "bugsink",
+   "vendor": "Bugsink self-hosted",
+   "url": "https://www.bugsink.com/",
+   "unlimited": "users, events (self-hosted)",
+   "unlimited_quote": "self-host on your own servers and handle millions of events with no per-event billing",
+   "billed": "your own servers",
+   "kind": "selfhost"
+  },
+  {
+   "id": "dash0",
+   "vendor": "Dash0",
+   "url": "https://www.dash0.com/pricing",
+   "unlimited": "trial usage",
+   "unlimited_quote": "Dash0 offers a 14-day unlimited free trial with no credit card required",
+   "billed": "14-day clock",
+   "kind": "trial"
+  }
+ ]
+}

@@ -2,6 +2,7 @@
 // Only cites fields from vendors.json / changes.json — never invents numbers.
 import {parsePrice,compareLower,UNIT_LABEL} from './units.inc.mjs';
 import aiMetersGuide from './ai-meters.inc.mjs';
+import unlimitedGuide from './unlimited-meter.inc.mjs';
 import autoscalingGuide from './autoscaling.inc.mjs';
 import workedExampleGuide from './worked-example.inc.mjs';
 import renewalGuide from './renewal.inc.mjs';
@@ -611,6 +612,9 @@ ${cite(`${v.name} cost calculator context as of ${v.checked}`)}
 // ---- AI / agent observability meters guide (RT-20261031-119): rates from data/ai-meters.json, guarded in build.mjs
 {const AIM=JSON.parse(fs.readFileSync(path.join(out,'..','data','ai-meters.json'),'utf8'));
  aiMetersGuide({D:AIM,P,BASE,SITE,esc,crumbs,crumbLd,ORG,auditCta,cta,cite,related,hubLinks});}
+// ---- 2026-11-28: "Unlimited is never the meter" data guide (rows + verbatim quotes in data/unlimited-meter.json)
+{const UM=JSON.parse(fs.readFileSync(path.join(out,'..','data','unlimited-meter.json'),'utf8'));
+ unlimitedGuide({D:UM,V,P,BASE,SITE,esc,crumbs,crumbLd,ORG,cta,cite,related,hubLinks});}
 // ---- Datadog autoscaling / 99th-percentile host billing guide (RT-20261031-121): rates from data/audit-rates.json, guarded in build.mjs
 {const RJA=JSON.parse(fs.readFileSync(path.join(out,'..','data','audit-rates.json'),'utf8'));
  autoscalingGuide({RJ:RJA,P,BASE,SITE,esc,crumbs,crumbLd,ORG,auditCta,cta,cite,related,hubLinks});
