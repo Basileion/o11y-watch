@@ -320,9 +320,12 @@ if(INDEXNOW_KEY)W(INDEXNOW_KEY+'.txt',INDEXNOW_KEY);
 const LASTMOD=[LAST,...changes.map(c=>c.date)].filter(Boolean).sort().at(-1);
 // Per-record lastmod (RT-20261107-24): vendor pages = that vendor's checked date; category = newest checked in it; change log/feed = newest change.
 const CHG_LAST=changes.map(c=>c.date).sort().at(-1);
+const UM_CHECKED=JSON.parse(fs.readFileSync(path.join(root,'data/unlimited-meter.json'),'utf8')).checked;
 const lastmodOf=f=>{let m=f.match(/^vendors\/([^/]+)\.html$/);if(m){const v=V.find(x=>x.id===m[1]);if(v&&v.checked)return v.checked}
  m=f.match(/^category\/([^/]+)\.html$/);if(m&&C[m[1]])return C[m[1]].vs.map(v=>v.checked).filter(Boolean).sort().at(-1)||LAST;
- if(f==='changes.html')return CHG_LAST||LASTMOD;return LASTMOD};
+ if(f==='changes.html')return CHG_LAST||LASTMOD;
+ if(f==='guides/unlimited-is-never-the-meter.html'&&UM_CHECKED)return UM_CHECKED;
+ return LASTMOD};
 W('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${files.map(f=>`<url><loc>${BASE}/${cleanPath(f)}</loc><lastmod>${lastmodOf(f)}</lastmod></url>`).join('')}</urlset>`);
 // Freshness guard (RT-20261107-24): the homepage date claim, Dataset dateModified, sitemap lastmods and audit-rates dataset_checked must all be derived from per-record checked dates.
 {const bad=[];const vj=JSON.parse(fs.readFileSync(path.join(root,'data/vendors.json'),'utf8'));const d=vj.map(v=>v.checked).filter(Boolean).sort();const mx=d.at(-1),mn=d[0],n=d.filter(x=>x===mx).length;
@@ -332,7 +335,7 @@ if(!m)bad.push('home freshness span #fresh missing');else if(m[1]!==exp)bad.push
 if(/last checked \d{4}-\d{2}-\d{2}/i.test(home))bad.push('home has a blanket "last checked YYYY-MM-DD" claim');
 const dm=[...home.matchAll(/"@type":"Dataset"[\s\S]*?"dateModified":"([^"]+)"/g)].map(x=>x[1]);if(dm.length!==1||dm[0]!==mx)bad.push(`Dataset dateModified ${dm.join(',')||'missing'} != max(checked) ${mx}`);
 const sm=fs.readFileSync(path.join(out,'sitemap.xml'),'utf8');for(const v of vj){const r=new RegExp('<loc>'+RXE(BASE)+'/vendors/'+RXE(v.id)+'</loc><lastmod>([^<]+)</lastmod>');const x=sm.match(r);if(!x)bad.push('sitemap missing vendors/'+v.id);else if(x[1]!==v.checked)bad.push(`sitemap vendors/${v.id} lastmod ${x[1]} != checked ${v.checked}`)}
-for(const x of sm.matchAll(/<lastmod>([^<]+)<\/lastmod>/g))if(x[1]>[mx,...changes.map(c=>c.date)].sort().at(-1))bad.push('sitemap lastmod in the future of data: '+x[1]);
+for(const x of sm.matchAll(/<lastmod>([^<]+)<\/lastmod>/g))if(x[1]>[mx,...changes.map(c=>c.date),UM_CHECKED].filter(Boolean).sort().at(-1))bad.push('sitemap lastmod in the future of data: '+x[1]);
 const ar=JSON.parse(fs.readFileSync(path.join(root,'data/audit-rates.json'),'utf8'));const ad=Object.values(ar.vendors).map(a=>a.checked).filter(Boolean).sort().at(-1);if(ar.dataset_checked!==ad)bad.push(`audit-rates dataset_checked ${ar.dataset_checked} != max(vendor checked) ${ad}`);
 for(const [k,a] of Object.entries(ar.vendors)){const v=vj.find(x=>x.id===k);if(v&&a.checked>v.checked)bad.push(`audit-rates ${k} checked ${a.checked} newer than vendors.json ${v.checked}`)}
 if(bad.length){console.error('Freshness guard failed:\n'+bad.join('\n'));process.exit(1)}console.log('freshness guard:',exp,'| dateModified',mx,'| sitemap per-record lastmod OK')}
