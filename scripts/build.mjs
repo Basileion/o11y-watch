@@ -199,7 +199,9 @@ ${cta('Directory changes weekly','Free tiers move. Get each change with its sour
 <script>const tb=document.getElementById('tb'),R=[...tb.rows],q=document.getElementById('q'),ca=document.getElementById('cat'),fr=document.getElementById('fr'),cnt=document.getElementById('cnt');let sk='n',sd=1;
 const us=new URLSearchParams(location.search);if(us.get('cat'))ca.value=us.get('cat');
 function f(){const s=q.value.toLowerCase().trim();let n=0;R.sort((a,b)=>sd*(a.dataset[sk]||'~').localeCompare(b.dataset[sk]||'~')).forEach(r=>{const ok=(!s||r.dataset.s.includes(s))&&(!ca.value||r.dataset.c===ca.value)&&(!fr.value||r.dataset.f===fr.value);r.hidden=!ok;n+=ok;tb.appendChild(r)});cnt.textContent=n+' of '+R.length+' vendors'}
-[q,ca,fr].forEach(e=>e.addEventListener('input',f));document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{sd=sk===th.dataset.k?-sd:1;sk=th.dataset.k;f()});f();</script>`,'',null,`<div style="grid-column:1/-1"><a href="https://findly.tools" target="_blank" rel="noopener"><img src="https://findly.tools/badges/findly-tools-badge-dark.svg" alt="Featured on Findly.tools" height="40" loading="lazy"></a></div>`);
+[q,ca,fr].forEach(e=>e.addEventListener('input',f));document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{sd=sk===th.dataset.k?-sd:1;sk=th.dataset.k;f()});f();</script>`,'',null,`<div style="grid-column:1/-1"><a href="https://findly.tools/o11y-watch?utm_source=o11y-watch" target="_blank" rel="noopener noreferrer">
+  <img src="https://findly.tools/badges/findly-tools-badge-dark.svg" alt="Featured on Findly.tools" width="175" height="55" />
+</a></div>`);
 // Vendor pages
 for(const v of V){const alts=C[v.cat].vs.filter(x=>x.id!==v.id).sort((a,b)=>(a.free==='yes'?0:a.free==='no'?1:2)-(b.free==='yes'?0:b.free==='no'?1:2)).slice(0,6);
 P(`vendors/${v.id}.html`,`${v.name} free tier & pricing — ${SITE}`,v.verified?`${v.name}: ${v.free_tier}`:`${v.name} pricing: free tier not yet verified by ${SITE}.`,`
