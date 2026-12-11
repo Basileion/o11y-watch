@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-11",
+    "vendor": "ilert",
+    "type": "correction",
+    "summary": "O11y Watch correction: our ilert entry listed the entry paid price as $49/user/mo (billed annually, “starts from”), which is ilert’s Enterprise price. On ilert.com/pricing (re-read 2026-12-11) the entry paid plan is Pro at 19$ per user per month, min. 3 users; Scale is 39$ per user per month, min. 3 users; Enterprise “starts from 49$ per user per month (billed annually)”. The Free plan is “up to 5 users”, limited to 1 free plan per company.",
+    "source": "https://www.ilert.com/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "vendor": "SolarWinds Incident Response (formerly Squadcast)",
+    "type": "source moved",
+    "summary": "squadcast.com/pricing now serves “SolarWinds Incident Response Pricing”: Pro “Starts at: $15 per user/month, billed annually”, Premium “Starts at: $24 per user/month, billed annually”, Enterprise custom pricing, each with a 14-day fully functional free trial; no free plan listed. O11y Watch lists the vendor as SolarWinds Incident Response (formerly Squadcast); the page URL stays /vendors/squadcast. Read 2026-12-11.",
+    "source": "https://www.squadcast.com/pricing"
+  },
+  {
+    "date": "2026-12-11",
+    "vendor": "PagerDuty",
+    "type": "verification",
+    "summary": "PagerDuty’s pricing page lists PD Reliability Platform plans with a flat annual platform fee beside the per-user Incident Management plans (Free: 5 users, 1 on-call schedule, 1 escalation policy, 100 SMS/phone notifications per month; Professional $21/user/mo annual, $25 monthly). Platform plans: Starter $2,800/year with seats “5 + 5 bonus” (limited time) and a 30 seat cap; Essential $12,000/year, 25 seats; Plus $48,000/year, 50 seats; Ultimate custom pricing, 500 seats. The page says included amounts are as of November 3, 2026. Read 2026-12-11.",
+    "source": "https://www.pagerduty.com/pricing/incident-management/"
+  },
+  {
     "date": "2026-11-07",
     "vendor": "Logz.io",
     "type": "correction",

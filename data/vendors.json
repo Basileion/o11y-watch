@@ -92,12 +92,14 @@
   "free_plan": "Free for personal projects",
   "free_tier": "10 monitors & heartbeats; 1 status page; Slack & email alerts",
   "has_free_tier": true,
-  "checked": "2026-11-07",
+  "checked": "2026-12-11",
   "paid_from": "$29 per member/mo (as shown); other products from $34",
   "pricing_model": "Per member + per product",
   "card_required": "not stated",
   "oss_self_host": "not stated",
-  "gotchas": [],
+  "gotchas": [
+   "Incident management & on-call: the free plan lists Slack & e-mail alerts; on-call scheduling is included with the paid Responder license ($29/license/mo billed annually, $34 monthly)."
+  ],
   "confidence": "verified",
   "affiliate": {
    "program": true,
@@ -109,7 +111,10 @@
    "signup_url": "https://betterstack.com/affiliates",
    "source": "https://betterstack.com/affiliates",
    "payout": "PayPal, $100 min, after 60-day refund window"
-  }
+  },
+  "also_categories": [
+   "incident"
+  ]
  },
  {
   "id": "axiom",
@@ -619,12 +624,12 @@
   "name": "incident.io",
   "type": "Incident management",
   "url": "https://incident.io/pricing",
-  "free_plan": "Free forever",
-  "free_tier": "Slack/Teams incident response; single-team on-call; status page",
+  "free_plan": "Basic (Free forever)",
+  "free_tier": "Basic: Slack or Microsoft Teams native incident response; single-team on-call; status page (no user limit stated)",
   "has_free_tier": true,
-  "checked": "2026-11-07",
+  "checked": "2026-12-11",
   "paid_from": "$15/user/mo (annual; $19 monthly)",
-  "pricing_model": "Per user + on-call add-on (+$10–$20/user)",
+  "pricing_model": "Per user; on-call is a per-user add-on on Team (+$10/user/mo) and Pro (+$20/user/mo), or standalone ($20/user/mo)",
   "card_required": "not stated",
   "oss_self_host": "not stated",
   "gotchas": [],
@@ -636,14 +641,16 @@
   "type": "On-call / incidents",
   "url": "https://www.pagerduty.com/pricing/incident-management/",
   "free_plan": "Free",
-  "free_tier": "5 users; 1 on-call schedule & escalation policy; limited notifications",
+  "free_tier": "5 users; 1 on-call schedule & escalation policy; 100 SMS/phone notifications per month",
   "has_free_tier": true,
-  "checked": "2026-11-07",
+  "checked": "2026-12-11",
   "paid_from": "$21/user/mo (annual; $25 monthly)",
-  "pricing_model": "Per user; platform fees on higher tiers",
+  "pricing_model": "Per user (Incident Management: Free, Professional); separate PD Reliability Platform plans with a flat annual platform fee and included seats",
   "card_required": "not stated",
   "oss_self_host": "not stated",
-  "gotchas": [],
+  "gotchas": [
+   "PD Reliability Platform plans bill a flat annual platform fee with seats included: Starter $2,800/year (seats “5 + 5 bonus”, limited time; 30 seat cap), Essential $12,000/year (25 seats), Plus $48,000/year (50 seats), Ultimate custom pricing (500 seats). The page says included amounts are as of November 3, 2026."
+  ],
   "confidence": "verified"
  },
  {
@@ -652,11 +659,11 @@
   "type": "On-call / incidents",
   "url": "https://rootly.com/pricing",
   "free_plan": null,
-  "free_tier": "No free tier listed; Incident Response $20/user/mo",
+  "free_tier": "No free plan listed; trial “typically” lasts two weeks; Incident Response $20/user/mo",
   "has_free_tier": false,
-  "checked": "2026-11-07",
+  "checked": "2026-12-11",
   "paid_from": "$20/user/mo",
-  "pricing_model": "Per user per product",
+  "pricing_model": "Per user per product; “prices are additive” (Incident Response $20 + On-Call $20 per user/mo)",
   "card_required": "not stated",
   "oss_self_host": "not stated",
   "gotchas": [],
@@ -1130,31 +1137,33 @@
   "url": "https://www.ilert.com/pricing",
   "has_free_tier": true,
   "free_plan": "Free",
-  "free_tier": "Up to 5 users; on-call management; 1 status page; 100 SMS/voice notifications",
-  "paid_from": "$49/user/mo (billed annually, \"starts from\")",
-  "pricing_model": "Per user",
+  "free_tier": "Up to 5 users; on-call management; 1 status page; 100 SMS/voice notifications; limited to 1 free plan per company",
+  "paid_from": "$19/user/mo (Pro, min. 3 users)",
+  "pricing_model": "Per user; Pro and Scale require min. 3 users",
   "card_required": "not stated",
   "oss_self_host": "No",
-  "gotchas": [],
-  "checked": "2026-11-07",
+  "gotchas": [
+   "Pro and Scale: min. 3 users. Scale $39/user/mo; Enterprise “starts from” $49/user/mo (billed annually). Yearly plans cost 20% less than monthly."
+  ],
+  "checked": "2026-12-11",
   "confidence": "verified"
  },
  {
   "id": "squadcast",
-  "name": "Squadcast",
+  "name": "SolarWinds Incident Response (formerly Squadcast)",
   "type": "On-call / incidents",
   "url": "https://www.squadcast.com/pricing",
   "has_free_tier": false,
   "free_plan": "",
-  "free_tier": "14-day fully functional trial",
-  "paid_from": "$15/user/mo billed annually",
+  "free_tier": "14-day fully functional trial; no free plan listed",
+  "paid_from": "$15/user/mo billed annually (Pro, “starts at”)",
   "pricing_model": "Per user",
   "card_required": "not stated",
   "oss_self_host": "No",
   "gotchas": [
-   "Trial only"
+   "squadcast.com/pricing now serves SolarWinds Incident Response pricing (Pro, Premium, Enterprise)."
   ],
-  "checked": "2026-11-07",
+  "checked": "2026-12-11",
   "confidence": "verified"
  },
  {
@@ -1164,13 +1173,15 @@
   "url": "https://firehydrant.com/pricing/",
   "has_free_tier": true,
   "free_plan": "Free",
-  "free_tier": "Up to 10 responders; 2 runbooks; Slack & Teams chatbot",
+  "free_tier": "Up to 10 responders; 2 runbooks; Slack & Teams chatbot; on-call scheduling & alerting (Signals) listed under Pro",
   "paid_from": "$25/responder/mo billed annually",
   "pricing_model": "Per responder",
   "card_required": "not stated",
   "oss_self_host": "No",
-  "gotchas": [],
-  "checked": "2026-11-07",
+  "gotchas": [
+   "Free plan lists incident management only; Signals On-Call & Alerting appears under Pro ($25/responder/mo billed annually). Pro trial: 14 days, no credit card required."
+  ],
+  "checked": "2026-12-11",
   "confidence": "verified"
  },
  {
@@ -1180,15 +1191,15 @@
   "url": "https://zenduty.com/pricing/",
   "has_free_tier": false,
   "free_plan": "",
-  "free_tier": "14-day trial, no credit card required",
-  "paid_from": "$6/user/mo",
+  "free_tier": "14-day trial, no credit card required; no free plan listed",
+  "paid_from": "$6/user/mo (Starter)",
   "pricing_model": "Per user",
   "card_required": "No",
   "oss_self_host": "No",
   "gotchas": [
-   "Trial only"
+   "Starter: up to 5 users; Growth ($16/user/mo): up to 50; Enterprise: unlimited."
   ],
-  "checked": "2026-11-07",
+  "checked": "2026-12-11",
   "confidence": "verified"
  },
  {
@@ -1327,6 +1338,24 @@
    "Existing free workspaces grandfathered"
   ],
   "checked": "2026-11-07",
+  "confidence": "verified"
+ },
+ {
+  "id": "spike",
+  "name": "Spike",
+  "type": "On-call / incidents",
+  "url": "https://spike.sh/pricing",
+  "has_free_tier": false,
+  "free_plan": "",
+  "free_tier": "14-day trial; no free plan listed",
+  "paid_from": "$7/user/mo billed monthly (Standard)",
+  "pricing_model": "Per user",
+  "card_required": "not stated",
+  "oss_self_host": "not stated",
+  "gotchas": [
+   "Standard: 100 alerts/month shared across phone and SMS; Business $14/user/mo billed monthly."
+  ],
+  "checked": "2026-12-11",
   "confidence": "verified"
  }
 ]

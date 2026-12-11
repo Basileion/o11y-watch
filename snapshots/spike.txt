@@ -1,0 +1,134 @@
+From your first incident to your hundredth.
+Monthly Annual
+Plans and pricing
+Standard
+For small teams setting up their first on-call rotation.
+$ 7
+Per user / month, billed monthly
+Start 14 day trial What's included
+100 alerts/month shared across Phone and SMS
+WhatsApp and Telegram alerts
+ChatOps with Slack, Discord
+On-Call Scheduling
+Live Call Routing (limited)
+Status Page
+See all features
+Business
+For scaling teams running multiple services and rotations.
+$ 14
+Start 14 day trial Everything in Standard plan, and
+Unlimited Alerts on Phone, SMS
+Multiple Teams (workspace)
+Live Call Routing (Unlimited)
+Trigger external scripts
+Incident Context
+JIRA, ClickUp, Linear integration
+War rooms (video conferencing)
+Enterprise
+For organisations that need a managed partnership, not just a tool.
+Contact Sales Everything in Business plan, and
+Single Sign-On (SAML)
+Dedicated support channel
+Live call routing managed by us
+Tailored insights on your incidents
+Passive requests with priority access
+Not sure which plan is you?
+Meet our founder to see how teams like yours are using Spike.
+Book a demo
+Compare Features
+Start 14 day trial
+Custom
+Quoted per organisation
+Contact Sales
+Alerts
+Incidents
+Unlimited
+Phone calls
+100/month shared with SMS
+SMS
+100/month shared with phone calls
+Mobile app alerts (WhatsApp & Telegram)
+Slack app
+Included on Standard
+Included on Business
+Included on Enterprise
+Microsoft Teams bot
+Incident Response
+Resolve alerts
+Integrations (triggers incidents)
+Emails to trigger incidents
+Escalations
+Acknowledge timer
+Auto-resolution of incidents
+Priority and severity
+Incident grouping
+Incident & alerts suppression
+Incident context
+Not included on Standard
+Services
+On-Call Management
+On-call schedules
+1 schedule
+Time + day based slots
+Shift notifications
+Override shifts
+Sync with calendar
+Shift timings report
+Live Call Routing
+Central phone number
+Multiple
+Incoming calls to on-call member
+5/month
+Caller voicemails
+Custom caller greeting
+Fallback routing
+Test mode
+Set up and managed by us
+Not included on Business
+Automations
+Playbooks
+Limited time
+Unlimited (limited time)
+Alert rules
+Trigger webhooks
+Title remapper
+Collaboration
+War rooms (Google Meet, others)
+Integrations
+Task management (JIRA, ClickUp, Linear)
+API requests per month
+# of users x 1000
+Work-Life Balance
+Route alerts during office hours
+Out of office
+Status page
+Private status pages
+Match brand styling
+Embedded live status widget
+Multiple subscription options
+Subscription management
+Administration
+Enforce login method
+Role-based access control
+Audit logs
+Advanced Features
+Reports
+Overview only
+Custom reports
+Set up and guidance
+Priority access for feature requests
+Support
+Email support
+Live chat support
+Dedicated support channel (Slack Connect)
+FAQs
+Still have questions? Contact us at [email&#160;protected] .
+Can I add or remove members during my subscription? Yes, you can add or remove team members at any time. Billing for the next cycle adjusts automatically on a pro-rated basis, and removed members lose access immediately.
+What are the payment methods available? We accept credit card and wire transfer (for annual billing on Business and Enterprise plans). Payments are processed securely through Stripe.
+Can I use different billing email addresses or manage payment methods? Yes, you can set a separate billing email, manage payment methods, and download invoices anytime from your billing settings.
+How can I check support for Phone and SMS alerts in my region? Over a 100 regions are supported for Phone and SMS alerts. Check the full list .
+What are the pricing and alert limits for the Standard plan? The Standard plan includes 100 alerts per month shared across Phone and SMS combined — not 100 of each. Exceeding the shared allowance pauses further Phone and SMS alerts and notifies you by email. Alerts via Slack, Teams, WhatsApp, Telegram, email, and Discord are unlimited. The Business plan includes unlimited Phone and SMS alerts.
+What support options are available for different plans? Standard includes email support. Business adds live chat, and Enterprise gets a dedicated support channel via Slack Connect.
+How can I cancel my subscription? You can cancel anytime with a single click from the billing portal. Enterprise customers should reach out to their support contact instead.
+Where can I find more resources and documentation? Visit our documentation for setup guides, integration walkthroughs, and best practices. docs.spike.sh .
+I'm moving from OpsGenie. Is there a discount? Yes, teams switching from OpsGenie get 20% off their first year on an annual Spike plan. Read more about it here →
