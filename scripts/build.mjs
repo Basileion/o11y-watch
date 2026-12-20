@@ -201,7 +201,9 @@ const us=new URLSearchParams(location.search);if(us.get('cat'))ca.value=us.get('
 function f(){const s=q.value.toLowerCase().trim();let n=0;R.sort((a,b)=>sd*(a.dataset[sk]||'~').localeCompare(b.dataset[sk]||'~')).forEach(r=>{const ok=(!s||r.dataset.s.includes(s))&&(!ca.value||r.dataset.c===ca.value)&&(!fr.value||r.dataset.f===fr.value);r.hidden=!ok;n+=ok;tb.appendChild(r)});cnt.textContent=n+' of '+R.length+' vendors'}
 [q,ca,fr].forEach(e=>e.addEventListener('input',f));document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{sd=sk===th.dataset.k?-sd:1;sk=th.dataset.k;f()});f();</script>`,'',null,`<div style="grid-column:1/-1"><a href="https://findly.tools/o11y-watch?utm_source=o11y-watch" target="_blank" rel="noopener noreferrer">
   <img src="https://findly.tools/badges/findly-tools-badge-dark.svg" alt="Featured on Findly.tools" width="175" height="55" />
-</a> <a href="https://thesaasdir.com/product/o11y-watch?ref=badge" rel="dofollow"><img src="https://thesaasdir.com/badge/o11y-watch.svg" alt="Featured on TheSaaSDir" width="182" height="46"></a></div>`);
+</a> <a href="https://thesaasdir.com/product/o11y-watch?ref=badge" rel="dofollow"><img src="https://thesaasdir.com/badge/o11y-watch.svg" alt="Featured on TheSaaSDir" width="182" height="46"></a> <a href="https://openhunts.com" target="_blank" title="OpenHunts Club">
+  <img alt="OpenHunts Club Member" height="105" src="https://cdn.openhunts.com/badges/club.webp" style="width: 195px; height: auto;" width="486">
+</a></div>`);
 // Vendor pages
 for(const v of V){const alts=C[v.cat].vs.filter(x=>x.id!==v.id).sort((a,b)=>(a.free==='yes'?0:a.free==='no'?1:2)-(b.free==='yes'?0:b.free==='no'?1:2)).slice(0,6);
 P(`vendors/${v.id}.html`,`${v.name} free tier & pricing — ${SITE}`,v.verified?`${v.name}: ${v.free_tier}`:`${v.name} pricing: free tier not yet verified by ${SITE}.`,`
