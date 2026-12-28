@@ -1,50 +1,47 @@
-Comet | Flexible Pricing Plans, Free for Academics
 Flexible Plans for All Teams
 Opik MLOps
 Open Source
-Download, install, & run Opik your way
 $0
-Free
+/mo
+Download, install, & run Opik your way
 GitHub
+Includes:
 Full AI observability & agent testing feature set
 True OSS: same codebase as the hosted versions
-Includes:
-Agent tracing & analysis
-Test Suites & assertions
+Agent Tracing Analysis
+Test Suite & Assertions
 Agent Playground
 Free Cloud
 Perfect for individuals
-Free plan
 Get Started
-Up to 10 team members
+Everything in Open-Source plus:
+Add up to 10 team members with no extra cost
 25k spans per month
 60-day data retention
 Ollie coding harness trial
 Pro Cloud
-Popular
-Expanded usage for teams
 $19
-Per month
-Start Free Trial
-Up to 50 team members
+Expanded usage for teams
+Get 50 seats, all included
+Free Trial
+Everything in Free Cloud plus:
+Add up to 50 team members with no extra cost
 100k spans per month
-Includes everything in the Free pla n plus:
 Customizable monthly span limits
 Customizable data retention periods
 Enterprise
-Security, compliance & flexible deployments
 Custom
+Security, compliance, and flexible deployments
 Contact Us
-Unlimited team members
-Custom usage plans
-Includes everything in the Pro plan plus:
+Everything Pro Cloud plus:
 Flexible deployments
-Service accounts and view-only users
+Service accounts and additional view-only users
 Single sign-on
 Dedicated support and SLAs
 SOC 2, ISO 27001, ISO 9001, HIPAA, and GDPR compliance
 Compare Plans
 OSS
+Free
 Pro
 Observability
 AI Application Tracing Open tooltip Trace every step of your application’s execution path, from context retrieval to model responses to tool calls
@@ -156,16 +153,20 @@ Track and compare machine learning training runs
 Dataset management and versioning
 Model Registry
 LLM evaluation included for free
+/user/mo
 Advanced collaboration for teams
-Per user/month
+Start Free Trial
+Includes everything in the Free plan plus:
 Up to 10 users
 1500 training hours included
-Includes everything in the Free plan plus:
 Email support
 Generous storage limits
+Security, compliance & flexible deployments
+Includes everything in the Pro plan plus:
 Unlimited users
 Unlimited training hours
 Model production monitoring
+Service accounts and view-only users
 Single sign on
 Full platform self-hosted
 The Comet platform can be deployed locally in just a couple of minutes, perfect if you want a simple single-user deployment.
@@ -174,6 +175,7 @@ Comet Installation Options
 Self-Serve
 Managed by Comet
 On-Premise
+Free plan
 Pro plan
 Enterprise plan
 Experiment Management
@@ -216,4 +218,3 @@ A training hour represents 60 minutes of active model training time recorded in 
 Custom Observability for Your AI Stack
 Whether you&#8217;re training models or shipping LLM applications and agents, the Comet platform logs everything you need to improve, monitor, and govern AI performance. Tell us what you&#8217;re building and we&#8217;ll show you how Comet adds control to your environment.
 Schedule a Demo
-We use cookies to collect statistical usage information about our website and its visitors and ensure we give you the best experience on our website. Please refer to our Privacy Policy to learn more. Ok Privacy policy

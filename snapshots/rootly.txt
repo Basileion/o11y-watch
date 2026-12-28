@@ -5,7 +5,7 @@ Run incidents in Slack, Teams, or Google Chat.
 $20
 per user / month
 Book a demo Always included
-@Rootly in Slack, Web, Mobile
+Rootly agent across platforms
 AI Related Incidents and timelines
 AI Scribe and Retrospectives
 Insights, Workflows, Catalog
@@ -21,7 +21,6 @@ AI SRE
 Agents that find the cause and draft the fix.
 Let’s talk
 Requires Incident Response
-Talk to an expert Always included
 Probable root cause, with evidence
 Autonomous Agents
 Remediation steps and draft PRs
@@ -31,10 +30,10 @@ Enterprise
 Any mix of products, priced for your org.
 Custom
 volume pricing
-Talk to an expert Everything, plus
+Book a demo Everything, plus
 SCIM and audit logs
 Status Pages and unlimited schedules
-Bring your own AI key and custom data retention
+Your own AI provider account for workflows, and custom data retention
 Private incidents and advanced workflows
 Dedicated success team and priority 24/7 support
 Bring all three together.
@@ -53,7 +52,7 @@ Trusted by startups and enterprises alike.
 “I’ve deployed Rootly at two companies now, because I know what great incident management looks like and this is it.” Nigel Wright Director of Platform Engineering, Auror “We migrated 1,000+ users in days. All our users had to do was link their Slack and download the mobile app. That’s it. We didn’t miss a beat.” Paul Van Liew Director of Platform Engineering, Motive “We moved ten years of incident tooling to Rootly in two weeks, and now the whole company can take part.” Saag Patel Head of Platform, UNiDAYS
 01 Every plan
 Build your process
-You get an opinionated starting point with smart default workflows, retrospective templates, AI Instruction best practices, and Rootly Academy training.
+You get an opinionated starting point with smart default workflows, retrospective templates, AI Instruction best practices, and CommandReady training.
 02 Every plan
 Migrate off your current pager
 Our migration team imports your schedules, escalation policies, and users, handles the edge cases an importer would skip, and runs both tools side by side until you switch.
@@ -123,7 +122,7 @@ Publish updates from Slack or web
 Status Page API
 Platform and extensibility
 Rootly AI, across the whole incident lifecycle
-BYO AI Key (OpenAI, Anthropic, Gemini)
+Your own AI provider account for workflows (OpenAI, Anthropic, Azure OpenAI)
 API, CLI, Webhooks, and MCP
 Catalog
 Advanced Metrics & Insights
@@ -146,20 +145,20 @@ Migration and support
 PagerDuty and Opsgenie Migration
 Dedicated Private Support Channel
 Dedicated Success Manager
-Incident Management training with Rootly Academy
+Incident Management training with CommandReady
 Dedicated Success Team
 Priority 24/7 Global Support
 Tailored Training Plan and Resources
-You and your teams deserve modern incident management.
-Book a demo
+The more Rootly is on call, the less you are.
+Book a demo Get started for free
 Is Rootly available on the AWS Marketplace to purchase? Yes, for faster procurement with pre-approved legal, security, and prices that contribute directly to your EDP spend, Rootly is available on the AWS marketplace .
 Does Rootly have discounts for startups? Yes, Rootly has a couple programs for startups:
 1. If your startup is < 100 employees, has raised < $50m, and has been in business for < 5 years, Rootly has special discounts for you to save up to 50%.
-2. If your company is < 25 employees you pay Rootly what you can.
+2. If your company is < 25 employees you pay Rootly what you can, starting at $1.
 Can I change my plan later? Yes, you can always upgrade your plan or add more users at any time.
-What does it cost to use more than one product? Prices are additive. Incident Response is $20 per user, per month and includes Status Pages; adding On-Call is another $20, so both together is $40 per user, per month. AI SRE is an additional product that requires Incident Response, and Enterprise includes it. Talk to us about pricing.
+What does it cost to use more than one product? Prices are additive. Incident Response is $20 per user, per month and includes Status Pages; adding On-Call is another $20 per user, per month. AI SRE is an additional product that requires Incident Response, and Enterprise includes it. Talk to us about pricing.
 Does Rootly offer discounts for bundling Incident Response, On-Call, and AI SRE? Yes, Rootly does offer discounts when you purchase IR, OC, and AI SRE together. For the best incident management experience we actually recommend it.
 Can Incident Response and On-Call be purchased and used standalone? Yes, Incident Response and On-Call each work independently within your stack, and Status Pages is included with Incident Response. AI SRE is the exception: it runs on the Rootly platform alongside them rather than being sold on its own.
-Is Rootly AI a set of features, or a platform? A platform. One engine and one chat surface run underneath Incident Response, On-Call, Status Pages, and AI SRE—rather than each product carrying its own bolt-on. It reads your catalog, telemetry, code, and incident history, you can point it at your own OpenAI, Anthropic, or Gemini keys on Enterprise, and you can drive it from the API, CLI, webhooks, and MCP.
+Is Rootly AI a set of features, or a platform? A platform. One engine and one chat surface run underneath Incident Response, On-Call, Status Pages, and AI SRE—rather than each product carrying its own bolt-on. It reads your catalog, telemetry, code, and incident history, Enterprise workflows can run AI steps on your own OpenAI, Anthropic, or Azure OpenAI account, and you can drive it from the API, CLI, webhooks, and MCP.
 Is my data secure with Rootly? Yes, Rootly is SOC 2 Type II, GDPR, CCPA, and HIPAA compliant. See Rootly’s security page to learn more.
 How long is my trial? Typically your trial will last two weeks. We’re here to work with you every step of the way so we can always extend it if needed.

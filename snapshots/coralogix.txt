@@ -1,20 +1,19 @@
 Fair, fixed pricing for all
 Pay for your data and nothing more. All features & support included.
 Logs
-$0.42
-Per GB
+$0.42 Per GB
 Log everything. Access anytime.
 Infinite retention
 Stored in your bucket
 Traces
-$0.16
+$0.16 Per GB
 Full trace visibility, 0 trade-offs.
 Metrics
-$0.06
+$0.06 Per GB
 1GB = 750 active time series
 AI
-$1.50
-Per 1M tokens
+$1.50 Per 1M tokens
+Every prompt and response, priced by token.
 Evaluate AI in real-time
 Every account includes:
 24/7 real human support
@@ -22,15 +21,15 @@ Unlimited sources
 Unlimited users and hosts
 Daily quota renewal
 Enterprise features
-Start Free Trial
-Talk to an Expert
+Sign up free
+Talk to an expert
 14 days, all features, no credit card required.
-We use units as our
-currency system
-No need to plan usage in advance
-Mix and match logs, metrics, traces and AI across any of our data pipelines- with units, your pricing stays consistent, no matter how your needs shift.
+Units
+We use units as our currency system
+No need to plan usage in advance. Mix and match logs, metrics, traces and AI across any of our data pipelines. With units, your pricing stays consistent, no matter how your needs shift.
+Included
 Why we’re different
-Ingest data from as many sources as you need—without restrictions or extra costs.
+Ingest data from as many sources as you need, without restrictions or extra costs.
 Enterprise features included
 Get built-in access to advanced capabilities like RBAC, SSO, audit trails, and compliance controls.
 RBAC & SSO with SAML
@@ -43,16 +42,25 @@ Unlimited hosts
 Monitor and manage infrastructure at any scale, with no cap on the number of hosts.
 Built for scale
 Process 3M+ events per second across 500K+ applications worldwide.
-24/7 customer support
-Included in every account, at no extra cost
-Support from real software engineers
-17s median response time for all support requests
-Median 1 hour resolution time for all support requests
+Measured, not promised Customer success, in the open.
+See the live benchmark →
+Explore our live support and customer-success performance. See monthly conversations and response times alongside quarterly onboarding, training, and TAM engagement.
+37,947 Conversations
+11s Median first human reply
+1h 20m Median resolution time
+97.43% Positive CSAT
+Past 12 complete months Refreshed monthly
+Q3 2026 customer engagement
+2,176 Academy completions
+948 TAM meetings
+408 Onboarding sessions
+110 Training sessions
 FAQ
+Questions about pricing
 How do units work?
 At Coralogix, units serve as our system of currency to provide you with the most flexible, tailored pricing model. Units are based, however, on volume; so you’re still paying based on the amount of data you ingest.
 1 unit = $1.50 worth of logs, metrics, and traces, across varying data pipelines.
-For example, 1.3GB of logs in frequent search ($1.15/GB) is equivalent to 1 unit. 3GB of logs in the monitoring pipeline ($0.50/ GB) is also equivalent to 1 unit.
+For example, 1.3GB of logs in frequent search ($1.15/GB) is equivalent to 1 unit. 3GB of logs in the monitoring pipeline ($0.50/GB) is also equivalent to 1 unit.
 Are there different pricing tiers?
 Nope! You pay for how you use your data, and that’s it.
 Your plan is for a determined number of units which you can use however you want according to your data and monitoring needs. Regardless of how you prioritize your data, you have full access to all Coralogix features.
@@ -74,18 +82,25 @@ Based on the distribution of your data to the different pipelines, your usage wi
 What happens if I exceed my plan?
 When you reach 80% of your daily plan, you will be alerted via email. We recommend activating our Pay-As-You-Go feature which allows you to continue ingesting data up to 2X your daily plan quota.
 If you reach your plan quota and haven’t contacted us, upgraded, or decreased/reprioritized your data, you will be notified that your data has been temporarily blocked until 00:00 UTC when we will automatically release it.
-Note: Once you have exhausted your daily plan, any additional usage — unless the plan has been upgraded — will be billed according to the ‘Pay As You Go’ rate.
+Note: Once you have exhausted your daily plan, any additional usage, unless the plan has been upgraded, will be billed according to the ‘Pay As You Go’ rate.
 How much do support and professional services cost?
-Nothing!
-Our dedicated Customer Success team is available 24/7 to help you with data integrations, onboarding, dashboard setup – you name it. Any member of your team can use the in-app chat to send them a message and someone from our team will get back to them in under a minute.
+Nothing.
+Our dedicated Customer Success team is available 24/7 to help you with data integrations, onboarding, dashboard setup, you name it. Any member of your team can use the in-app chat to send them a message and someone from our team will get back to them in under a minute.
 What is the difference between Tokens and Units?
 Tokens and Units operate differently across Coralogix services. Units are calculated on a daily basis and apply to logs, metrics, and traces ingested. Tokens, used for AI Center functionality, are measured on a monthly basis and apply only to AI evaluation workloads.
 How are Tokens consumed when using multiple AI Evaluators?
 AI Center Tokens allow you to process the same item through multiple Evaluators in parallel (for example, a PII Evaluator, a Competitor Evaluator, and a Bias Evaluator).
 Token usage is proportional to the number of Evaluators applied.
-For example: Processing 10,000 items through 3 Evaluators consumes 30,000 Tokens .
+For example: Processing 10,000 items through 3 Evaluators consumes 30,000 Tokens.
 What happens if I do not use all my Units or Tokens?
 All purchased Units or Tokens must be consumed within the subscription term. Any unused Units or Tokens automatically expire at the end of the term. Unused Units or Tokens have no monetary value, cannot be carried forward, refunded, exchanged, or credited toward future usage.
 What is an active series?
 An active series is a time series, uniquely identified by a metric name and its label values, that has received data in the last 60 minutes. We count your active series once in a rolling 60 minute window.
 How often you send data does not change that count. A series sent every 15 seconds and a series sent every 60 seconds are both one series, and adding labels to a series you already send does not create another.
+AI ready at scale
+Observability that was built for AI,
+not repackaged for it
+Run your agents and teams on the right foundation, so they don't approximate, they know
+<1ms Alert detection time
+99.9% Platform uptime
+10x Data ingestion capacity

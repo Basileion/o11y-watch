@@ -40,7 +40,17 @@ Everything in Enterprise plan, plus:
 Self-hosted data plane
 Self-hosted UI
 Isolated authentication
-Trusted by teams who refuse to compromise on data, control, or cost.
+Add-on · All paid plans
+Autonomous Infrastructure
+Automatic workload resource rightsizing
+Lower cost and wasted spend
+Improved resiliency and stability
+No additional deployment
+BETA +$20
+Per host, per month on top of your plan
+Annual commitment required
+Contact sales
+Trusted by Financial Services, FinTech and Crypto Engineering Teams
 Our deployment modes
 groundcover’s unique architecture enables all of your observability data to remain inside your environments, at all times, regardless of the deployment mode you choose.
 Bring Your Own Cloud (BYOC)
@@ -60,6 +70,49 @@ Cost Calculator
 Calculate your total cost of ownership based on your actual usage. Our estimates include infrastructure, ingestion, and platform fees.
 Reduced operational burden is not taken into account by the calculator. Those savings are significant, but we like to think you can’t put a price on sleeping through the night.
 Start Free Trial
+Hosts
+Kubernetes
+hosts
+10 10k
+Logs
+Daily ingestion
+GB/day
+10 50k
+Traces
+Custom Metrics
+Active time series
+series
+0 100M
+Logs Retention
+Retention
+days
+Traces Retention
+Metrics Retention
+Region US East (N. Virginia)
+Cost Breakdown
+Total Cost of Ownership
+Pro Enterprise
+groundcover license
+$35/host/month
+$210,000 $ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+BYOC Hosting Total
+from your cloud provider
+$62,688 $ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 – $75,886 $ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9
+Total Cost of Ownership $272,688 $ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 – $285,886 $ 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 , 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 /year
+See a realistic cost estimate
+Select a common setup to instantly see an estimated annual cost.
+Small Scale
+10 hosts
+Medium Scale
+37 hosts
+Large Scale
+1,050 hosts
+Logs Heavy Environment
+5.9 TB/day
+Traces Heavy Environment
+15 TB/day
+Long Retention
+long retention
 FAQs
 Everything you need to know about the product and billing.
 Are there other billing options?
@@ -67,10 +120,9 @@ We can customize billing plans to meet your needs. Contact sales → to learn mo
 What makes groundcover’s pricing model unique?
 groundcover uses a unique BYOC architecture that processes and stores all your observability data within the walls of your own Virtual Private Cloud (VPC). This cost-effective architecture allows us to break the customary ingestion-based pricing models, offering a solution with predictable and fair pricing.
 How does groundcover calculate the number of hosts I pay for each month?
-We keep track of the number of monitored hosts in each environment, and calculate the pricing based on the average number of hosts over the past month so you pay for your average host usage, and not for short-lived peaks.
+We keep track of the number of monitored hosts in each environment, and calculate the pricing based on the average number of hosts over the past month, so you pay for your average host usage, and not for short-lived peaks.
 What is considered a host for billing?
 A Kubernetes host or any Linux host (of any size) that is actively monitored by the groundcover platform.
-Observability
-for what comes next.
-Start in minutes. No migrations. No data leaving your infrastructure. No surprises on the bill.
-start free start free Learn more
+For Autonomous Infrastructure, hosts are counted per Kubernetes cluster: if at least one workload in a cluster is being optimized, every host in that cluster counts.
+Who can use Autonomous Infrastructure?
+Any Pro, Enterprise or On Premise customer on an annual plan, at +$20/host/month. It’s annual only because optimization pays off over months as workloads stabilize, and it lets us lock pricing during the beta.

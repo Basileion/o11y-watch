@@ -1,11 +1,14 @@
-Self-hosted Error Tracking
-See exactly when your code fails in production and why
+Error Tracking Made Simple
+Made Simple
+Affordable at Scale
+Self-hostable
+Self-hosting Available
 Sign Up
 Self-Host
-GitHub 2.2K★
+GitHub 2.3K★
 Loved by Developers
 2000+ teams use Bugsink every week
-Hosted Bugsink has worked very well: low cost, easy setup , and overall, a solid European alternative to Sentry .
+Hosted Bugsink has worked very well: low cost, easy setup : overall a solid European alternative to Sentry .
 Erlend Landrö
 Novion Energy Solutions
 I was running in less than 10 minutes with a "docker compose up" and changing one line in my env.
@@ -19,15 +22,22 @@ Bartosz Pijet
 RODUQ
 div:nth-child(n+7)]:hidden lg:[&>div:nth-child(n+7)]:flex">
 A few of the teams using Bugsink.
+Read more →
 Stacktrace First
-Why did your code fail? Your stacktrace, code and local variables will tell you.
+See exactly when your code fails in production and why
 Drop-in for Sentry
 Simply point your existing Sentry SDKs at Bugsink by updating the DSN and start tracking errors.
 Fully compatible with Sentry’s open-source SDKs for all major languages and frameworks.
 Learn more &rarr;
 80% Cheaper at Scale
-Self-host on your own servers and handle millions of events with no per-event billing.
-Prefer us to run it? Use a managed plan and cut your Sentry invoice by up to 80%.
+Based on 50 million errors a month at US monthly prices.
+Use a managed plan and cut your Sentry invoice by up to 80%.
+You can also self-host on your own servers and handle millions of events with no per-event billing.
+At 50M errors / month
+Sentry Team
+Bugsink
+Paid Saved
+80 % savings
 Managed or Self-Hosted
 Choose managed Bugsink for a hassle-free
 experience, or self-host the same product on infrastructure you control.
@@ -35,7 +45,6 @@ Both options are supported, so you can switch between them whenever you want.
 Managed
 Self-Hosted
 Operated by
-Bugsink
 Your team
 Setup
 Ready to use
@@ -50,7 +59,7 @@ SDKs
 Sentry SDKs
 Sign Up &rarr;
 Self-Host &rarr;
-More Features
+Built for Production
 Triage with Search & Trends
 Find relevant errors, see their frequency and trends, and resolve or mute issues as you review them.
 Issue Grouping
@@ -58,22 +67,21 @@ Bugsink groups repeated errors into issues, even when messages contain changing 
 Chat & Webhook Alerts
 New issues and regressions sent to Slack, Discord, email or custom webhooks. Included on the free plan.
 Bring Your Own Agent
-Give your agent stack traces and event data through Bugsink's API. No proprietary agent forced on you.
+Give your agent stack traces and event data through Bugsink's API. Use the agent you already work with.
 Self-host
-To evaluate Bugsink by self-hosting it, spin up a throw-away instance using Docker:
+To evaluate Bugsink, spin up a throw-away instance using Docker.
+Visit localhost:8000 , where you'll see a login screen. The default username and password are admin .
+Then set up your first project and start tracking errors.
+Full installation guide →
+Docker · local evaluation
 Copy
 docker pull bugsink/bugsink:latest
 docker run \
--e SECRET_KEY=Sgxtrgjx3c8WU5RMSexMLoPa6DAZcZU9Ag5swpDLeR7tET8vx2 \
+-e SECRET_KEY=82IaDEoGEyu3ofloyCS3zHHp3vzH3fB5T9wPQSWFiHSztS9nKR \
 -e CREATE_SUPERUSER=admin@example.org:admin \
 -e PORT=8000 \
 -p 8000:8000 \
-bugsink/bugsink docker pull bugsink/bugsink:latest
 bugsink/bugsink
-Visit http://localhost:8000/ , where you'll see a login screen. The default username and password
-are admin .
-Now, you can set up your first project and start tracking errors.
-Full installation guide →
 Pricing
 15K / Evaluation
 Free
@@ -105,7 +113,8 @@ $568/month
 $1,288/month
 Higher volume
 Contact us
-Volume over 3M 600K monthly events
+Volume over 3M monthly events
+Volume over 600K monthly events
 We support higher volumes with predictable pricing: 3M events at $158 per month, 15M events at $568 per month, 50M events at $1,288 per month and even higher volumes available on request .
 Self-hosted
 All Features

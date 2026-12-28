@@ -2,44 +2,47 @@ Pricing
 Start free with uptime monitoring and a status page. Upgrade to Starter ($30/mo), Pro ($100/mo), or Scale ($500/mo) for more monitors, team collaboration, and advanced features. No credit card required.
 Try Starter free for 14 days, no card needed.
 Features comparison $30/month - Starter $100/month - Pro $500/month - Scale
-Status Pages
-Number of status pages 1 +$20/mo./each 5 +$20/mo./each 10 +$20/mo./each
-Number of components 20 50 500
-Maintenance status + + +
-Toggle numbers visibility + + +
-Subscribers + + +
-Custom domain + + +
-Custom theme $20/mo. + +
-Locale switcher + + +
-Slack Agent + + +
-White Label $300/mo. $300/mo. +
-Audience
-Password Protection + + +
-Email Authentification $100/mo. $100/mo. +
-IP Restriction $100/mo. $100/mo. +
-Monitors
-Check Interval 1m 30s 30s
+Monitor
 Number of monitors 20 +$15/mo./10 50 +$15/mo./10 50 +$15/mo./10
+Check Interval 1m 30s 30s
 Multi-region monitoring + + +
-Total regions 28 28 28
-Regions per monitor 6 28 28
+Total regions 27 27 27
+Regions per monitor 6 27 27
 Data retention 3 months 12 months 24 months
 Response logs + + +
 Private locations + +
 OTel Exporter + +
-Alerts
+Respond
 Slack, Discord, Email, Webhook + + +
 WhatsApp + + +
 PagerDuty + + +
 OpsGenie + + +
 Grafana OnCall + + +
 Number of notification channels 10 20 20
-Collaboration
+Status Pages
+Number of status pages 1 +$20/mo./each 5 +$20/mo./each 10 +$20/mo./each
+Number of components 20 50 500
+Maintenance status + + +
+Uptime history 3 months 12 months 24 months
+Subscribers + + +
+Slack Agent + + +
+Toggle numbers visibility + + +
+Custom domain + + +
+Custom theme $20/mo. + +
+Locale switcher + + +
+White Label $300/mo. $300/mo. +
+Status page audience
+Password Protection + + +
+Email Authentification $100/mo. $100/mo. +
+IP Restriction $100/mo. $100/mo. +
+Workspace
 Team members Unlimited Unlimited Unlimited
 Audit log + +
+Webhook endpoints 10 10 10
+Environment variables 100 100 100
 SSO/SAML $250/mo. $250/mo. $250/mo.
 Enterprise
-For teams that need more than what Scale offers — SOC2 reports , SAML/SSO , custom regions , higher monitor and status page limits , a dedicated SLA , custom contracts, and invoicing. We will tailor a plan to your requirements.
+For teams that need more than what Scale offers — SAML/SSO , custom regions , higher monitor and status page limits , a dedicated SLA , custom contracts, and invoicing. We will tailor a plan to your requirements.
 Contact us
 Frequently asked questions
 Do you offer a free plan? Yes. Our free Hobby plan includes one monitor , one status page with three components , and a minimum check interval of 10 minutes . No credit card required.
@@ -47,7 +50,7 @@ Is there a free trial? Yes. Sign in with GitHub or Google and start a 14-day Sta
 Do you offer refunds? Yes. If you are not happy with openstatus, reach out at ping@openstatus.dev within 30 days of your payment and we will issue a full refund — no questions asked.
 What billing options are available? All paid plans are available with monthly or annual billing. Choose annual billing to get 2 months free — Starter at $300/year ($25/mo), Pro at $1,000/year ($83/mo), and Scale at $5,000/year ($416/mo).
 Can I switch between monthly and annual billing? Yes. You can switch between monthly and annual billing at any time from your dashboard.
-What are add-ons and how are they billed? Add-ons are workspace-level settings like White Label , Custom Theme , Email Authentication , IP Restriction , extra status pages , and extra monitors . Once enabled, they apply to your entire workspace. Add-ons are billed monthly regardless of your plan's billing cycle.
+What are add-ons and how are they billed? Add-ons are workspace-level settings like White Label , Custom Theme , Email Authentication , IP Restriction , extra status pages , and extra monitors . Once enabled, they apply to your entire workspace. Add-ons follow your plan's billing cycle: monthly on a monthly plan, or annually on an annual plan, where each add-on costs 10× its monthly price (2 months free).
 Can I upgrade or downgrade my plan? Yes. You can upgrade or downgrade at any time from your dashboard. Changes take effect immediately, and billing is prorated.
 What currencies do you support? We support EUR and USD . Contact us at ping@openstatus.dev or book a call if you have questions about pricing in your currency.
 Can I cancel my subscription at any time? Yes. You can cancel anytime from your dashboard. Your plan stays active until the end of the current billing period, and you will not be charged again.

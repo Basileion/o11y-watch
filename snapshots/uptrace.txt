@@ -45,7 +45,7 @@ Charged at month end, or once you hit $400, whichever comes first. No mid-month 
 Volume discounts, automatically
 Rates start at $0.10/GB and drop to $0.016/GB at scale. The more you ingest, the less you pay per gigabyte. No negotiation, no enterprise call.
 Hard budget cap
-Set a monthly ceiling and Uptrace will never bill above it. Predictable for finance, safe for ops.
+Set a monthly budget and Uptrace never bills above it. When spend reaches it, ingestion and alerting pause until you raise it or the next cycle starts.
 No host or seat limits
 Add as many services, users, and hosts as you need. Pricing depends only on what you ingest.
 Generous free trial
@@ -81,14 +81,13 @@ Free evaluation period
 Terraform and Ansible automation
 Custom retention policies
 Dedicated support engineer
-SOC 2 certification on request
 Learn more or book a demo .
 Is Uptrace production-ready for large-scale environments? Yes. Uptrace is built on ClickHouse , a columnar database designed for petabyte-scale analytics. Customers run Uptrace in production with billions of spans per day.
 Both Uptrace Cloud and on-premises deployments support horizontal scaling, so you can add capacity as your traffic grows without re-architecting.
 How does Uptrace handle high cardinality? ClickHouse handles high-cardinality attributes (user IDs, request IDs, container names) efficiently thanks to columnar compression and sparse indexing.
 Unlike time-series databases that choke on high-cardinality labels, Uptrace stores spans and logs as structured events, so adding more unique attribute values does not degrade query performance.
-What happens if I exceed my monthly cap? Nothing breaks. You keep sending data and Uptrace keeps ingesting it. At the end of the billing cycle, any usage above your plan is charged at the standard per-GB rate.
-You can set budget alerts to get notified before you reach your cap, and you can always adjust your plan mid-cycle.
+What happens when I reach my monthly budget? Uptrace never bills above your budget. When your spend reaches it, Uptrace stops accepting new data and stops evaluating alerts until you raise the budget or the next billing cycle starts.
+Organization owners get an email when projected spend will exceed the budget, and again when it is reached. To keep data flowing, turn on dynamic sampling: Uptrace then samples traces so that projected spend stays within the budget.
 Can I try Uptrace without signing up? Yes. Explore our public live demo . No account needed.
 Is there a free tier? Yes, two options. Self-host Uptrace Community Edition for free forever with no limits.
 Or use Uptrace Cloud free up to 50 GB and 5,000 timeseries per month.

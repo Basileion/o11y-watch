@@ -1,55 +1,38 @@
-Mezmo Telemetry Pipeline Pricing for Every Team Size
+Contact Mezmo: Prove Agents on Your Production Work
 Solutions
 Resources
 About
 Sign in Get started
-Pricing built for AI-driven SRE
-No AI surcharges. No pay-per-query surprises. Just smarter telemetry.
-AI can help with incidents—but only if it gets clean, structured context. Mezmo prepares your telemetry so AI can find real root causes, not guess from noise.
-What's included in every plan
-Telemetry pipelines: Ingest and transform high-volume logs, metrics, and traces—via Mezmo Edge, OpenTelemetry, or direct connection. Automatically strip the noise that inflates LLM costs.
-AI-ready context: Automatic clustering of related events. We surface the specific "needles" in your haystack so AI (yours or ours) gets straight to the answer.
-Agentic root cause analysis: Our AI SRE agent investigates incidents and delivers the why behind outages—not just a flood of alerts.
-Full data control: Route, transform, and send telemetry anywhere. Own your data pipeline without vendor lock-in.
-Built-in RBAC: Our MCP/Agent has access controls built in. Users and agents can only inspect logs they’re authorized to access.
-Why Mezmo costs less than traditional AI observability
-Most AI observability tools charge you to store your data, then charge again every time you need AI assistance during an incident. With multiple tools, those costs add up fast.
-Mezmo works differently:
-AI RCA included – Our AI root cause analysis agent is part of your platform license. No metered queries.
-Context engineering – We deduplicate, cluster, and enrich telemetry before it reaches any model, reducing noise and preventing hallucinations.
-Model agnostic – Use our native agents or connect your own via the Model Context Protocol (MCP). Bring telemetry into your IDE or custom workflows at no extra cost.
-One Platform. Total Control. Intelligent Resolution.
-Mezmo is the only telemetry pipeline that optimizes your data for both humans and AI agents.
-Traditional AI Observability
-Mezmo
-AI Query Costs
-Pay per query
-Included
-Data Prep
-Raw logs sent to LLM
-Context-engineered telemetry
-Model Flexibility
-Vendor-locked
-Bring your own or use ours
-Pricing Model
-Usage-based surcharges
-Transparent platform pricing
-Frequently Asked Questions
-How is pricing calculated ?
-What if my data volume grows ?
-Can I use my own AI models ?
-Still have questions?
-We’re here to answer them
-Ask an expert
+Contact Mezmo
+Let&#8217;s scale what your agents can do in production.
+Give the agents you already use the coordination, memory, context, and control they need to take on more production work.
+Talk to an expert
+Tell us what you&#8217;re working toward. We&#8217;ll help you find the best place to start.
+Four problems between your agents and production, and what fixes each
+Limited coordination Agents and engineers can't see each other's steps. Fixed by Ledger
+Inconsistent results Answers depend on the agent, the prompt, or who asked. Fixed by Memory
+Rising cost Token and API spend climbs with every investigation. Fixed by Insights
+Unsafe delegation You can't give an agent access without knowing what it will touch. Fixed by Governance
+What you'll get from the conversation
+Name your costliest problem
+Find where coordination, consistency, cost, or access hurts most today.
+Walk through an incident
+Trace a recent incident to see where it broke down.
+See how the capabilities fit
+Ledger, Memory, Insights, and Governance, one for each problem.
+Leave with a first step
+Plug into your agents, work it through with us, or run it in production.
 Platform
 Agentic SRE
 Governance
+Insights
 Integrations
-Pricing
-Talk to an engineer
-SRE agent for root cause
-AI-ready context engineering
-OTel Migrations
+Contact
+Talk to us
+Root cause analysis
+Context engineering
+Postmortems
+OpenTelemetry migrations
 For developers
 For platform engineers
 For site reliability engineers
@@ -59,14 +42,13 @@ Support
 Blog
 Recipes
 Learn
-Demos
+Videos
 Events
 Resource library
 Company
 News
 Culture
 Customers
-Partners
 Legal
 Security & compliance
 Privacy policy

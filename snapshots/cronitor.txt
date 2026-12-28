@@ -1,48 +1,39 @@
-Simple Pricing | Cronitor
-Simple Pricing
-The Business plan starts with a 14 day free trial — then pay monthly based on your actual usage.
+Pricing | Monitor.io
+Cronitor is now Monitor.io. Same team, same platform.
+Learn more →
+&times;
+Start free. Pay for the monitors you need.
 Hacker
 $0 free forever
-Limited monitoring for homelabs and small projects.
+For side projects and homelabs.
 5 monitors
+1 user
 Email and Slack alerts
 Basic status page
-No SMS alerts
-No premium integrations
-Get Started
+Start free
 Business
-$2 /mo per monitor
-$5 /mo per user
-14 day free trial, then pay only for the monitors and users you have.
-All 11 alert integrations
+$2 /monitor per month
+For production teams.
+Unlimited monitors
+Unlimited users
 SMS and on-call alerts
-12 month data retention
-Unlimited API requests
-SAML SSO (+$5/mo per user)
-Volume-based discounts
+12+ integrations
 Email and chat support
+ADD-ONS
+SSO and SCIM $100 /mo
+Branded status page $25 /mo
+Analytics & error events $10 /mo per 100,000
 Start Free Trial
-no commitments — switch plans or cancel anytime
+14 day free trial, no contract
 Enterprise
-from $6,000 /yr annual invoice billing
-Enterprise-grade service and support for your team.
-Custom features
-Custom integrations
-Dedicated engineer
-Priority support
-Flexible invoice billing
-Contact Us
-BUSINESS PLAN / HOW THE BILL IS CALCULATED * * * * *
-MONITORS
-20 &times; $2/mo per monitor
-= $40/mo
-USERS
-3 &times; $5/mo per user
-= $15/mo
-YOUR BILL
-$55 /mo
-billed monthly, no contract
-No base fee or minimum — pay only for the monitors and users you use; rates for status pages, browser checks, and RUM events are listed below.
+from $6,000 /yr
+For companies with custom needs.
+Custom monitor pricing
+SSO and SCIM
+Custom features and integrations
+Dedicated engineer and priority support
+Annual invoice billing
+Talk to us about Enterprise
 COMPARE PLANS * * * * *
 Features and Pricing
 Every plan includes cron, heartbeat, website, and API monitoring, plus email and chat alerts. Compare the features and limits that vary by plan.
@@ -61,7 +52,7 @@ Fastest check frequency
 ALERTS
 Email and chat alerts Slack, Discord, Teams, webhooks
 SMS alerts
-On-call integrations PagerDuty, Datadog On-Call, OpsGenie, Splunk On-Call
+On-call integrations PagerDuty, Datadog On-Call, OpsGenie, Jira Service Management, Splunk On-Call
 STATUS PAGES
 Status pages
 Unlimited
@@ -74,10 +65,9 @@ Private page
 $50 /mo per page
 TEAM & ACCESS
 Dashboard users
-SAML single sign-on
-+$5 /mo per user
+SSO and SCIM added when SAML or SCIM is set up
+$100 /mo
 Admin, user and read-only roles
-SCIM provisioning
 FROM THE FIELD * * * * *
 * * * * *
 Monitoring for Developers

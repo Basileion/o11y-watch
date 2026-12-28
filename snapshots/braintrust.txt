@@ -10,7 +10,7 @@ Start now. Instrument when you’re ready.
 No credit card required. Free usage is included for traces, evals, and your whole team.
 Sign up
 Start building for free
-Model credits
+Braintrust credits
 Processed data
 Scores
 Data retention
@@ -18,8 +18,7 @@ Features
 Starter
 For everyone
 $0 / month
-$10 credits
-+ tok rates
+10 Braintrust credits
 1 GB processed data
 + $4/GB
 10k scores
@@ -30,7 +29,7 @@ Sign up No credit card required
 Pro
 For AI native teams
 $249 / month
-$100 credits
+100 Braintrust credits
 5 GB processed data
 + $3/GB
 50k scores
@@ -53,10 +52,9 @@ Core platform
 Tracing, evaluation, and storage infrastructure for your AI stack.
 Platform fee
 Custom
-Model credits Your monthly model credit covers AI features like Topics, as well as any built-in models you use without your own API key.
-$10 credits / month included then token rates
-$100 credits / month included then token rates
-Custom then token rates
+Braintrust credits Your monthly Braintrust credits cover Loop, Patterns, and features that use built-in models, such as Topics and playgrounds. Loop and Patterns use credits even with your own provider key.
+10 credits / month included then +$1/credit
+100 credits / month included then +$1/credit
 1 GB / month included then +$4/GB
 5 GB / month included then +$3/GB
 Scores Scored outputs from LLM-as-a-judge, autoevals, or custom code scorers.
@@ -70,7 +68,9 @@ Experiments
 Datasets
 Human review scores Configurable human annotation scores that your team fills in manually when reviewing traces.
 1 per project
-Loop agent Braintrust's built-in AI agent that can run evaluations, generate test cases, and iterate on prompts autonomously.
+Patterns Patterns finds recurring issues across your traces and suggests fixes backed by trace evidence. Loop and Patterns consume Braintrust credits based on the effort required to complete each task. See credit estimates .
+Using Braintrust credits Credit usage details
+Loop agent Braintrust's built-in AI agent that can run evaluations, generate test cases, and iterate on prompts autonomously. Loop and Patterns consume Braintrust credits based on the effort required to complete each task. See credit estimates .
 Playground annotations Provide feedback on playground outputs to quickly optimize prompts.
 Customization
 Dashboards, custom charts, and views to understand your system in production.
@@ -130,6 +130,9 @@ If you have any additional questions, please contact us
 Which plan is right for me?
 What does processed data mean?
 What are scores?
+What are Braintrust credits?
+What happens when I run out of credits?
+Do Loop and Patterns use credits with my own provider key?
 How do I track my usage?
 How does billing work?
 Do you offer discounts for startups?

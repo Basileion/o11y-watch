@@ -15,7 +15,7 @@ Unlimited Users
 Core
 For production projects. Longer data access and unlimited users.
 $29 / month
-Discounts: Startups, EDU, OSS
+Discounts: Startups, EDU
 Everything in Hobby
 100k units / month included, additional: $8/100k units. Lower with volume ( pricing calculator )
 90 days data access
@@ -49,12 +49,13 @@ Custom rate limits
 Uptime SLA
 Support SLA
 Named lead support engineer
-Yearly Commitment
-Custom Volume Pricing
-Architecture reviews
+Yearly commitment
+Optional
+Available on any paid plan (Core, Pro, or Enterprise) starting from a minimum contract value.
+Custom volume pricing
 Billing via AWS Marketplace
-Billing via Invoice
-Vendor Onboarding
+Billing via invoice
+Vendor onboarding
 Feature comparison
 LLM Application & Agent Tracing
 Traces and Graphs (Agents)
@@ -64,12 +65,12 @@ Token and Cost Tracking
 Native Frameworks Integrations
 SDKs (Python, JavaScript)
 OpenTelemetry (Java, Go, custom)
-Proxy-based Logging (via LiteLLM)
+Proxy-based Logging (via Langfuse AI Gateway, LiteLLM, etc.)
 Custom via API
 Included usage 50k units
 Additional usage
-Custom Usage Pricing
 Multi-modal Free while in beta
+External media storage (S3)
 Access to historical data 30 days
 Ingestion throughput 1,000 requests / min
 Langfuse AI
@@ -103,6 +104,9 @@ Alerts 2 alerts
 Collaboration
 Projects Unlimited
 Users 2
+AI Gateway
+MCP Gateway
+Group-based Budgets, Policies, Rate Limits, and Guardrail Targets
 API
 Extensive Public API
 Rate limit (General API) 30 requests / min
@@ -121,8 +125,9 @@ Ask AI
 Community (GitHub)
 Private Slack / MS Teams channel
 Named Lead Support Engineer
-Onboarding & Architectural guidance
-Response time SLO n/a
+Onboarding support
+Architecture reviews
+Response time SLO (Severity 1) Best effort
 Security
 Data region US, EU, or JP
 AWS PrivateLink
@@ -132,6 +137,8 @@ Enterprise SSO (e.g. Okta, AzureAD/EntraID)
 Client-side data masking
 Project-level RBAC
 SCIM API for automated user provisioning
+IAM role authentication for Amazon S3
+IAM role authentication for Amazon Bedrock
 Billing
 Subscription management
 Payment methods
@@ -140,10 +147,12 @@ Compliance
 Contracts Standard T&Cs & DPA
 Data processing agreement (GDPR)
 SOC2 Type II & ISO27001 reports
+ClickHouse ISO/IEC 27701:2025 certification coverage
 HIPAA-ready region
 InfoSec/legal reviews
 Included usage 100k units
 Additional usage $8/100k units. Lower with volume ( pricing calculator )
+Custom volume pricing Yearly Commitment
 Access to historical data 90 days
 Ingestion throughput 4,000 requests / min
 Halo usage limits Medium
@@ -152,31 +161,31 @@ Alerts 20 alerts
 Users Unlimited
 Rate limit (General API) 100 requests / min
 Rate limit (Datasets API) 200 requests / min
-Rate limit (Metrics API v2) 100 requests / hour
+Rate limit (Metrics API v2) 200 requests / hour
 Rate limit (Observations API v2) 100 requests / min
 Rate limit (Legacy Metrics API) 2,000 requests / day
-Response time SLO 48h
-Subscription management Self-serve
-Payment methods Credit card
-Contract duration Monthly
+Subscription management Self-serve, or contact sales for Yearly Commitment
+Payment methods Credit card, Invoice (Yearly Commitment)
+Contract duration Monthly or Yearly Commitment
+Billing via AWS Marketplace Yearly Commitment
+Vendor onboarding Yearly Commitment
 Access to historical data 3 years
 Ingestion throughput 20,000 requests / min
 Halo usage limits High
 Protected Deployment Labels Teams add-on
 Human Annotation Queues
 Alerts 50 alerts
+Group-based Budgets, Policies, Rate Limits, and Guardrail Targets Teams add-on
 Rate limit (General API) 1,000 requests / min
 Rate limit (Datasets API) 1,000 requests / min
-Rate limit (Metrics API v2) 500 requests / hour
+Rate limit (Metrics API v2) 1,000 requests / hour
 Rate limit (Observations API v2) 1,000 requests / min
 Scheduled Batch Export to Blob Storage Teams add-on
 Private Slack / MS Teams channel Teams add-on
-Response time SLO 48h, Teams add-on: 24h
 Data region US, EU, JP, or HIPAA
 Enterprise SSO (e.g. Okta, AzureAD/EntraID) Teams add-on
 SSO enforcement Teams add-on
 Project-level RBAC Teams add-on
-Custom Usage Pricing Available with Yearly Commitment
 Ingestion throughput Custom
 Alerts 100 alerts
 Rate limit (General API) Custom
@@ -184,17 +193,14 @@ Rate limit (Datasets API) Custom
 Rate limit (Metrics API v2) Custom
 Rate limit (Observations API v2) Custom
 Rate limit (Legacy Metrics API) Custom
-Response time SLO Custom
-Subscription management Self-serve, Contact sales for Yearly Commitment
-Payment methods Credit card, Invoice
-Contract duration Yearly Commitment
-Billing via AWS Marketplace Yearly Commitment
+Architecture reviews Yearly Commitment
+Response time SLO (Severity 1) Committed: 1h (24/7); pay-as-you-go: Best effort
 Contracts Talk to Sales
 InfoSec/legal reviews Yearly Commitment
 Hobby Core Pro Enterprise
 100k units
 $8/100k units. Lower with volume ( pricing calculator )
-Available with Yearly Commitment
+Yearly Commitment
 Free while in beta
 90 days
 3 years
@@ -212,22 +218,20 @@ Teams add-on
 100 requests / min
 1,000 requests / min
 200 requests / min
-100 requests / hour
-500 requests / hour
+200 requests / hour
+1,000 requests / hour
 2,000 requests / day
-48h
-48h, Teams add-on: 24h
+Best effort
+Committed: 1h (24/7); pay-as-you-go: Best effort
 US, EU, or JP
 US, EU, JP, or HIPAA
-Self-serve
-Self-serve, Contact sales for Yearly Commitment
-Credit card
-Credit card, Invoice
-Monthly
+Self-serve, or contact sales for Yearly Commitment
+Credit card, Invoice (Yearly Commitment)
+Monthly or Yearly Commitment
 Standard T&Cs & DPA
 Talk to Sales
 Pricing Calculator
-Enter your monthly billable units to see the graduated pricing breakdown.
+Enter your monthly billable units (the total number of traces, observations, scores, and facet results).
 Plan
 Monthly Units
 $29.00
@@ -246,26 +250,41 @@ Cost
 50M+ units $6/100k — —
 Total $4.00/100k 200,000 $8.00
 Discounts
-Early-stage startups 50% off, first year Learn more and apply
-Research / Students Up to 100% off, limits apply Learn more and apply
-Non-profits USD 199 in credits / month Learn more and apply
-Open-source projects USD 300 in credits / month, first year
-Reach out to support@langfuse.com to apply for a discount. We want all startups, educational users, non-profits and open source projects to build with Langfuse and are happy to work with you to make that happen.
+Early-stage startups US$2,000 in credits, first year Learn more and apply
+Research / Students US$2,000 in credits Learn more and apply
+See how to redeem a discount code , or reach out to support@langfuse.com if you have questions about a discount. We want all startups and educational users to build with Langfuse and are happy to work with you to make that happen.
 FAQ
 What is the easiest way to try Langfuse?
 You can view the public example project or sign up for a free account to try Langfuse with your own data. The Hobby plan is completely free and does not require a credit card.
 Can I self-host Langfuse for free?
+Yes, Langfuse is open source and you can self-host Langfuse for free. Use docker compose to run Langfuse locally, or use one of our templates to self-host Langfuse in production on Kubernetes. Check out the self-hosting documentation to learn more.
 What is a billable unit?
+Each trace, observation, score, and facet result counts as one billable unit. See how to track billable units .
 How does the graduated pricing work?
+Our graduated pricing means you pay different rates for different volume tiers. The first 100k units are included in paid plans, then you pay $8/100k for units 100k–1M, $7/100k for 1M–10M units, $6.5/100k for 10M–50M units, and $6/100k for 50M+ units. This ensures you get better rates as you scale up your usage. Use the pricing calculator to estimate your bill.
 What is the difference between data access and data retention?
+Data access is set by your plan and determines how many days of historic data you can view (Hobby: 30 days, Core: 90 days, Pro and Enterprise: 3 years). Older data is still stored and becomes accessible again when you upgrade. Data retention is a separate, opt-in feature on Pro and Enterprise that permanently deletes data after a custom period. See data access vs. data retention .
 How can I reduce my Langfuse Cloud bill?
+You can reduce usage by ingesting less traces and observations, creating fewer scores, or triggering fewer facet results in Topics. See the cost-cutting guide for examples. Graduated pricing also lowers the rate per 100,000 units as volume grows.
 How does Langfuse pricing compare to LangSmith, Braintrust, Arize, and Datadog?
+On a representative workload, Langfuse Cloud is cheaper than LangSmith , Braintrust , Arize , and Datadog Agent Observability . Open the editable pricing comparison sheet to fill in your own assumptions and check the numbers for your workload. For product-by-product differences, see the comparison pages . Langfuse is also open source , based on OpenTelemetry for interoperability, self-hostable at the same scale as Langfuse Cloud, and model- and framework-agnostic.
 When do I get billed?
+You get one bill each month. We charge your Core, Pro, or Team plan at the start of the month. We charge for your usage at the end of the month. The bill you get at the start of the month shows two things: the plan cost for the new month and the usage from last month.
+Can I choose a yearly commitment?
+Yearly commitments are always available for Enterprise; Core, Pro, and Teams customers can also choose a yearly commitment if they meet the minimum contract value threshold.
 What are Langfuse Cloud Credits, and how do they affect me?
+A Langfuse Cloud Credit is a prepaid unit of credit, equal to one (1) US dollar, to be applied to a customer's use of Langfuse Cloud. Credits are drawn down according to the then-current pricing at langfuse.com/pricing . Langfuse Cloud Credits only apply to customers with a committed spend contract for Langfuse Cloud. If you have questions about your credit balance, drawdown schedule, or committed spend contract, please contact your account team. If you use Langfuse Cloud on a Pay-as-you-Go basis, Langfuse Cloud Credits do not apply to you. Credits from the discount programs are separate and apply to any paid plan.
 Can I set up alerts on the usage fees?
+Yes, you can configure spend alerts to receive email notifications when your organization's spending exceeds predefined monetary thresholds. This helps you monitor costs and take action before unexpected charges occur. Navigate to your organization settings and the Billing tab to configure spend alerts. Learn more in our spend alerts documentation .
 How can I manage my subscription?
+You can manage your subscription through the organization settings in Langfuse Cloud or by using this Customer Portal .
 Can I purchase Langfuse through AWS Marketplace?
+Yes. Core, Pro, and Enterprise customers with a yearly commitment can bill via AWS Marketplace or invoice. Talk to us to request a private offer.
 Can I redline the contracts?
+Yes, we offer customized contracts for Langfuse Enterprise customers with a yearly commitment. Please contact sales for more details. The default plans are affordable as they are designed to be self-serve on our standard terms.
 Where is the data stored?
+Langfuse Cloud is hosted on AWS and data is stored in the US, EU, or Japan depending on your selection. Enterprise customers can also choose a HIPAA-compliant US region. See our security and privacy documentation for more details.
 I have security questions, where to start?
-Ask anything else
+We publish almost all of our security documentation and controls. Please refer to our security documentation for more details.
+Your question Ask anything else
+Ask

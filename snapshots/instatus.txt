@@ -1,94 +1,162 @@
 Space for all
 Use for free. Upgrade for hyper powers.
-Compare Instatus plans and features to find the right plan for you
+Continue with Google or use email
+Free forever plan · no card needed
+Use email
 Choose your plan
-Yearly
-25% off
-Starter
-Free
-Pro
-/ month
-Business
-Features Start free Start free Start trial Start trial Start trial Start trial
-Monitors
-15
-50
-1,000
-Checks
-2 min
-30 sec
-Alerts
-Email
-Email & SMS
-SMS & Calls
-Team members
-On-call members
-20
+Compare Instatus plans and features to find the right plan for you Monthly Yearly 25% off
+One plan per team. Switch plans or cancel any time. Starter $0 $0 free forever
+A first status page and a handful of monitors.
+Start free
+Pro $15 $15 /month, billed yearly
+One product on your own domain, with 30-second checks.
+Start trial 14 days free
+Business $225 $225 /month, billed yearly
+Up to 3 pages of any type, SSO and the whole team on call.
+Start trial 30 days free
+Monitoring
+Monitors 15 50 1,000
+Checks 2 min 30 sec 30 sec
+Alerts Email Email & SMS SMS & Calls
+Team
+Team members 5 50
+On-call members 2 20 50
 SAML SSO
-Status page type
-Public
-All
+Status pages
+Status pages 1+ 1+ 3+
+Private page +$ 22.50 add-on
 Custom domain
+Subscribers 200 5,000 25,000
+Compare every feature
+Monthly Yearly 25% off
+One plan per team. Switch plans or cancel any time.
+Pro
+$15 $15 /month, billed yearly
+Monitors Add up to 50 monitors to check your websites, APIs and services.
+50
+Checks Each monitor runs every 30 seconds, so outages are caught sooner.
+30 sec
+Alerts Alerts go out by SMS as well as email, push, webhooks, Slack, Teams, Discord and Google Chat.
+SMS goes through your own provider, such as Twilio.
+Phone calls start on Business.
+Email & SMS
+Team members Invite up to 50 teammates.
+We support multiple permission levels.
+On-call members Up to 20 teammates can be on call, with routing rules and escalation policies.
+20
+SAML SSO SAML SSO isn’t included on Pro. Your team signs in with magic links, email and password, or Google.
+SAML SSO starts on Business.
+Status pages One upgraded status page per Pro project.
+Upgrade more projects to get more pages.
 1+
-3+
-Subscribers
-200
+Private page Make your Pro page private with a paid add-on.
++$ 22.50 add-on
+Custom domain Your Pro status page can use your own domain.
+Upgrade more projects separately to get more custom domains.
+Subscribers Up to 5,000 people can subscribe to your status page.
 5,000
+Starter
+$0 $0 free forever
+Monitors Add up to 15 monitors to check your websites, APIs and services.
+Pro allows 50 and Business 1,000.
+15
+Checks Each monitor runs every 2 minutes.
+Pro and Business check every 30 seconds.
+2 min
+Alerts Alerts go out by email, push, webhooks, Slack, Teams, Discord and Google Chat.
+SMS alerts start on Pro.
+Email
+Team members Invite up to 5 teammates.
+Pro allows 50, and Business has no limit.
+On-call members Up to 2 teammates can be on call.
+Pro allows 20 and Business 50.
+SAML SSO SAML SSO isn’t included on Starter. Your team signs in with magic links, email and password, or Google.
+Status pages Start with one public status page.
+Create more projects to publish more pages.
+Private page Private pages aren’t included on Starter, which has public pages only.
+Pro can add one, and Business includes them.
+Custom domain Custom domains aren’t included on Starter.
+They start on Pro.
+Subscribers Up to 200 people can subscribe to your status page.
+Pro allows 5,000 and Business 25,000.
+200
+Business
+$225 $225 /month, billed yearly
+Monitors Add up to 1,000 monitors to check your websites, APIs and services.
+1,000
+Alerts Alerts go out by SMS and phone call, as well as email, push, webhooks, Slack, Teams, Discord and Google Chat.
+SMS & Calls
+Team members Invite as many teammates as you need.
+On-call members Up to 50 teammates can be on call.
+Enterprise can support more on-call members.
+SAML SSO Your team signs in to the dashboard and private status pages with SAML SSO.
+We support all major SAML and OIDC providers.
+Status pages Three upgraded status pages of any type are included.
+For more, upgrade to Enterprise.
+3+
+Private page Private pages are included. Business gets three upgraded status pages of any type.
+Custom domain Business includes custom domains for its 3 upgraded status pages.
+For even more, move to Enterprise.
+Subscribers Up to 25,000 people can subscribe to your status page.
 25,000
-15 Monitors
-2 min checks
-Email alerts
-5 team members
-2 on-call members
-No SAML SSO
-Public status page
-No custom domain
-200 subscribers
-Sign up free
-50 Monitors
-30 sec checks
-Email & SMS alerts
-50 team members
-20 on-call members
-1+ custom domain
-5,000 subscribers
-1,000 Monitors
-SMS & Calls alerts
-team members
-50 on-call members
-All status pages
-3+ custom domain
-25,000 subscribers
-Enterprise Enterprise Enterprise Enterprise
+Enterprise. Custom limits for large teams.
+Contact us Book a demo
 SCIM Directory Sync
-Priority customer support
-99.99% Uptime SLA
 Multiple SSO connections
+Two-factor authentication
+Custom data retention
+99.99% Uptime SLA
+Priority customer support
+On-call and escalations
+Observability at volume
 Custom contracts
 Custom policies
-Contact us Book a demo
-Enterprise
-Instatus customers
-Our Customers
-Calculate your savings Simplify & save
-Replace 3 DevOps services with Instatus. Simplify and save!
-Monitoring
-50 monitors
-Pingdom
-Incident response
-10 team members
-PagerDuty
-Status page
-1,000 subscribers
-Atlassian Statuspage
-Total bill
-/ mo
-Incident escalations
-Start free
+Custom DPAs and SLAs
+Pay by invoice or PO
+Replace five tools. Save $533 $533 every month.
+Migrate from Statuspage
+What five tools cost Pingdom Pingdom Better Stack Datadog UptimeRobot StatusCake
+50 monitors 10 monitors $15 50 monitors $65 100 monitors $124 1,000 monitors $1,079
+$65
+Sentry Sentry Bugsnag Rollbar Raygun Airbrake
+50K errors 50K errors $26 100K errors $50 500K errors $185 1M errors $315
+$26
+Datadog Datadog New Relic Grafana Cloud SigNoz Axiom
+50 GB of logs 10 GB of logs $26 50 GB of logs $130 250 GB of logs $650 500 GB of logs $1,300
+$130
+PagerDuty PagerDuty incident.io Rootly Squadcast FireHydrant
+10 people on call 5 people $125 10 people $233 25 people $1,000 50 people $4,000
+$233
+Statuspage Statuspage Status.io Better Stack Sorry incident.io
+1,000 subscribers 250 subscribers $29 1,000 subscribers $99 5,000 subscribers $399 25,000 subscribers $1,499
+$99
+Pingdom Pingdom Better Stack Datadog UptimeRobot StatusCake
+Combined $553 $553 /month
+Instatus Pro $20 $20 /month
+Everything above, in one place. Everything on the left, in one place. Uptime monitoring
+Error tracking
+Logs, metrics and traces
+On-call schedules and alerts
+Branded status page
+List prices, late 2026: Pingdom Synthetics, Sentry Team, Datadog Logs at 1 KB a line, PagerDuty Starter, Statuspage Startup.
 Frequently Asked Questions
-Do you offer discounts?
-Yes. When you pay for a year up front, you’ll get three months free. Also if you’re a non-profit organization or an open-source project, you can email us to get a free Pro account.
-Can we cancel at any time?
-What payment methods do you accept?
-Is billing per team or per project?
-Have more questions?
+Ask us a question and we’ll be happy to help!
+Do you offer discounts? −
+Yes. When you pay for a year up front, you get 25% off, which is three months free. Also if you’re a non-profit organization or an open-source project, you can email us to get a free Pro account.
+Can we cancel at any time? +
+Yes, you can cancel at any time. Your plan stays active until the end of the period you paid for, and if you paid for a year, you can request a refund of the unused months when you cancel.
+What payment methods do you accept? +
+We process payments through Paddle, so you can pay with all major credit and debit cards, PayPal, Apple Pay, and Google Pay. Business and Enterprise customers can also pay by wire transfer — just email support@instatus.com.
+Is billing per team or per project? +
+Per team. One plan covers all your projects, with one card and one invoice. On Pro, each project is a line on that plan, and Private access and Select audience are add-ons for a project. Business is one price for the whole team, with every page type included.
+Have more questions? +
+Teams that can’t go down run on Instatus
+status.sketch.com
+status.dovetail.com
+denostatus.com
+status.coderabbit.ai
+status.polymarket.com
+status.moderntreasury.com
+I recommend it for anyone who wants a no‑frills blazing fast status page. Guillermo Rauch CEO, Vercel
+Instatus came as the clear winner. They have a rich feature set, a gorgeous UI, and are one of the cheaper options. Elliot Graebert Skydio
+If I ever have a question or a problem, it’s resolved super quickly. It really felt like a partnership. Chris Howard Stytch

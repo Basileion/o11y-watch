@@ -1,11 +1,15 @@
 [
  {
   "id": "sentry",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 157,
+  "removed": 131
  },
  {
   "id": "datadog",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 62,
+  "removed": 31
  },
  {
   "id": "newrelic",
@@ -13,15 +17,21 @@
  },
  {
   "id": "grafana",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 19,
+  "removed": 4
  },
  {
   "id": "honeycomb",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 14,
+  "removed": 7
  },
  {
   "id": "betterstack",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 370,
+  "removed": 176
  },
  {
   "id": "axiom",
@@ -33,7 +43,9 @@
  },
  {
   "id": "bugsnag",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 2,
+  "removed": 2
  },
  {
   "id": "honeybadger",
@@ -41,29 +53,39 @@
  },
  {
   "id": "raygun",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 112,
+  "removed": 186
  },
  {
   "id": "appsignal",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 43,
+  "removed": 5
  },
  {
   "id": "uptimerobot",
   "status": "changed",
-  "added": 4,
-  "removed": 4
+  "added": 10,
+  "removed": 7
  },
  {
   "id": "checkly",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 195,
+  "removed": 135
  },
  {
   "id": "cronitor",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 29,
+  "removed": 39
  },
  {
   "id": "healthchecks",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 5,
+  "removed": 5
  },
  {
   "id": "pingdom",
@@ -75,7 +97,9 @@
  },
  {
   "id": "hyperping",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 71,
+  "removed": 34
  },
  {
   "id": "logzio",
@@ -87,11 +111,15 @@
  },
  {
   "id": "mezmo",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 28,
+  "removed": 46
  },
  {
   "id": "coralogix",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 38,
+  "removed": 23
  },
  {
   "id": "elastic",
@@ -99,35 +127,51 @@
  },
  {
   "id": "signoz",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 32,
+  "removed": 30
  },
  {
   "id": "uptrace",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 3,
+  "removed": 4
  },
  {
   "id": "dash0",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 53,
+  "removed": 49
  },
  {
   "id": "posthog",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 16,
+  "removed": 5
  },
  {
   "id": "logrocket",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 1,
+  "removed": 1
  },
  {
   "id": "atatus",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 11,
+  "removed": 11
  },
  {
   "id": "site24x7",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 0,
+  "removed": 1
  },
  {
   "id": "instatus",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 130,
+  "removed": 62
  },
  {
   "id": "incidentio",
@@ -135,35 +179,51 @@
  },
  {
   "id": "pagerduty",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 168,
+  "removed": 159
  },
  {
   "id": "rootly",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 11,
+  "removed": 12
  },
  {
   "id": "langfuse",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 56,
+  "removed": 37
  },
  {
   "id": "helicone",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 2,
+  "removed": 2
  },
  {
   "id": "openstatus",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 11,
+  "removed": 8
  },
  {
   "id": "glitchtip",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 1,
+  "removed": 6
  },
  {
   "id": "splunk",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 109,
+  "removed": 27
  },
  {
   "id": "dynatrace",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 130,
+  "removed": 132
  },
  {
   "id": "middleware",
@@ -171,17 +231,21 @@
  },
  {
   "id": "last9",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 26,
+  "removed": 39
  },
  {
   "id": "oneuptime",
   "status": "changed",
-  "added": 10,
-  "removed": 2
+  "added": 6,
+  "removed": 6
  },
  {
   "id": "sematext",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 55,
+  "removed": 187
  },
  {
   "id": "loggly",
@@ -193,19 +257,26 @@
  },
  {
   "id": "groundcover",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 58,
+  "removed": 6
  },
  {
   "id": "observe",
-  "status": "unchanged"
+  "status": "error",
+  "err": "HTTP 403"
  },
  {
   "id": "openobserve",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 28,
+  "removed": 28
  },
  {
   "id": "parseable",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 9,
+  "removed": 11
  },
  {
   "id": "graylog",
@@ -213,7 +284,9 @@
  },
  {
   "id": "scoutapm",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 35,
+  "removed": 0
  },
  {
   "id": "airbrake",
@@ -226,8 +299,8 @@
  {
   "id": "bugsink",
   "status": "changed",
-  "added": 2,
-  "removed": 4
+  "added": 24,
+  "removed": 15
  },
  {
   "id": "exceptionless",
@@ -237,17 +310,19 @@
   "id": "ohdear",
   "status": "changed",
   "added": 29,
-  "removed": 29
+  "removed": 34
  },
  {
   "id": "updown",
   "status": "changed",
-  "added": 23,
-  "removed": 20
+  "added": 34,
+  "removed": 34
  },
  {
   "id": "statusgator",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 12,
+  "removed": 0
  },
  {
   "id": "statuspage",
@@ -255,7 +330,9 @@
  },
  {
   "id": "ilert",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 7,
+  "removed": 40
  },
  {
   "id": "squadcast",
@@ -271,34 +348,55 @@
  },
  {
   "id": "langsmith",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 17,
+  "removed": 15
  },
  {
   "id": "braintrust",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 12,
+  "removed": 9
  },
  {
   "id": "arize",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 23,
+  "removed": 18
  },
  {
   "id": "opik",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 13,
+  "removed": 12
  },
  {
   "id": "laminar",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 35,
+  "removed": 19
  },
  {
   "id": "portkey",
-  "status": "unchanged"
+  "status": "error",
+  "err": "HTTP 404"
  },
  {
   "id": "wandb",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 7,
+  "removed": 2
  },
  {
   "id": "lunary",
-  "status": "unchanged"
+  "status": "changed",
+  "added": 15,
+  "removed": 8
+ },
+ {
+  "id": "spike",
+  "status": "changed",
+  "added": 7,
+  "removed": 8
  }
 ]

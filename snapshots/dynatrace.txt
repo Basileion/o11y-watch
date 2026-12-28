@@ -1,140 +1,145 @@
-Full platform access, zero surprises
+Use what you need, control what you spend
 Scale confidently with commitment-based pricing on the Dynatrace platform.
-Try it free
-One commitment. Total flexibility.
+Pricing by capability Manage your costs
+How pricing works
+Commit once at the platform level. Usage draws down your commitment at the rates on your rate card.
 One annual commitment
 Make an annual commitment at the platform level—not per capability or per month. The more you commit, the more you save.
-Every capability, unlocked day one
-Use what you need—everything draws down from your commitment at transparent rate-card pricing. No overage premiums or surprise costs.
+Use what you need
+Everything draws down from your commitment at transparent rate card pricing.
 Control your consumption
 Get real-time visibility, automated forecasting, and alerts on sudden usage changes. All built in, no setup required.
-How pricing works
-Application and Infrastructure Observability
-End-to-end observability for applications and infrastructure. Extendable with Log Analytics, Digital Experience Monitoring, Code Monitoring, and Application Security.
-Choose Foundation or Infrastructure for infrastructure only, Full-Stack for both application and infrastructure observability.
+Pricing by capability
+All
+Application & Infrastructure Observability
+Log Analytics
+Telemetry
+AI
+Real User Monitoring
+Synthetic Monitoring
+Application Security
+Capability List price (USD)
+Expand all capabilities
+Observability for traditional and cloud-native workloads. For data ingested via OpenTelemetry, Prometheus, and APIs, see Telemetry pricing .
+For hosts Cloud instances · Virtual Machines
 Foundation & Discovery
-Basic infrastructure monitoring and IT inventory.
-$7 / mo
-per host*
+Basic infrastructure monitoring and IT inventory. $7 / mo Per host Details
 Basic host health indicators
 Host and process topology detection
-Filesystem monitoring (ex: disk usage)
-OS services monitoring
-Collection and correlation of logs in context
-*Billed at $0.01 per hour per host
+Filesystem and OS services monitoring
+Rates
+$0.01 per hour for any size host
 Infrastructure Monitoring
-Infrastructure observability for cloud, hyperscaler, and data center.
-$29 / mo
+Infrastructure observability for cloud, hyperscaler, and data center. $29 / mo Per host Details
 Everything included in Foundation & Discovery
 Process, disk, memory, and network analysis
-Custom metrics for extensibility
-*Billed at $0.04 per hour per host
+4.4M custom metric data points included*
+$0.04 per hour for any size host
+Includes
+4.4M custom metric data points
+* Included as 1,500 custom metric data points per host in each 15-minute interval.
 Full-Stack Monitoring
-Comprehensive observability for apps, microservices, and infrastructure.
-$58 / mo
-per 8 GiB host*
+End-to-end observability across application, infrastructure, and code. $58 / mo Per 8 GiB host Details
 Everything included in Infrastructure Monitoring
-APM
-Automated root cause analysis for E2E transactions
+Application performance monitoring
+Automated root-cause analysis for E2E transactions
 Code-level profiling
 Kubernetes Platform Monitoring
-OpenTelemetry metrics and traces
-10 days of trace data retention, extendable to 10 years
-*Billed at $0.01 per memory-GiB-hour
-View full rate card
-Container Observability
-Observability of cloud-native containerized environments, from infrastructure to application, down to the code level. Extendable with Real User Monitoring, Log Analytics, and Application Security.
-Visibility into Kubernetes clusters, nodes and workloads.
-$1.40 / mo
-per pod*
+67 GiB trace volume included*
+21M custom metric data points included*
+$0.01 per memory-GiB-hour
+67 GiB trace volume
+21M custom metric data points
+* Included as 3,000 KiB of traces and 900 custom metric data points per GiB of memory in each 15-minute interval.
+For containers Kubernetes · Serverless
+Visibility into Kubernetes clusters, nodes, and workloads. $1.40 / mo Per pod Details
 Kubernetes metrics and events: CPU, memory, network, and more
 Health views and explorative analysis with data in context
 Resources and topology
-Included on hosts with Full-Stack Monitoring for no additional charge
-*Billed at $0.002 per hour per pod
+Included with Full-Stack Monitoring
+$0.002 per hour for any size pod
+Container Application Monitoring
+APM for cloud-native containers at flat, predictable costs. $5 / mo Per container Details
+APM and root-cause analysis for workloads instrumented with OpenTelemetry or Dynatrace
+16 GiB trace volume included*
+900K custom metric data points included*
+$0.007 per container-hour
+16 GiB trace volume
+900K custom metric data points
+* Included as 6,000 KiB of traces and 300 custom metric data points per container in each 15-minute interval.
 Code Monitoring
-Troubleshoot and debug your code live in production instantly.
-$3.60 / mo
-per container*
+Troubleshoot and debug your code live in production instantly. $3.60 / mo Per container Details
 Live code troubleshooting and debugging
 Non-breaking breakpoints
 Integration with Visual Studio Code and JetBrains
-*Billed at $0.005 per hour per container
-Log Analytics
-Analyze logs in context and make smarter decisions when troubleshooting or measuring the health of your environments. Extendable with Application and Infrastructure Observability, Digital Experience Monitoring, and Application Security.
-Mix and match your logs pricing model across your environment, according to your use-case.
+$0.005 per container-hour
+For databases
+Database Monitoring
+Find slow queries and fix them with execution plans, index insights, and alerts. $80 / mo Per database instance Details
+Execution plan visualization
+Index optimization
+Schema management and insights
+PostgreSQL and MySQL
+1,000 database queries included per 15 minutes*
+$0.11 per database-instance-hour
+1,000 database queries
+* Included as 1,000 normalized queries per database instance in each 15-minute interval.
+Analyze logs in context with the rest of your telemetry, get proactive AI-driven insights, and scale cost-efficiently. Choose Pay-per-Query for usage-based spend, Bundled Queries for fixed query costs, or mix both in the same environment.
+Ingest Retain Query
 Pay-per-Query
-Pay only for the data you use.
-Ingest & Process
-$0.20
-per GiB
-Retain
-$0.0007
-per GiB-day
-Query
-$0.0035
-per GiB-scanned
-Automated data ingestion & processing, topology enrichment
-Advanced data transformation
-Conversion to time series
-DQL-powered analytics & querying: on-read parsing, aggregation, reporting
-Data retention control from 1 day to 10 years
+Pay separately for retention and queries. Ingest $0.20 / GiB Retain $0.0007 / GiB-day Query $0.0035 / GiB-scanned Details
+Data retention extendable to 10 years
+Ingest logs from any source, including OpenTelemetry, open-source collectors, and APIs
+Forward data to external systems with Data Egress support for AWS S3, GCP, and Azure
+Advanced data transformation and conversion to time series
+Analyze logs in context with traces, metrics, topology, and security data
 Bundled Queries
-Retention with included queries for budget predictability.
-Retain with included queries
-$0.02
-Minimum 10, up to 35 days retention with queries included, extendable with usage-based option
-Telemetry
-Ingest and analyze telemetry signals from any source, with native OpenTelemetry support.
+Retain with included queries for fixed query costs. Ingest $0.20 / GiB Retain $0.02 / GiB-day Query Included With retention Details
+10 to 35 days retention, extendable up to 10 years with Pay-per-Query
+Queries
+Ingest and analyze telemetry signals from any source, including OpenTelemetry, Prometheus, and APIs.
 Preserve context to query and correlate across signals.
 Metrics
-Measure and trend performance across infrastructure, network, and cloud services
-$0.15
-per 100k datapoints
-$0
-no additional cost
-15 months of retention at 1-minute granularity included, extendable to 10 years
+Measure and trend performance across infrastructure, network, and cloud services. Ingest $0.15 / 100k datapoints Retain $0.0007 / GiB-day First 15 months included Query Included In Ingest & Process Details
+15 months of retention at 1-minute granularity included , extendable to 10 years
 OpenTelemetry ingest via OTLP
 Built-in metrics included
-Custom metrics allowance included with Full-Stack and Infrastructure Monitoring
+Custom metric data points included with Infrastructure Monitoring (4.4M per host), Full-Stack Monitoring (21M per 8 GiB host), and Container Application Monitoring (900K per container)
 Traces
-Track requests end to end across distributed services, APIs, and serverless workloads
+Track requests end to end across distributed services, APIs, and serverless workloads. Ingest $0.20 / GiB Retain $0.0007 / GiB-day First 10 days included Query $0.0035 / GiB-scanned Details
 10 days of retention included, extendable to 10 years
 Trace ingest for serverless functions
-Trace allowance included with Full-Stack Monitoring
+Trace volume included with Full-Stack Monitoring (67 GiB per 8 GiB host) and Container Application Monitoring (16 GiB per container)
 Events
-Capture and correlate business, deployment, and security signals from any source
+Capture and correlate business, deployment, and security signals from any source. Ingest $0.20 / GiB Retain $0.0007 / GiB-day Query $0.0035 / GiB-scanned Details
 Ingest custom events from any source via API
 Built-in events included
 Retention extendable to 10 years
-AI
 AI throughout the platform, from contextual guidance and telemetry exploration to autonomous investigations, custom agents, and integrations with MCP clients and external agents.
 AI Exploration
-AI for everyday work: telemetry exploration, anomaly detection in time-series and log analysis.
-Included
-no additional charge
+AI for everyday work: telemetry exploration, anomaly detection in time series and log analysis. Included No additional charge Details
 Explore telemetry by executing DQL queries and tool calls that surface Dynatrace data, such as open problems, Kubernetes events, Smartscape topology, and security events
 Finding a specific document stored in Dynatrace
 Agentic anomaly detection in time series data
 Predicting future timeseries values with agentic forecasting
 Log pattern analysis
 Calling non-LLM tools via the remote MCP Server
+Included no additional charge
 Agentic Operations
-Resolve incidents, perform autonomous investigations, optimize your infrastructure or connect your own agents and tools with Dynatrace.
-$0.10
-per AI unit
+Resolve incidents, perform autonomous investigations, optimize your infrastructure or connect your own agents and tools with Dynatrace. $0.10 Per AI unit Details
 Create custom agents for analysis, automated investigation and remediation, optimization, or tuning
 Deep reasoning powering autonomous investigations and analytics
 Orchestration across Dynatrace's agents for multi-step tasks
 Embed agentic and generative AI directly into your custom workflows
 Give your agents access to Dynatrace’s LLM and agentic capabilities via the remote MCP Server, CLI, or API
-See "How tasks draw AI units" below for exactly which tasks are metered and their average cost.
+$0.10 per AI unit
 Included for a limited time
 Agentic investigation and analysis, included in Dynatrace Assist
 Agentic Operations tasks, detailed in the table below, aren't billed when performed directly within Dynatrace Assist for a limited time**.
 Note: those same tasks are billed today when performed through workflows, MCP, the API, or a custom app.
 How tasks draw AI units
-Avg. AI units per call
+Task
+Avg. AI units
 Translate DQL to natural language
 2 AI units
 Chat via your own app or integration
@@ -145,91 +150,84 @@ Autonomous multi-step investigation
 30 AI units
 The amounts shown are averages provided for reference; actual consumption may vary with the level of complexity and context of each request.
 ** We may modify or discontinue this promotional inclusion upon notice at any time in our sole discretion. Continued use after any such change will be subject to consumption/additional fees.
-Real User Monitoring
 Understand and optimize every user journey with real-time session intelligence across web and mobile.
-Gain full visibility into how end users experience every digital transaction.
-$2.25
-per 1,000 sessions*
+Gain full visibility into how end users experience every digital transaction. $2.25 / 1,000 sessions Billed per session Details
 Capture and analysis of customer experience in every digital transaction
 Mobile application monitoring and crash analysis
 35 days of data retention
-*Billed at $0.00225 per session
-RUM with Session Replay
-Visually replay end user sessions to reproduce and diagnose production issues.
-$4.50
-per 1,000 sessions with replay capture*
+$0.00225 per session
+Real User Monitoring with Session Replay
+Visually replay end user sessions to reproduce and diagnose production issues. $4.50 / 1,000 sessions Billed per session with replay capture Details
 Everything included in Real User Monitoring
 Movie-like visual replay of end user experience
-*Billed at $0.0045 per session with replay capture
-Synthetic Monitoring
+$0.0045 per session with replay capture
 Proactively validate critical user journeys, APIs, and services.
 Browser Monitor
-Simulate and verify critical user journeys across real browsers and locations.
-per 1,000 synthetic actions*
+Simulate and verify critical user journeys across real browsers and locations. $4.50 / 1,000 synthetic actions Billed per synthetic action Details
 Web-based recorder
 Scripted transactions
 Private locations
-* Billed at $0.0045 per synthetic action
+$0.0045 per synthetic action
 HTTP Monitor
-Validate availability and performance of APIs, services, and networks across all environments.
-$1.00
-per 1,000 synthetic requests*
+Validate availability and performance of APIs, services, and networks across all environments. $1.00 / 1,000 synthetic requests Billed per synthetic request Details
 Analytics tracking availability, response time, HTTP status codes
 Global public and private synthetic locations
-*Billed at $0.001 per synthetic request
-Application Security
+$0.001 per synthetic request
 Immediate and continuous actionable insights across your complete environment. Security findings integrated in core observability apps and workflows.
-Choose Runtime Vulnerability Analytics to surface critical exposures in your environment. Add Runtime Application Protection to block exploitation attempts.
 Runtime Vulnerability Analytics
-Detect and remediate critical 1st and 3rd party vulnerabilities at runtime.
-$13 / mo
+Detect and remediate critical first-party and third-party vulnerabilities at runtime. $13 / mo Per 8 GiB host Details
 Detect 1st party code vulnerabilities and 3rd party vulnerabilities
 Automatic prioritization by risk and impact
 Ingest and analyze external security findings
-*Billed at $0.00225 per memory-GiB hour
+$0.00225 per memory-GiB-hour
 Runtime Application Protection
-Protect against and block exploitation attempts of your applications at runtime.
+Protect against and block exploitation attempts of your applications at runtime. $13 / mo Per 8 GiB host Details
 Protects against top relevant OWASP security risks
 Blocking of exploitation attempts
 Covers 1st party code vulnerabilities
-*Billed at $0.00225 per memory-GiB-hour
 Security Posture Management
-Stay compliant with key security guidelines and industry standards.
-$5 / mo
+Stay compliant with key security guidelines and industry standards. $5 / mo Per host Details
 Continuously identify and resolve misconfigurations
 Detect and address security issues impacting your compliance at runtime
 Evidence creation for auditing purposes
 Covers compliance standards including CIS, NIST, DORA, HIPAA and more
-*Billed at $0.007 per host-hour
-Integrate seamlessly with the clouds and technologies you rely on
-See all supported technologies
-Enterprise ready, out of the box
-Your Dynatrace subscription includes the security, compliance, and support infrastructure your team expects.
-Visit our Trust Center
-Compliance certifications
-We don’t just meet the market standard, we exceed it. ISO 27001, SOC 2 Type II, FedRAMP Moderate, HIPAA, and more.
-Data residency
-Choose where your data lives across our global data center footprint to satisfy sovereignty requirements.
-End-to-end encryption
-Strict per-customer separation, with encryption in transit and at rest, so your infosec review has fewer open items from day one.
-Access controls
-Give your security team full governance over user access through SSO, granular access policies, and IP allow lists.
-Privacy by design
-Privacy isn't an add-on. Built-in masking, configurable retention, and hard deletion help you meet GDPR, CCPA, and beyond, with no bolt-on tooling required.
-Unlimited seats
-Give every team member full platform access—no per-seat fees, no user tiers, no cost surprises.
-Get started with Dynatrace
-Start your 15-day free trial of Dynatrace.
-Start free trial
+$0.007 per host-hour
+Manage your costs
+Understand, plan, and reduce your spend, with tools built into Dynatrace.
+See what you spend, and why
+View usage across every capability and environment, ask Dynatrace Assist about your costs in plain language, or use your own agent to understand why your costs have changed.
+Learn more
+Know which teams and products drive your costs
+Map your consumption to the cost centers, products, or teams in your organization, so your costs have a clear owner.
+Avoid surprises with forecasts that adapt to your usage
+Follow a built-in forecast that updates every day, model new workloads before they go live, or ask Dynatrace Assist if you’re on track.
+Catch unexpected costs the day they happen
+Set budgets for any environment or capability and get alerts when costs spike or your forecast jumps. Query limits keep a single scan from running up the bill.
+Keep the signal, cut the cost
+Use what you’ve learned to reduce low-value data before it’s ingested, route each signal to a bucket with the retention it needs, and find the queries that run up your costs.
+View
+Allocate
+Predict
+Control
+Optimize
 FAQ
-How the model works
+Platform Subscription
 How usage is measured
+Application & Infrastructure Observability for hosts
+Application & Infrastructure Observability for containers
 Additional details
 What is Dynatrace Platform Subscription?
-Dynatrace Platform Subscription (DPS) is a licensing model where you make a minimum annual spend commitment at the platform level and then consume that commit based on actual usage and a straightforward rate card. Any platform capability can be used in any quantity at any time based on your evolving needs.
-Do I get access to all platform capabilities in a Dynatrace Platform Subscription contract?
-Yes, Dynatrace Platform Subscription gives you access to all platform capabilities that are generally available when you sign the order form.
-Do I get a discount if I buy a larger Dynatrace Platform Subscription?
-Yes, as you commit to more usage, your unit price decreases.
-When does Dynatrace charge for overages?
-Dynatrace never charges penalty-style overages. Instead, customers who consume more than their minimum annual spend commit can continue to use the platform on an on-demand basis, billed monthly at the same rates as pre-paid consumption. Customers can alternatively increase their commit spend to attain a higher discount.
+Dynatrace Platform Subscription (DPS) is a licensing model where you make a minimum annual spend commitment at the platform level and then consume that commitment based on actual usage and a straightforward rate card. A single commitment spans all platform capabilities, so you can shift usage between capabilities as your needs evolve.
+How is usage beyond my commitment billed?
+If your usage exceeds your Minimum Annual Commitment, you can keep using the platform on demand. On-demand usage above your commitment may be billed at on-demand rates set out in your order form.
+Where can I see the full rate card?
+The Dynatrace rate card lists the price of every capability, including some not shown on this page, such as Mainframe Monitoring, Automation Workflow, and Data Egress.
+Each capability on the rate card links to its documentation, which explains how consumption is calculated and what’s included. For an overview of the licensing model, see the Dynatrace Platform Subscription documentation .
+Do I have to pay per seat?
+No, customers with a Dynatrace Platform Subscription can add unlimited user seats at no additional charge.
+Do I get a discount based on the size of my Dynatrace Platform Subscription contract?
+Yes. With a DPS annual commitment, as you commit to more usage, your discount increases.
+How can I manage my spend to stay within my commitment budget?
+Dynatrace includes extensive functionality to help you manage your Dynatrace usage and costs, including usage dashboards, forecasting, and usage-spike alerts. For more information, explore our Manage your costs documentation .
+Does Dynatrace offer enterprise security, compliance, and governance capabilities?
+Yes. Dynatrace provides the security, compliance, and governance capabilities enterprise teams expect. These include certifications and attestations such as ISO 27001, SOC 2 Type II, and FedRAMP Moderate; support for HIPAA requirements; a choice of data residency regions; encryption in transit and at rest; and access controls like SSO and granular access policies. For details on our certifications and data practices, visit the Trust Center .

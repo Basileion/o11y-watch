@@ -1,52 +1,56 @@
-Control the noise.
-Discount the volume.
-Shape your data to keep only what matters, and unlock automatic tiered pricing on what you store.
-Start free trial
-Book a demo
-14 days free trial
-Telemetry
-Price per Ingestion Applies to every signal ingested, before any filtering by SignalControl. Storage Billed only on what you keep in SignalStore.
-Spans and span events million $0.060 $0.540 30-day retention
-Log records million $0.060 $0.540 30-day retention
-Web events million $0.060 $0.540 30-day retention
-Metric data points million $0.020 $0.180 13-month retention
-Synthetic API Check Runs thousand – $0.20 13-month retention
-Session Replays thousand – $2.00 30-day retention
-Ingestion Applies to every signal ingested, before filtering by SignalControl.
-Storage Billed only on what you keep in SignalStore.
-Spans and span events
-per million
-Ingestion $0.060
-Storage $0.540 30-day retention
-Log records
-Web events
-Metric data points
-Ingestion $0.020
-Storage $0.180 13-month retention
-Synthetic API Check Runs
-per thousand
-Ingestion –
-Storage $0.20 13-month retention
-Session Replays
-Storage $2.00 30-day retention
-Ingestion tiered discounts are available for self hosted plans over 200B signals per signal type per month.
-Storage tiered discounts are available for spans, log records, web events, metric data points, and synthetic API check runs over 15B events (or 15M synthetic runs) a month, and your price automatically drops each time that volume doubles, up to our maximum discount tier.
-Contact sales for custom rates.
+Telemetry ingestion and storage rates in US dollars Usage type Price per Ingestion Storage
+Spans and span events per 1M million $0.06 $0.54 30 days* 30-day retention*
+Log records per 1M million $0.06 $0.54 30 days* 30-day retention*
+Web events per 1M million $0.06 $0.54 30 days* 30-day retention*
+Profiling samples per 1M million $0.06 $0.54 30 days 30-day retention
+Metric data points per 1M million $0.02 $0.18 13 months 13-month retention
+Synthetic API Check Runs per 1K thousand — Not applicable $0.20 13 months 13-month retention
+Session Replays per 1K thousand — Not applicable $2.00 30 days 30-day retention
+Need custom rates? Get in touch Ingestion tiered discounts are available when using SignalControl Edge to ingest over 200B signals per signal type per month.
+Storage tiered discounts are available for spans, log records, web events, profiling samples, metric data points, and synthetic API check runs over 15B events (or 15M synthetic runs) a month, and your price automatically drops each time that volume doubles, up to our maximum discount tier.
+*Extended retention is available for spans, log records, and web events, up to 390 days, at $0.06 per million for each extra 30 days, charged once when stored.
+Volume discounts + Ingestion tiered discounts are available when using SignalControl Edge to ingest over 200B signals per signal type per month.
+Need custom rates? Get in touch
 Agent0
-Agent0 Credits
-$0.60 /credit
-Metered on Agent0 credits usage per month.
-FAQ
-What happens to data I filter out with SignalControl? You pay the ingestion rate on it and nothing else.
-Is ingestion pricing tiered? Yes, for self-hosted. Tiered pricing on ingestion is available when using SignalControl Edge to ingest over 200B signals per signal type per month.
-How does tiered pricing work? The rate per million drops automatically as your monthly volume grows, each time that volume doubles, up to our maximum volume tier. You are billed at each tier’s rate only for the volume within it.
-What counts as a session for session replay? The same session as in Website Monitoring: one visit by one user, across every tab they open.
-What is an Agent0 Credit? Agent0 Credits are the unit of consumption for Agent0, the autonomous production AI built into Dash0. Every interaction that causes Agent0 to take action consumes credits. Simple tasks, like checking service health, consume a fraction of a credit. Complex tasks, like a full root cause analysis across logs, traces, and metrics, or generating a pull request, consume between one and two credits. Credit usage is visible in real time in your account.
-Is Agent0 in the free trial? Yes. Agent0 Credits are available during your 14-day free trial alongside all other Dash0 features.
+Pay as you go
+Metered monthly based on AI credit usage.
+AutoMerge
+1 credit / PR
+One credit per PR approval score.
+Evals: LLM-as-judge · New
+1 credit / 250 evals
+Each eval scores one span.
+Everything you need
+to know about Dash0 pricing
+Telemetry
+What happens to data I filter out with SignalControl?
+You pay the ingestion rate on it and nothing else.
+Is ingestion pricing tiered?
+Yes, with SignalControl Edge. Tiered pricing on ingestion is available when using SignalControl Edge to ingest over 200B signals per signal type per month.
+How does tiered pricing work?
+The rate per million drops automatically as your monthly volume grows, each time that volume doubles, up to our maximum volume tier. You are billed at each tier’s rate only for the volume within it.
+Can I keep data longer than 30 days?
+Yes, for spans, log records, and web events. Set retention per dataset, up to 390 days, at $0.06 per million for each extra 30 days, charged once when stored.
+What counts as a session for session replay?
+The same session as in Website Monitoring: one visit by one user, across every tab they open.
+Is Profiling available to all customers?
+Yes. Profiling is available to all customers at $0.60 per 1M samples, with the same tiered discounts as spans, and new users can try it during the 14-day free trial.
+What is an AI Credit?
+AI Credits are the unit of consumption for Agent0, the autonomous production AI built into Dash0, and for AutoMerge. Every interaction that causes Agent0 to take action consumes credits. Simple tasks, like checking service health, consume a fraction of a credit. Complex tasks, like a full root cause analysis across logs, traces, and metrics, or generating a pull request, consume between one and two credits. Credit usage is visible in real time in your account.
+How does AutoMerge use AI Credits?
+Each pull request that AutoMerge scores costs 1 AI credit, regardless of the number of evaluations. Dry run is charged like the other modes, because AutoMerge still scores the pull request. A test costs 1 AI credit for each pull request it replays. To stop the charges for a repository, set its mode to Off.
+Is Agent0 in the free trial?
+Yes. AI Credits are available during your 14-day free trial alongside all other Dash0 features.
 Billing
-How much does Dash0 cost? Dash0 uses consumption-based pricing with no hidden fees. Full cost visibility is built in.
-Is there a free trial? Yes. Dash0 offers a 14-day unlimited free trial with no credit card required. You get full access to all features during the trial period.
-What is included in free trial? Every feature. Infrastructure, Kubernetes, APM, tracing, logs, web, session replay, synthetics, dashboards, alerting, and Agent0 Credits.
-Can I control and predict my costs? Yes. Monthly budget limits, spam filters to suppress noisy data, and a cost forecast are built in.
-Does Dash0 usage count against my cloud provider commitments? Yes, generally Dash0 can count against your committed spend, but it differs depending on marketplace, payment terms, and individual contractual regulations. We are happy to check this for you.
-Can I buy through a marketplace? AWS, GCP, Azure, and Vercel. Usage generally counts against committed spend, depending on your contract.
+How much does Dash0 cost?
+Dash0 uses consumption-based pricing with no hidden fees. Full cost visibility is built in.
+Is there a free trial?
+Yes. Dash0 offers a 14-day unlimited free trial with no credit card required. You get full access to all features during the trial period.
+What is included in free trial?
+Every feature. Infrastructure, Kubernetes, APM, tracing, logs, web, session replay, synthetics, dashboards, alerting, and AI Credits.
+Can I control and predict my costs?
+Yes. Monthly budget limits, spam filters to suppress noisy data, and a cost forecast are built in.
+Does Dash0 usage count against my cloud provider commitments?
+Yes, generally Dash0 can count against your committed spend, but it differs depending on marketplace, payment terms, and individual contractual regulations. We are happy to check this for you.
+Can I buy through a marketplace?
+AWS, GCP, Azure, and Vercel. Usage generally counts against committed spend, depending on your contract.

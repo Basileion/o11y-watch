@@ -63,12 +63,13 @@ Additional data ingestion $0.20/MB
 CoreWeave Forge Inference
 per model pricing
 Run open source AI models. View per model pricing.
-Billed monthly
+Upgrade to Pro
 $5/mo
 Free credit for a limited time.
 Additional inference billed monthly.
 CoreWeave Sandboxes
 Isolated, on-demand environments for running untrusted code, billed on the CPU and memory each sandbox requests. Currently available through serverless sandboxes.
+Billed monthly
 CoreWeave Forge ARIA
 AI research and iteration agent
 For a limited time
@@ -127,8 +128,12 @@ Included with Standard+
 Included with Premium Support
 Dedicated Account Solution Architect
 24x7 Coverage
-FAQS
-Frequently asked questions
+Inference, Sandboxes, and ARIA
+Per-token rates for hosted open models, per-millisecond CPU and memory for Sandboxes, and agent token rates for ARIA.
+View inference pricing
+Post-Training
+Serverless SFT and RL at a flat per-GPU-hour rate, prorated to active training time. Model Distillation is free during Private Preview.
+View post-training pricing
 When will I be billed?
 How is Weave data ingestion calculated?
 How much Weave data ingestion do I need?

@@ -1,10 +1,17 @@
 Find the right plan
-Start with Team. Scale with Enterprise.
+Start free. Upgrade when you need more capacity.
+Free
+New cloud organizations can retain up to 10,000 runs in any rolling 30-day period. No credit card required.
+At the limit, new runs are rejected until older runs expire or you upgrade.
+This offer is temporary. Existing plans stay the same.
+Start free
+Paid plans
+Team is billed monthly. Usage above the included limits costs extra.
 Team
-Everything you need to understand, test, and improve your AI applications.
+Upgrade in Billing for more capacity and a year of history.
 $20
 / user / mo
-Get started with Team
+Log in to upgrade
 50,000 events per month included
 300 AI Playground queries per month
 Unlimited projects
@@ -22,12 +29,11 @@ SLA
 White labeling
 Data Warehouse connectors
 Legendary support
-Payment is required before workspace access.
-Create your account, complete secure checkout, then connect your app. Billed monthly. Usage above the included allowance is billed separately.
-Already using Lunary? Your existing plan stays the same, including Free workspaces. Log in .
 Powering the world's best AI teams.
 From next-gen startups to established enterprises.
+Feature Team
 Basic Features
+Included Included
 Logs / Events
 50k included
 then $10 / 50k / month
@@ -41,8 +47,10 @@ Full API Access
 AI Playground
 300 / month
 then $0.05 per query
+Included
 Unlimited Projects
 Custom Dashboards
+Not included Included
 Human Reviews
 Topics
 CSV & JSONL Exports
@@ -78,8 +86,7 @@ Is there an agency-specific pricing?
 Is self-hosting free?
 Is there a migration path from cloud to self-hosting, if required?
 Minutes to magic.
-Cloud workspaces start at $20 per user / month. Payment is required to activate your workspace.
-Get started with Team Schedule a Demo
+Start free Schedule a Demo
 Own Your Data
 Self Hostable
 1-line Integration

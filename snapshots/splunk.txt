@@ -10,15 +10,22 @@ Pricing Models
 FAQ
 More
 Splunk pricing
-Find the right products and cost-effective plans that work for your business.
-Contact a Splunk pricing expert
+See new Splunk pricing and ways to save. Get a quote now.
 Department
 Required
+Your Email
+Your Details
+Business Email
+Next
+< Back
+Please select one of the following:
+I have questions about a specific Splunk solution or product
+I would like to consult an expert on how my company can leverage Splunk
+Splunk Support can help you resolve issues and seek answers to keep your environment running smoothly. Login to the <a href=&#34;https://login.splunk.com/?redirecturl=https%3A%2F%2Flogin.splunk.com%2Fsso%2Fdispatch%3Ftype%3Dportal%26fromURI%3Dhttps%253A%252F%252Fidp.login.splunk.com%252Fapp%252Fsplunkext_supportportalsfdc_1%252Fexk89zfdrtRCMLnMF2p7%252Fsso%252Fsaml%253FRelayState%253D%25252Fcustomer%25252Fs%25252F%25253F_gl%25253D1*8e1y81*_ga*MTYxOTk0MTkyOS4xNjYwNjY2ODY0*_ga_5EPM2P39FV*MTY3NzcxMDY0MC42NDEuMS4xNjc3NzEzODA2LjU5LjAuMA..&#34;>customer portal<a/> to open a support ticket. </p><a href=&#34;https://login.splunk.com/&#34; data-track-analytics=&#34;true&#34; class=&#34;splunk-btn btn-block btn-full-width sp-btn-solid sp-btn-pink dynamictext-button&#34;><span class=&#34;ga-cta&#34;>Login</span></a>" value="<p>Splunk Support can help you resolve issues and seek answers to keep your environment running smoothly. Login to the <a href=&#34;https://login.splunk.com/?redirecturl=https%3A%2F%2Flogin.splunk.com%2Fsso%2Fdispatch%3Ftype%3Dportal%26fromURI%3Dhttps%253A%252F%252Fidp.login.splunk.com%252Fapp%252Fsplunkext_supportportalsfdc_1%252Fexk89zfdrtRCMLnMF2p7%252Fsso%252Fsaml%253FRelayState%253D%25252Fcustomer%25252Fs%25252F%25253F_gl%25253D1*8e1y81*_ga*MTYxOTk0MTkyOS4xNjYwNjY2ODY0*_ga_5EPM2P39FV*MTY3NzcxMDY0MC42NDEuMS4xNjc3NzEzODA2LjU5LjAuMA..&#34;>customer portal<a/> to open a support ticket. </p><a href=&#34;https://login.splunk.com/&#34; data-track-analytics=&#34;true&#34; class=&#34;splunk-btn btn-block btn-full-width sp-btn-solid sp-btn-pink dynamictext-button&#34;><span class=&#34;ga-cta&#34;>Login</span></a>">I am having trouble with setup or a download
+Browse our <a href=&#34;https://www.splunk.com/en_us/resources.html&#34;>Resources<a/> or ask a question to our <a href=&#34;https://community.splunk.com/t5/Splunk-Answers/ct-p/en-us-splunk-answers?_gl=1*1a0080p*_ga*MTQ2NTM4NjAxOS4xNjkxMDIyMTA4*_ga_GS7YF8S63Y*MTcwODY0MTYwOS4xMTYuMC4xNzA4NjQxNjA5LjYwLjAuMA..*_ga_5EPM2P39FV*MTcwODY0MTU5Ny4yMDMuMS4xNzA4NjQxNjEwLjAuMC4w&_ga=2.205930512.20443414.1708450573-1465386019.1691022108&#34; data-track-analytics=&#34;true&#34;>community</a></p>" value="<p>Browse our <a href=&#34;https://www.splunk.com/en_us/resources.html&#34;>Resources<a/> or ask a question to our <a href=&#34;https://community.splunk.com/t5/Splunk-Answers/ct-p/en-us-splunk-answers?_gl=1*1a0080p*_ga*MTQ2NTM4NjAxOS4xNjkxMDIyMTA4*_ga_GS7YF8S63Y*MTcwODY0MTYwOS4xMTYuMC4xNzA4NjQxNjA5LjYwLjAuMA..*_ga_5EPM2P39FV*MTcwODY0MTU5Ny4yMDMuMS4xNzA4NjQxNjEwLjAuMC4w&_ga=2.205930512.20443414.1708450573-1465386019.1691022108&#34; data-track-analytics=&#34;true&#34;>community</a></p>">I'm a student or academic
+None of the above apply to me
 First Name
 Last Name
-Business Email
-Continue
-< Back
 Job Title
 Company
 Your VictorOpsURL:
@@ -270,12 +277,6 @@ Zimbabwe
 Zip / Postal Code
 Phone
 What is your question?
-Please select one of the following:
-I have questions about a specific Splunk solution or product
-I would like to consult an expert on how my company can leverage Splunk
-Splunk Support can help you resolve issues and seek answers to keep your environment running smoothly. Login to the <a href=&#34;https://login.splunk.com/?redirecturl=https%3A%2F%2Flogin.splunk.com%2Fsso%2Fdispatch%3Ftype%3Dportal%26fromURI%3Dhttps%253A%252F%252Fidp.login.splunk.com%252Fapp%252Fsplunkext_supportportalsfdc_1%252Fexk89zfdrtRCMLnMF2p7%252Fsso%252Fsaml%253FRelayState%253D%25252Fcustomer%25252Fs%25252F%25253F_gl%25253D1*8e1y81*_ga*MTYxOTk0MTkyOS4xNjYwNjY2ODY0*_ga_5EPM2P39FV*MTY3NzcxMDY0MC42NDEuMS4xNjc3NzEzODA2LjU5LjAuMA..&#34;>customer portal<a/> to open a support ticket. </p><a href=&#34;https://login.splunk.com/&#34; data-track-analytics=&#34;true&#34; class=&#34;splunk-btn btn-block btn-full-width sp-btn-solid sp-btn-pink dynamictext-button&#34;><span class=&#34;ga-cta&#34;>Login</span></a>" value="<p>Splunk Support can help you resolve issues and seek answers to keep your environment running smoothly. Login to the <a href=&#34;https://login.splunk.com/?redirecturl=https%3A%2F%2Flogin.splunk.com%2Fsso%2Fdispatch%3Ftype%3Dportal%26fromURI%3Dhttps%253A%252F%252Fidp.login.splunk.com%252Fapp%252Fsplunkext_supportportalsfdc_1%252Fexk89zfdrtRCMLnMF2p7%252Fsso%252Fsaml%253FRelayState%253D%25252Fcustomer%25252Fs%25252F%25253F_gl%25253D1*8e1y81*_ga*MTYxOTk0MTkyOS4xNjYwNjY2ODY0*_ga_5EPM2P39FV*MTY3NzcxMDY0MC42NDEuMS4xNjc3NzEzODA2LjU5LjAuMA..&#34;>customer portal<a/> to open a support ticket. </p><a href=&#34;https://login.splunk.com/&#34; data-track-analytics=&#34;true&#34; class=&#34;splunk-btn btn-block btn-full-width sp-btn-solid sp-btn-pink dynamictext-button&#34;><span class=&#34;ga-cta&#34;>Login</span></a>">I am having trouble with setup or a download
-Browse our <a href=&#34;https://www.splunk.com/en_us/resources.html&#34;>Resources<a/> or ask a question to our <a href=&#34;https://community.splunk.com/t5/Splunk-Answers/ct-p/en-us-splunk-answers?_gl=1*1a0080p*_ga*MTQ2NTM4NjAxOS4xNjkxMDIyMTA4*_ga_GS7YF8S63Y*MTcwODY0MTYwOS4xMTYuMC4xNzA4NjQxNjA5LjYwLjAuMA..*_ga_5EPM2P39FV*MTcwODY0MTU5Ny4yMDMuMS4xNzA4NjQxNjEwLjAuMC4w&_ga=2.205930512.20443414.1708450573-1465386019.1691022108&#34; data-track-analytics=&#34;true&#34;>community</a></p>" value="<p>Browse our <a href=&#34;https://www.splunk.com/en_us/resources.html&#34;>Resources<a/> or ask a question to our <a href=&#34;https://community.splunk.com/t5/Splunk-Answers/ct-p/en-us-splunk-answers?_gl=1*1a0080p*_ga*MTQ2NTM4NjAxOS4xNjkxMDIyMTA4*_ga_GS7YF8S63Y*MTcwODY0MTYwOS4xMTYuMC4xNzA4NjQxNjA5LjYwLjAuMA..*_ga_5EPM2P39FV*MTcwODY0MTU5Ny4yMDMuMS4xNzA4NjQxNjEwLjAuMC4w&_ga=2.205930512.20443414.1708450573-1465386019.1691022108&#34; data-track-analytics=&#34;true&#34;>community</a></p>">I'm a student or academic
-None of the above apply to me
 Submit your request
 Splunk Platform
 Manage telemetry data efficiently and pay only for what you need, no surprise overages. Take control of your data with Ingest and Edge Processors to filter noise before it impacts your budget, and use Federated Search and Machine Data Lake to land and analyze data where it lives. Plus, with Cloud Flex , you can easily reallocate spend across the entire Splunk portfolio without restarting procurement.
@@ -300,54 +301,130 @@ The leading AI-powered SecOps platform unifies best-in-class SIEM, SOAR, UEBA, t
 Storage and deployment options to fit your needs
 Full control of usage and costs without hindering scale
 Essentials Edition
-Human-led, AI-accelerated defense.
+Core agentic operations.
 Premier Edition
-Adaptive, autonomous defense.
+Advanced agentic operations at scale.
 Artificial Intelligence
 SIEM
 Threat Intelligence
 Detection Studio
 Exposure Analytics
-SOAR
-User and Entity Behavior Analytics (UEBA)
+Agentic SOAR
 Automated Threat Analysis
+User and Entity Behavior Analytics (UEBA)
 Splunk SOAR
 A dedicated security, orchestration, automation, and response (SOAR) solution to help automate triage and enrichment activities and respond faster with better precision.
 Splunk Attack Analyzer
 A dedicated solution to help automate analyzing and responding to phishing and malware threats.
 Splunk Observability
-Ensure the resilience and uptime of your critical applications, networks, infrastructure, and business operations. With Splunk Observability Cloud, AppDynamics, IT Service Intelligence (ITSI), and flexible pricing options, you gain complete visibility into performance issues, root causes, and business impacts without spending more than you need.
 Splunk Observability Cloud
-All your metrics, traces, and logs automatically monitored and correlated in one place. Transparent, flexible pricing avoids billing surprises.
-Simple, host-based entity pricing starting at $15 per host per month
-Pay only for what you need
-Enables predictive AI operations to boost productivity, save money
+One solution for full-stack observability.
+Simple, host-based pricing starting at just $15 per host per month. Bundle and save up to 31% with an Observability Cloud edition.
 Free edition
-Splunk Observability Cloud Pricing
-Infrastructure
-Starts at
-$15
-per host/month billed anually
-App & Infra
-$60
-End-to-End
-$75
+Start with the capabilities you need
 Infrastructure Monitoring
-Log Observer Connect
-Network Explorer
-Synthetic Uptime Monitoring
-APM (incl. Always On Profiling)
-Synthetic API Monitoring
-Real User Monitoring
-Synthetic Browser Monitoring
-Database Monitoring
-Optional add-on. Contact us to learn more.
-Secure Application
+$15
+/host/month
+APM
+$40
+Observability Logs
+$0.60
+/GB/day
+Digital Experience Monitoring
+RUM + Synthetics + Digital Experience Analytics
+$30
+/10k sessions/month
+Agent Observability
+$8.50
+/10k spans/month
+AI SRE
+Included
+All prices shown at Standard rates. Enterprise rates available through sales.
+edition plans
+Get more for less with an edition
+Save up to 31% with Observability Cloud editions.
+Free Edition
+Full platform for up to 15 hosts.
+$0
+- Up to 15 hosts; no time limit
+Core observability and AI SRE, at any scale. 23% off a la carte value.
+$95 /host/month
+- Application Performance Monitoring
+- Infrastructure Monitoring
+- Getting started with Agent Observability
+- AI SRE
+- Observability Logs
+- 600 custom metrics per host
+Every feature included, at any scale. 31% off a la carte value.
+$150 /host/month
+- Everything in Observability Essentials, plus:
+- Real User Monitoring (RUM)
+- Synthetic Monitoring
+- Digital Experience Analytics
+- Scaling with Agent Observability
+- App Security
+- Database Monitoring
+- Higher included capacity
+Editions include Enterprise-level capabilities. Savings calculated vs. purchasing included entitlements a la carte.
+Feature Comparison
+Start free, scale with editions.
+Try the full platform free, up to 15 hosts. When you're ready to grow, scale with an edition.
+Feature
+Free
+Essentials
+Premier
+Hosts
+Up to 15; no time limit
+Unlimited
+Application Performance Monitoring (APM)
+Included - up to 15 hosts
+Infrastructure Monitoring (IM)
+Coming soon
+Included; 0.5 GB/day per host
+Included; 1 GB/day per host
+Included; 5k spans/month
+Included; 20k spans/month
+AI Agent Evaluation
+Not Included
+Included; 8m Eval-G1 tokens/month
+Digital Experience Monitoring (DEM)
+Add-on
+App Security
+Database Monitoring (DBM)
+Observability Cloud Pricing FAQ
+Which edition is right for me?
+Both editions combine metrics, events, logs, and traces for end-to-end observability. Choose Essentials to operate and troubleshoot core digital services, including applications, cloud and Kubernetes infrastructure, and operational logs, with AI-assisted troubleshooting. Choose Premier to protect and automate complex digital services. It adds Digital Experience Monitoring, Database Monitoring, Secure Application, AI Agent Evaluation, and higher included capacity.
+How is pricing calculated?
+Pricing is per host, per month. Essentials is $95/host and Premier is $150/host. Editions start at 30 hosts. Premium Success Plans are available for an additional 10%.
+How much do I save with an edition?
+Editions cost 23% less than buying the same capabilities à la carte with Essentials, and 31% less with Premier. Need just one capability? Individual products start at $15/host, such as Infrastructure Monitoring for infrastructure-only needs.
+Is AI SRE included in every edition?
+Yes. AI SRE is included in every edition at no extra cost. That includes the AI Assistant / Troubleshooting Agent and the Remediation Agent built with Anthropic. It doesn't just find issues. It helps you fix them.
+What's included per host?
+Essentials:
+Observability Logs: 0.5 GB/day, 15-day retention
+Infrastructure: 40 containers or functions, 600 custom metrics
+APM: 80 monitoring and 400 troubleshooting MetricSets, 20.48 MB trace/min, 10.24 MB profiling/min
+Agent Observability: 5K spans/month
+Premier: everything in Essentials, plus:
+Observability Logs: 1 GB/day, 15 day retention
+Agent Observability: 20K spans/month
+AI Agent Evaluation: 8M Luna tokens/month
+Digital Experience: 10K uptime, 10K API, and 1K browser tests/month; 10K RUM and 2K Session Replay sessions; 10K DXA sessions; 3 GB Business Journey events
+Database Monitoring: 0.1 database host license and 20 custom metrics
+Secure Application: 800 MB of security events (vulnerabilities and threats)
+APM containers and profiled containers aren't metered separately. Usage is measured by trace and profiling volume.
+What if I need more than what's included?
+Add capacity or capabilities à la carte. For example, if 100 Essentials hosts include 50 GB/day of logs and you need 100 GB/day, you add 50 GB/day of Observability Logs capacity. You only pay for what's above your included amount.
+Can I keep using my Splunk Cloud or Splunk Enterprise logs?
+Yes. Observability Logs handles your operational logs inside the observability workflow. Keep Splunk Cloud for logs that also support security, ITSI, compliance, longer retention, or broader analytics.
+What's included in the Free Edition?
+Monitor up to 15 hosts with full platform features and no time limit. Log monitoring is coming soon.
 Splunk Agent Observability
-Evaluate agent behavior, tune performance across the entire AI stack, optimize token usage and costs, and control agents with runtime guardrails – without stifling innovation, reliability, and trust in production.
+Evaluate agent behavior, tune performance, optimize token usage and costs, and control agents with runtime guardrails – without stifling innovation, reliability, and trust in production.
 Starting at just $100 per month per 1.2 million spans annually, billed annually
-Get 500 million Luna tokens and 5 Luna fine-tuning runs per year
-Additional tokens for Luna and extended data retention are available
+Get 500 million Eval-G1 tokens and 5 Eval-G1 fine-tuning runs per year
+Additional Eval-G1 tokens and extended data retention are available
 Available in Observability Cloud and self-hosted deployments
 Splunk AppDynamics
 Correlate hybrid and on-prem application performance with business impact. Bundled base pricing with the ability to add new capabilities only when you need them.
@@ -356,19 +433,23 @@ Optimize traditional, three-tiered, and on-prem business application performance
 Mitigate billing surprises with data and cost controls
 Splunk AppDynamics Pricing
 Infrastructure Edition
+Starts at
 $6
 per vCPU/month billed anually
 Premium Edition
 $33
+per host/month billed anually
 Enterprise Edition
 $50
 Application Performance Monitoring
+Database Monitoring
 Log Observability
 Transaction Analytics
 Add-ons
 For all editions
 Application Security
 $13.75 /month, per CPU core, billed anually
+Real User Monitoring
 $0.06 /month, per 1000 tokens, billed anually
 Browser Synthetics Monitoring
 $12 /month, per test location, billed anually
@@ -403,6 +484,7 @@ Splunk usage is generally governed by licensing models that specify capacity thr
 Contact us if you have questions or need help optimizing data ingestion and usage within license limits.
 How do I purchase Splunk?
 Find the best way to purchase Splunk for your needs:
+Contact a Splunk pricing expert
 Splunk Partner Locator
 AWS Marketplace
 Google Marketplace

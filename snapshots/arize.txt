@@ -1,58 +1,64 @@
 Pricing
+Start free with Arize AX. Move to a paid plan when you need more trace spans, longer retention or more control over your deployment.
 AX Free
 For builders
 Free
-Start for free
-No credit card required
-Signal
-10 issues per month
-Trace spans
-25k spans per month
-Ingestion volume
-1 GB per month
-Retention
-15 days
-Deployment
-SaaS
-Users
-Unlimited
-Evals
+Start for free No credit card required
+Signal 10 issues per month
+Trace spans 25k spans per month
+Ingestion volume 1 GB per month
+Retention 15 days
+Deployment SaaS
+Users Unlimited
+Evals Unlimited
 AX Pro
 For AI-native teams
-$50
-per month
+$50 per month
 Sign up
-25 issues per month
-50k spans per month
-10 GB per month
-30 days
+Signal 25 issues per month
+Trace spans 50k spans per month
+Ingestion volume 10 GB per month
+Retention 30 days
 AX Enterprise
 For teams with scaled AI use cases
 Custom
 Request demo
-Ingestion Volume
-SaaS or Self-Hosted
+Signal Unlimited
+Trace spans Custom
+Ingestion Volume Custom
+Retention Custom
+Deployment SaaS or Self-Hosted
 Startup pricing available
 Powering the world’s leading AI teams
-svg]:h-[16px] md:[&>svg]:h-[23px] [&>svg]:w-auto">
 See full capabilities
 $0
+Start for free
 $50/mo
 For custom plans
 Core Platform
+Signal
 Custom Managed Agents
+- Not included
 Span volume
 Included 25k/month
 Included 50k/month
 Storage (GB)
 1 GB
 10 GB
+Retention
+15 days
+30 days
 Projects
+Users
+Unlimited
 Evaluations
 Experiments
 Human annotations
 Labeling queues
 Data Fabric
+Deployment
+SaaS
+SaaS or Self-Hosted
 Agents
 Alyx
 10 issues / mo
@@ -120,10 +126,9 @@ Standard
 Need something different?
 Arize for startups
 AI applications are business-critical regardless of company size. Use Arize to empower your AI initiatives from the start — at the right price. Apply for startup pricing to trace, evaluate, and iterate on your LLM applications.
-Apply now
+Apply now : Arize for startups
 Arize Phoenix
 Phoenix is our open-source, local-first platform for tracing, evaluation, experimentation, and prompt iteration. Stay local, stay open, and move to Arize AX only when you need it.
-Learn more
+Learn more : Arize Phoenix
 Start your AI observability journey.
-Book a demo
-Get started
+Book a demo Get started

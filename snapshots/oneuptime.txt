@@ -1,12 +1,11 @@
 Pricing
 Start free. Pay for more as you grow.
-Get started for free with our generous free plan. Paid
-plans unlock additional features. Sign up free, no credit card required.
+Sign up free with no credit card. Start a 14-day Growth or Scale trial with no card, or use the Free plan for status pages and incidents (active monitors are $1/month and need a payment method).
 Monthly
 billing
 Yearly
 Free
-All the basics you need to get started
+Status pages, incidents and manual monitors at $0. Active monitors ($1/mo) and telemetry need a payment method.
 $0
 Get
 Started
@@ -14,7 +13,7 @@ What's included
 1 Status Page
 100 Subscribers
 Unlimited Manual Monitors
-Active Monitors at $1/month
+Active Monitors at $1/month (payment method required)
 First 100 Watched Tables Free
 Incident Management
 Logs, Traces and Metrics
@@ -24,10 +23,11 @@ Growth
 Advanced Workflows, Integrations, API Access and more included.
 $22
 14 day trial
+14-day trial, no credit card required
 Everything in Free Plan
 Unlimited Status Pages
 Unlimited Subscribers
-On Call Rotation and Alerts
+On-Call Rotation and Alerts
 5000+ Integrations
 API Access
 1 Business Day Email Support
@@ -57,7 +57,7 @@ Custom Data Retention
 Private Cloud or SaaS
 Annual Invoicing
 Prefer to pay on your cloud bill? Buy OneUptime Cloud on
-AWS Marketplace (opens in a new tab) or Microsoft Marketplace (opens in a new tab) , at the same prices.
+AWS Marketplace (opens in a new tab) , Microsoft Marketplace (opens in a new tab) or Google Cloud Marketplace (opens in a new tab) , at the same prices.
 See every marketplace &rarr;
 Pay As You Go
 Only pay for what you use. No commitments, scale up or down anytime.

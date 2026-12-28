@@ -1,4 +1,4 @@
-Up to 8x more cost efficient vs Datadog Finally, an observability platform
+Up to 8x more cost efficient vs Datadog . Finally, an observability platform
 with transparent pricing
 No hidden tiers, no surprise bills - try it free for 14 days.
 Cloud Self Hosted
@@ -22,8 +22,8 @@ Infinite retention - BYOB (Bring your own bucket)
 Pipelines
 Sensitive Data Redaction
 AI-Powered Observability
-Incident Management & AI SRE Agent
-AI Assistant
+Incident Management & AutoInvestigate
+Autobot
 Audit Trail
 Unlimited Users
 Single Sign-On (SSO)
@@ -53,45 +53,45 @@ Typical monthly cost 4–8x lower Baseline Often higher Higher at volume
 Open source core Yes, AGPL-3.0 No No No
 OpenObserve vs Datadog OpenObserve vs Splunk OpenObserve vs New Relic OpenObserve vs Dash0
 Other comparisons
-Testimonials What teams say running OpenObserve
+Testimonials . What teams say running OpenObserve
 Correlate between the environments and signals across various sources with OpenObserve built-in correlation engine.
 “OpenObserve helped us migrate from Datadog in under an hour... reducing observability costs by 4x.”
-4x
-Lower observability cost
-< 1 hour
-Migrated off Datadog
-Flat pricing
-No month-end surprises
+4x .
+Lower observability cost .
+< 1 hour .
+Migrated off Datadog .
+Flat pricing .
+No month-end surprises .
 “Today, I think we run our entire production logs through OpenObserve... it's been a phenomenal journey so far.”
-~1TB/day
-Ingested at scale
-IoT logs
-Large-scale telemetry
-Production
-Entire prod logs on O2
+~1TB/day .
+Ingested at scale .
+IoT logs .
+Large-scale telemetry .
+Production .
+Entire prod logs on O2 .
 “The costs only seem to be skyrocketing... OpenObserve solves that by keeping the entire cost contained.”
-Day one
-Immediate cost savings
-3 clouds
-GCP, AWS & Azure unified
-Drop-in
-OTel & StatsD, no rework
+Day one .
+Immediate cost savings .
+3 clouds .
+GCP, AWS & Azure unified .
+Drop-in .
+OTel & StatsD, no rework .
 Pricing FAQs
 Does OpenObserve offer a free trial?
 Yes. OpenObserve Cloud offers a 14-day free trial on the Pay As You Go plan - no credit card required to start. For self-hosted deployments, the Open Source edition is free forever, and the Self-Hosted Enterprise edition is free for up to 50 GB of ingestion per day.
 What data retention is included by default?
-The Cloud Pay As You Go plan includes the following default retention at no extra cost:
-Metrics : 15 months
-Logs, Traces, RUM, and other non-metrics data : 30 days
+The Cloud Pay As You Go plan includes the following default retention at no extra cost: .
+Metrics : 15 months .
+Logs, Traces, RUM, and other non-metrics data : 30 days .
 You can extend non-metrics retention at $0.02 per GB per additional 30-day period.
 How much does additional data retention cost?
 Additional retention for non-metrics data (logs, traces, RUM, etc.) beyond the default 30 days costs $0.02 per GB for each additional 30-day period. Metrics retention of 15 months is included at no extra charge.
 What is Infinite retention with BYOB (Bring your own bucket)?
 On the Cloud Enterprise plan, you can bring your own object storage bucket (such as Amazon S3, Google Cloud Storage, or Azure Blob Storage) and retain your data for as long as you want. Since the data lives in your own bucket, you pay your cloud provider directly for storage and keep full ownership and control of your data, with no retention limits imposed by OpenObserve. Contact the OpenObserve sales team to enable BYOB for your organization.
 How are AI-powered features priced?
-AI-powered features are free during preview. You get 20 credits to play:
-Incident Management and AI SRE Agent : Automates incident detection, root-cause correlation, and remediation suggestions.
-AI Assistant : Provides natural-language querying and intelligent insights across your observability data.
+AI-powered features are free during preview. You get 20 credits to play: .
+Incident Management and AutoInvestigate (AI SRE) : Automates incident detection, root-cause correlation, and remediation suggestions.
+Autobot : Provides natural-language querying and intelligent insights across your observability data.
 Credits are consumed based on the number of AI operations performed.
 Are there limits on users, dashboards, or alerts?
 No. All OpenObserve Cloud plans include unlimited users with no per-seat charges. There are no limits on the number of dashboards, alerts, or data sources you can create.

@@ -9,12 +9,13 @@ Start for free
 Up to 5k base traces / mo, then pay-as-you-go
 Community support
 1 seat
+Free for new users until 12/31
 Plus
 For teams building and deploying agents.
 $39 / seat per month
 Sign up
 Up to 10k base traces / mo, then pay-as-you-go
-Access to Deployment, Engine, and more
+Access to Agent Server, Engine, and more
 Add unlimited seats
 Enterprise
 For teams with advanced hosting, security, and support needs.
@@ -55,10 +56,10 @@ Pay as you go thereafter ⓘ
 10k base traces / mo included
 Max trace ingestion and trace size
 See hourly trace ingestion and trace event limits here .
-Deployment
+Agent Server
 N/A
-1 free Serverless (Small) deployment included.
-Additional Serverless and Dedicated deployments available by size (Small, Medium, Large) and charged based on resources consumed. Specs by size can be found here . Metering rates as follows:
+1 Small Agent Server included on serverless hosting at no charge.
+Additional Agent Servers are billed based on resource usage. Choose serverless or dedicated hosting, with Small, Medium, and Large sizes available. Specs by size can be found here . Metering rates as follows:
 Runtime Compute · 0.0675 LSU / vCPU-hr
 Runtime Memory · 0.0090 LSU / GiB-hr
 Database Compute · 0.177 LSU / vCPU-hr
@@ -67,6 +68,7 @@ Fleet
 Metered in LSUs. Includes 7 LSU
 Metered in LSUs. Includes 37 LSU
 Engine
+Metered in LSUs
 Metered in LSUs ⓘ
 Sandboxes
 Includes 8 LSU
@@ -95,14 +97,14 @@ Annotation queue (human feedback)
 Prompt Hub and Playground
 Bulk data export
 Unlimited agents
-LangSmith Deployment
+LangSmith Agent Server
 Deploy and manage long-running agents with our purpose-built infrastructure
 LangSmith Studio
 Expose agent as MCP server
 Real-time streaming of intermediary steps and final output
 Agent Authorization (beta)
 1-Click Deploy
-Horizontally-scalable service for dedicated deployments
+Horizontally-scalable service for dedicated servers
 Server Scale-to-Zero when idle
 Assistants API
 30+ API endpoints including state and memory
@@ -209,13 +211,13 @@ Are Tuned Evaluations charged for every agent run?
 Tuned Evaluators are only billed when a Tuned Evaluator runs successfully. Skipped and failed evaluations are not billed. You control when Tuned Evaluators run in your tracing projects. See the docs.
 Are Tuned Evaluators available for my plan?
 Tuned Evaluators are currently available in public beta for Plus and Cloud Enterprise plans in the US. We plan to expand access to more regions and hosting options over time.
-LangSmith Deployment Questions
-Does LangSmith Deployment include any free deployments?
-Plus plans include 1 free small serverless deployment. If you spin up additional serverless or dedicated deployments, you’ll be charged on usage (resource time).
-What does uptime mean for LangSmith Deployment usage?
-Uptime is the duration your deployment’s database is live and persisting state. Uptime will be tracked as soon as your deployment is live and ends when you shut it down. Dev agent deployments are typically short-lived (used during iteration, then deleted) – whereas Production agent deployments stay live and are updated via revisions (rather than being deleted).
-When should I use a serverless deployment vs. a dedicated deployment?
-Serverless deployments scale to zero when idle and are intended for testing, background agents, or internal agents. Dedicated deployments are always on and intended for production workloads that require autoscaling, backups, and high availability. We recommend using the dedicated deployment for any customer-facing agent.
+LangSmith Agent Server Questions
+Does LangSmith Agent Server include any free usage?
+Plus plans include 1 free small serverless agent server. If you spin up additional serverless or dedicated agent servers, you’ll be charged on usage (resource time).
+What does uptime mean for LangSmith Agent Server usage?
+Uptime is the duration your Agent Server’s database is live and persisting state. Uptime will be tracked as soon as your server is live and ends when you shut it down.
+When should I use a serverless Agent Server vs. a dedicated Agent Server?
+Serverless Agent Servers scale to zero when idle and are intended for testing, background agents, or internal agents. Dedicated Agent Servers are always on and intended for production workloads that require autoscaling, backups, and high availability. We recommend using the dedicated Agent Server for any customer-facing agent.
 What size deployment should I start with?
 Use Serverless for background or latency-tolerant agents (it scales to zero, so you pay only while it runs) and Dedicated for customer-facing agents that need consistent uptime. Start at Small and size up to Medium or Large as traffic grows, you can change size anytime. Full specs by size are in the docs .
 LangSmith Fleet Questions
@@ -260,7 +262,7 @@ Ask your Organization Admin to turn off Engine in the Settings page by following
 LangSmith Sandboxes Questions
 How is Sandbox uptime calculated?
 Sandboxes are designed as ephemeral compute environments and are billed per second. LangSmith Sandboxes have configurable TTLs so inactive sandboxes shut down automatically.
-Ready to start shipping reliable agents faster?
-Get started with tools from the LangChain product suite for every step of the agent development lifecycle.
+Ready to start shipping high performing agents?
+Get started with LangSmith for every step of the agent development lifecycle.
 Start building
 Get a demo

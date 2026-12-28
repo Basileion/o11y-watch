@@ -45,7 +45,7 @@ Feature flags & experiments
 On premises or SaaS deployment
 Sensitive data management
 Try BugSnag in AWS Marketplace using your AWS account. You can sign up and start immediately without any detours or switching platforms. With just a few clicks, you can launch pre-configured software, and AWS streamlines billing by adding charges to your existing AWS bill.
-Get started
+Get Started
 Compare all features
 Preferred
 Error Monitoring and Diagnostics
@@ -153,4 +153,4 @@ Can I cancel at any time?
 Is BugSnag free for open source applications?
 Ready to elevate your app?
 Try BugSnag for free to monitor, prioritize, and resolve app errors and performance bottlenecks.
-Try for Free Request a demo
+Try for Free Request a Demo

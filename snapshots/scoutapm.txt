@@ -38,6 +38,7 @@ Security & Compliance audit
 SLA reporting
 Premier support
 Talk to Us
+Estimate your cost &darr;
 Pricing is in USD. Need to pay in another currency? Contact Scout support and we will work with you.
 Scout Enterprise can be used in HIPAA-compliant environments with appropriate data handling agreements and security measures in place. Contact our sales team for details.
 Or build your own plan
@@ -64,6 +65,40 @@ More Anomaly Detection
 $ 10
 10 additional endpoints monitored
 Get a Demo
+Estimate your cost
+Pick your monthly volume and see what Scout costs. No per-seat or per-host fees, so this is the whole bill.
+Transactions per month
+300K (Free)
+600K (Startup)
+1.2M (Small)
+3M (Medium)
+9M (Large)
+More than 9M
+Includes alerting, insights, traces, MCP and CLI.
+Errors per month
+5K (included)
+55K
+105K
+155K
+205K
+$19/month per extra 50K errors.
+Log storage
+1 GB (included)
+30 GB
+50 GB
+100 GB
+200 GB
+500 GB
+$40/month for 30 GB, then $0.46/GB on demand.
+Endpoints monitored for anomalies
+10 (included)
+20
+30
+50
+100
+1 on Free, 10 on paid plans. $10/month per extra 10.
+Your estimate
+Estimates in USD. Not sure of your volume? The 14-day trial shows your real numbers.
 Rated 4.6 on G2 &middot;
 SOC 2 Type II certified &middot;
 No credit card required &middot;

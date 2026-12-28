@@ -4,33 +4,45 @@ Free
 $0 / month
 1 GB data
 no overage
-No Signals
 7 day data access
 1 project
 1 seat
 Community support
+Pro 14-day free trial
 Get Started
-Starter
+Pro
 $30 / month
 3 GB data included
 then $2 / GB
-$5 one-time Signals credit
-30 day data access
+Signals
+3 month data access
 Unlimited projects
 Unlimited seats
-Email support
-Pro
-$150 / month
-10 GB data included
-then $1.50 / GB
-6 month data access
 Slack support
+Start 14-day free trial
+Scale
+$250 / month
+100 GB data included
+then $1 / GB
+$50 Signals credit included
+1 year data access
+Trace-level RBAC
+Audit logs
+SOC 2 Type II & HIPAA
 Enterprise
 Custom
 Custom limits
 On-premise
 Dedicated support
 Contact us
+2–50x reduction in stored data
+Data is billed after compression
+Agents resend their whole history on every LLM call. Laminar stores unique message once per trace, and bills only those bytes.
+How trace compression works
+$0.002 average cost of Signal run, model inference included
+flow-1 makes trace analysis scalable
+With our RL-trained custom model we can deliver frontier level of trace analysis at fraction of the cost.
+Read more about flow-1
 Pricing calculator
 Tokens per agent run
 100K
@@ -42,46 +54,49 @@ Agent runs analyzed by Signals 100 %
 Base
 $0.00
 $30.00
-$150.00
+$250.00
 Data
 Included 0.2 GB / 1 GB
 Included 0.2 GB / 3 GB
-Included 0.2 GB / 10 GB
-Signals
+Included 0.2 GB / 100 GB
 Not included
 $2.45
+Included $2.45 / $50.00
 Estimated monthly total
 Not available
 $32.45 /mo
-$152.45 /mo
-Prices above are estimates only. Storage costs are not proportional to token count due to trace compression. Signals are billed by tokens used during analysis by our internal Signals Agent. Signal estimates use measured median flow-1 costs for each trace-size bucket and exclude the one-time $5 sign-up credit; actual billing costs may differ.
+$250.00 /mo
+Prices above are estimates only. Storage costs are not proportional to token count due to trace compression. Signals are billed by tokens used during analysis by our internal Signals Agent. Signal estimates use measured median flow-1 costs for each trace-size bucket; actual billing costs may differ.
 Usage limits
-Data included
+Data included (after dedup)
 1 GB
 3 GB
-10 GB
+100 GB
 Data overage rate
 $2 / GB
-$1.50 / GB
-One-time Signals credits
-$5
+$1 / GB
+Signals included
+None
+$50 / mo
+Signals beyond included
 $0.05 / input Mtok
 $0.01 / cached Mtok
 $0.30 / output Mtok Billed by tokens used by our Signals to analyze your traces, not your agent's tokens directly.
 Data access
 7 days
-30 days
-6 months
+3 months
+1 year
 Projects
 Unlimited
 Seats
 Custom usage limits & alerts
+Trace intelligence
+Signal event clusters
 Platform
 Trace ingestion (OTLP)
 Full-text trace search
 Custom dashboards
 SQL editor
-Signal event clusters
 Evaluations
 Datasets
 Labeling queues
@@ -98,6 +113,7 @@ Server-side PII Removal
 DPA
 Support
 Discord
+Email support
 Frequently asked questions
 How is data usage calculated?
 How is Signals usage priced?

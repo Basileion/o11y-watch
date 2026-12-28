@@ -102,7 +102,6 @@ Includes Infrastructure Events
 Includes NCM: Firmware Vulnerability
 Includes NCM: Compliance
 All-in-one Monitoring
-Inlcudes 4 GB log ingestion
 For Managed Service Providers
 $ 59 /month
 $ 54 /month

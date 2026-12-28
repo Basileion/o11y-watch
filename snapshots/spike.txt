@@ -2,10 +2,10 @@ From your first incident to your hundredth.
 Monthly Annual
 Plans and pricing
 Standard
-For small teams setting up their first on-call rotation.
+The basics of incident response, ready to use.
 $ 7
 Per user / month, billed monthly
-Start 14 day trial What's included
+svg]:px-4 bg-linear-to-b font-normal transition-[background-color,border-color,box-shadow,color,transform] duration-150 ease-out active:scale-[0.97] motion-reduce:transition-none focus-visible:ring-0 outline-2 outline-offset-2 outline-transparent focus-visible:outline-solid focus-visible:outline-brand-primary font-sans btn-dark-gradient text-white mt-4 h-10 rounded-[10px] px-6 text-sm" data-astro-cid-u3mqw4ek="true">Start 14 day trial What's included
 100 alerts/month shared across Phone and SMS
 WhatsApp and Telegram alerts
 ChatOps with Slack, Discord
@@ -16,7 +16,7 @@ See all features
 Business
 For scaling teams running multiple services and rotations.
 $ 14
-Start 14 day trial Everything in Standard plan, and
+svg]:px-4 bg-linear-to-b font-normal transition-[background-color,border-color,box-shadow,color,transform] duration-150 ease-out active:scale-[0.97] motion-reduce:transition-none focus-visible:ring-0 outline-2 outline-offset-2 outline-transparent focus-visible:outline-solid focus-visible:outline-brand-primary font-sans shadow-primary-button bg-brand-primary-deep from-brand-black/0 to-brand-black-16 border-t-[1px] border-brand-highlight-10 text-white hover:bg-brand-primary-hover mt-4 h-10 rounded-[10px] px-6 text-sm" data-astro-cid-u3mqw4ek="true">Start 14 day trial Everything in Standard plan, and
 Unlimited Alerts on Phone, SMS
 Multiple Teams (workspace)
 Live Call Routing (Unlimited)
@@ -26,7 +26,7 @@ JIRA, ClickUp, Linear integration
 War rooms (video conferencing)
 Enterprise
 For organisations that need a managed partnership, not just a tool.
-Contact Sales Everything in Business plan, and
+svg]:px-4 bg-linear-to-b font-normal transition-[background-color,border-color,box-shadow,color,transform] duration-150 ease-out active:scale-[0.97] motion-reduce:transition-none focus-visible:ring-0 outline-2 outline-offset-2 outline-transparent focus-visible:outline-solid focus-visible:outline-brand-primary font-sans btn-dark-gradient text-white mt-4 h-10 rounded-[10px] px-6 text-sm" data-astro-cid-u3mqw4ek="true">Contact Sales Everything in Business plan, and
 Single Sign-On (SAML)
 Dedicated support channel
 Live call routing managed by us
@@ -34,12 +34,12 @@ Tailored insights on your incidents
 Passive requests with priority access
 Not sure which plan is you?
 Meet our founder to see how teams like yours are using Spike.
-Book a demo
+svg]:px-4 rounded-lg bg-linear-to-b px-5 font-normal transition-[background-color,border-color,box-shadow,color,transform] duration-150 ease-out active:scale-[0.97] motion-reduce:transition-none focus-visible:ring-0 outline-2 outline-offset-2 outline-transparent focus-visible:outline-solid focus-visible:outline-brand-primary font-sans btn-dark-gradient text-white h-10 sm:ml-auto" data-astro-cid-u3mqw4ek="true">Book a demo
 Compare Features
-Start 14 day trial
+svg]:px-4 bg-linear-to-b font-normal transition-[background-color,border-color,box-shadow,color,transform] duration-150 ease-out active:scale-[0.97] motion-reduce:transition-none focus-visible:ring-0 outline-2 outline-offset-2 outline-transparent focus-visible:outline-solid focus-visible:outline-brand-primary font-sans btn-dark-gradient text-white compare-header-extra mt-4 hidden h-10 rounded-[10px] px-6 text-sm lg:inline-flex" data-astro-cid-u3mqw4ek="true">Start 14 day trial
 Custom
 Quoted per organisation
-Contact Sales
+svg]:px-4 bg-linear-to-b font-normal transition-[background-color,border-color,box-shadow,color,transform] duration-150 ease-out active:scale-[0.97] motion-reduce:transition-none focus-visible:ring-0 outline-2 outline-offset-2 outline-transparent focus-visible:outline-solid focus-visible:outline-brand-primary font-sans btn-dark-gradient text-white compare-header-extra mt-4 hidden h-10 rounded-[10px] px-6 text-sm lg:inline-flex" data-astro-cid-u3mqw4ek="true">Contact Sales
 Alerts
 Incidents
 Unlimited

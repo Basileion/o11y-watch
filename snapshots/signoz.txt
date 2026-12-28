@@ -3,23 +3,23 @@ No user-based pricing
 No host-based pricing
 No special pricing for custom metrics
 Get Started - Free Estimate Your Monthly Bill
-Starts at $199 $49/month, including $49 of usage
+Starts at $199 (previous price) $49/month, including $49 of usage
 Logs
-$ 0.3 /GB ingested
-15 days retention 15 days retention 30 days retention 90 days retention 180 days retention 1 year retention
+$0.30 /GB ingested
+15 days retention 15 days retention 30 days retention 90 days retention 180 days retention 1 year retention SigNoz Cloud logs pricing by retention: 15 days $0.30/GB ingested, 30 days $0.40/GB, 90 days $0.60/GB, 180 days $0.80/GB, 1 year $1.40/GB .
 Traces
+15 days retention 15 days retention 30 days retention 90 days retention 180 days retention 1 year retention SigNoz Cloud traces pricing by retention: 15 days $0.30/GB ingested, 30 days $0.40/GB, 90 days $0.60/GB, 180 days $0.80/GB, 1 year $1.40/GB .
 Metrics
-$ 0.1 /mil samples
-1 month retention 1 month retention 3 month s retention 6 month s retention 13 month s retention
-Tired of unpredictable pricing and complex billing structure?
-Migrate your Datadog dashboards in minutes with our automated migration tool and save up to 80% on your Datadog bill with SigNoz Cloud.
+$0.10 /mn samples
+1 month retention 1 month retention 3 months retention 6 months retention 13 months retention SigNoz Cloud metrics pricing by retention: 1 month $0.10/mn samples, 3 months $0.12/mn samples, 6 months $0.15/mn samples, 13 months $0.18/mn samples .
+Switching from Datadog is easy with SigNoz AI migration tools.
+Bring your dashboards, alerts, queries, and saved views with Noz or the SigNoz plugin. Save up to 80% on your Datadog bill with SigNoz Cloud.
 Teams
 For fast-scaling teams that need observability to scale with them.
-starts from $199 $49 /month
+starts from $199 (previous price) $49 /month
 Get Started with SigNoz Cloud
 After the included $49 of usage, SigNoz Cloud bills:
 $0.30 /GB
-$0.10 /mn samples
 What is included in the $49/month minimum?
 Access to all features
 Send any mix of logs, traces & metrics
@@ -57,12 +57,10 @@ Retention
 Scale of ingestion (per month)
 Estimated usage
 Subtotal
-$ 0.3 /GB
 15 days 30 days 90 days 180 days 1 year
 0GB 100TB
 GB
 $ 0
-$ 0.1 /mn samples
 1 month 3 months 6 months 13 months
 0M 100B
 mn
@@ -80,15 +78,18 @@ SigNoz Enterprise
 Cloud, BYOC, or Self-Hosted
 Choose When
 Best suited for your needs when you
-🛠️ Have DevOps expertise & want full control
-☁️ Want zero operational overhead & quick setup
-🏢 Want dedicated environments or bring-your-own-cloud
+Community Edition : 🛠️ Have DevOps expertise & want full control
+Teams : ☁️ Want zero operational overhead & quick setup
+Enterprise : 🏢 Want dedicated environments or bring-your-own-cloud
 Ideal for
-Solo developers & small startups
-Teams scaling fast & growing companies
-Orgs with compliance & security requirements
+Community Edition : Solo developers & small startups
+Teams : Teams scaling fast & growing companies
+Enterprise : Orgs with compliance & security requirements
 APM & Distributed Tracing
 Out of Box APM metrics
+Community Edition : yes
+Teams : yes
+Enterprise : yes
 Filtering and creating dashboards based on traces data
 Creating alerts based on traces data
 Unlimited dashboards & alerts based on traces
@@ -132,6 +133,7 @@ Alerts Management
 Create alerts directly from dashboards
 Support for Slack, Pagerduty, OpsGenie & webhooks as alert channel
 Anomaly Detection
+Community Edition : no
 Alert as Code
 MS Teams as alert channel
 Pre-built Integrations & Dashboards
@@ -152,7 +154,7 @@ SOC2 Type II Compliant
 HIPAA Compliant
 Data centers in US, EU, and India
 BAA Agreement
-ADD ON
+Teams : Add on
 Configuration
 SSO support
 SAML support
@@ -161,22 +163,20 @@ Support for Rate Limits based on Ingestion keys
 Dashboard Locking & Access control
 Access Data in SigNoz from Anywhere (via API keys)
 Security tightening for on-premise installation
-ENTERPRISE SELF-MANAGED
+Teams : no
+Enterprise : Enterprise Self-Managed
 Monitor Health of SigNoz
 Custom retention for different sources of logs
-COMING SOON
 Fine-grained RBAC
-BETA
 Audit Logs
-Multi-tenancy
 Support
 Community Support on Slack
 Email Support
 In product chat support
-ENTERPRISE CLOUD
-Support for Migrating DataDog Dashboards
-for spends above $999
+Enterprise : Enterprise Cloud
+Support for Migrating Datadog Dashboards, Monitors and Other resources
 Dedicated Slack Channel
+Teams : For spends above $999
 Team Training
 Dashboard Configuration Support
 Instrumentation Support
@@ -251,17 +251,19 @@ Get started with Community Edition
 You can use Self-Hosted SigNoz, the open-source version of SigNoz, to get started with your observability journey.
 SigNoz / signoz
 The open-source observability platform
-Frequently
-Asked
-Questions
+Frequently Asked Questions
 What is the difference between SigNoz Cloud(Teams) and Community Edition?
-You can self-host and manage the community edition yourself. You should choose SigNoz Cloud if you don’t want to worry about managing the SigNoz cluster. There are some exclusive features like SSO & SAML support, which come with SigNoz cloud offering. Our team also offers support on the initial configuration of dashboards & alerts and advises on best practices for setting up your observability stack in the SigNoz cloud offering.
+You can self-host and manage the community edition yourself. You should choose SigNoz Cloud if you don’t want to worry about managing the SigNoz cluster. Sign-in with Google Workspace is available in every edition, including Community Edition. SSO through SAML or OIDC is available only in SigNoz Cloud and Enterprise. SigNoz Cloud (Teams) also includes email and in-product chat support, while Community Edition is supported through the community Slack.
+Does SigNoz charge separately for log indexing, querying or retention?
+No. Each SigNoz Cloud rate covers ingestion, querying and storage for the whole retention period. There are no separate indexing or rehydration fees. The per-GB rate depends on the retention period you choose.
+What happens to my bill when usage goes above the minimum or spikes?
+You pay for the data you send. On the Teams plan, usage above the $49 monthly minimum is billed at the same per-GB and per-mn-samples prices as usage within it. There is no higher on-demand rate and no penalty rate. A traffic spike costs only the extra data ingested during the spike, because SigNoz does not bill on peak host count or a high-water mark. You can also set ingestion limits on each ingestion key to cap spend.
 How are number of samples calculated for metrics pricing?
 If a timeseries sends data every 30s, then it will generate 2 samples per min. So, if you have 10,000 time series sending data every 30s then you will be sending 20,000 samples per min to SigNoz. This will be around 864 mn samples per month and would cost 86.4 USD/month. Here's an explainer video on how metrics pricing is calculated - Link
 Do you offer enterprise support plans?
-Yes, feel free to reach out to us on support@signoz.io if you need a dedicated support plan or paid support for setting up your initial SigNoz setup
+Yes. Enterprise plans include a dedicated Slack channel, team training, dashboard configuration support, instrumentation support and an SLA with downtime developer pairing. Enterprise support is also available for self-hosted SigNoz. Write to support@signoz.io if you need a dedicated support plan or paid help with your initial SigNoz setup.
 Who should use Enterprise plans?
-Teams which need enterprise support or features like SSO, Audit logs, etc. may find our enterprise plans valuable
+Enterprise plans are for teams that need dedicated support channels from SigNoz. They are also suited for organizations with privacy concerns, as BYOC (managed by SigNoz in your cloud) and self-hosted SigNoz with enterprise support are available for Enterprise customers.
 SigNoz Cloud is the Fastest Way to Try Out SigNoz
 Sign Up
 Choose Data Source

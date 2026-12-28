@@ -6,10 +6,10 @@ AI Guard
 Agent Observability
 GPU Monitoring
 Infrastructure Infrastructure
-Storage Management
 Edge Device Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring
+End User Device Monitoring
 Network Monitoring
 Datadog Disaster Recovery
 Cloud Cost Management
@@ -41,12 +41,13 @@ Feature Flags
 CI Pipeline Visibility
 Continuous Testing
 Test Optimization
-Service Management App Builder
+Service Management Apps
+App Builder
 Incident Response
 Event Management
 Workflow Automation
-AI Credits
-Reduce time to incident resolution and help teams move faster with AI built for your stack.
+Apps
+Build internal tools with any AI coding agent, embedded in Datadog.
 575) {
 var maxHeight = 0;
 var layoutRoot = this.$el;
@@ -104,35 +105,27 @@ return maxHeight
 $nextTick(() => { planNameHeight = setPlanNameHeight() })
 $watch('product', () => {
 })" :class="selected_category == 'AWS LAMBDA' || selected_category == 'AWS' ? 'addon-group': ''"> Starting At
-500 Per 500 credits,
+20 per monthly active user
 per month*
 Start Free Trial
-Explore telemetry and take action faster with Bits Chat
-Reduce MTTR with automated investigations from Bits Investigation
-Fix and deploy code autonomously with Bits Code
-Create custom AI agents for your operational workflows with Bits Agent Builder
-*Billed annually or $ 1.30 per credit on-demand.
+Build with your preferred AI coding agent — Claude, Codex or Cursor — or with Bits Code
+Embed apps anywhere in Datadog, including dashboards, notebooks, developer portal, service catalog, LLM Observability and more
+Give apps native access to your Datadog data, with your existing roles, permissions and audit trail
+Pay only for the people who actually use an app — static apps are never metered
+*Billed on the number of distinct users who execute a function in an app during a calendar month, counted once per organization no matter how many apps they use. Apps that make no backend calls are not metered.
+Monthly rates per active user are $ 20 with annual billing, $ 24 month-to-month, or $ 29 on-demand.
+Multi-Year/Volume discounts available
+Contact Us
 Features
-Bits Testing – Discover critical user workflows and generate Browser, API, and Network Path test coverage with a single prompt.
-Bits Database Optimization — Automatically detect, generate, and validate query optimizations for your database
-Bits Chat — Search and analyze telemetry, create dashboards and notebooks, and inspect monitors with natural language.
-Bits Agent Builder — Build custom AI agents that automate high-value workflows like incident response and custom reporting
-Bits Code — Turn Datadog context into faster fixes with AI-assisted code generation, review, and debugging.
-Bits Investigation — Automatically investigate alerts, correlate telemetry, identify root causes, summarize impact, and apply remediations.
-How Credits are Consumed by Feature Estimated Credits Per Use
-Bits Testing – Autonomous test generation job
-Free of charge through Nov 30
-Bits Database Optimization — Autonomous Database Optimization
-~0.3 credits
-Bits Chat — Message
-~0.5 credits
-Bits Agent Builder — Manual or Autonomous Run
-~1 credit
-Bits Code — Code Fix
-~5 credits
-Bits Investigate — Autonomous Investigation
-~4 credits
-Average credit consumption for each feature set out above is provided only for reference. Actual consumption for any single request may vary with task complexity and the amount of context the model processes.
+Build with your preferred AI agent — Use Claude Code, Cursor, Codex CLI, Bits Code, or another agent to write React and TypeScript in your own editor.
+Run apps natively in Datadog — Keep your custom tools inside Datadog instead of switching to a separate tab or tool.
+Match the Datadog experience — Build with Datadog design system components included by default.
+Add secure backend logic — Use JavaScript and connect to ServiceNow, PagerDuty, GitLab, or AWS through your team’s existing Action Platform connections.
+Access Datadog data natively — Query metrics, logs, traces, reference tables, and app datastores directly.
+Use existing access controls — Apps inherit your Datadog roles, permissions, and audit trail.
+Embed apps across Datadog — Add apps to dashboards, notebooks, the Developer Homepage, and Self-Service Actions, inheriting each page’s timeframe, variables, and theme.
+Extend existing pages — Add custom interfaces to the service catalog and LLM Observability annotation queues.
+Deploy through CI/CD — Preview apps locally, deploy with GitHub Actions or the Datadog CLI, and manage app settings as code.
 Support Plans & Post Sales Services
 From basic plans to bespoke offerings, Datadog offers the right level of support & services for any organization.
 Support plans
@@ -144,6 +137,55 @@ y = selectContainer.offsetHeight - commonQuestions.offsetHeight;
 window.scrollTo({top: y, behavior: 'smooth'});
 }, 200);
 }"> Common Questions
+How is Apps billed? Datadog Apps is billed based on the number of active users per month. An active user is anyone who executes a function in an app, whether they’re an app builder or an app user.
+Someone who builds an app without executing a function, or only views an app, is not counted as an active user.
+Can I try it before committing? Yes. Building an app is free. Once someone executes a function in an app, they count as an active user for that month. Are static apps billable? No. An app that makes no backend calls is never metered, regardless of how many people view it. Is a user counted once per month, or per app? A user is counted once per organization per month, regardless of how many apps they use. What if nobody uses one of my apps? You are not billed for it. You can build as many apps as you like for the same set of users. Do I need to buy other Datadog products to use Apps? No. Apps works without purchasing any other Datadog products. Can I add Apps to my existing plan? Yes, as a separate SKU. Your per-host billing is unaffected. Contact your Customer Success Manager for details. How is Apps different from App Builder? App Builder is a low-code solution billed per published app, while Apps is code-first and billed per monthly active user. Both are available today. What does this pricing model cover? Apps pricing covers apps built with your AI coding agent and published in Datadog. Building an app with Bits Code will incur an additional charge under our AI Credits model. Are volume discounts available? Yes. Volume discounts are available starting at 100 monthly active users on both annual and month-to-month plans. Are there other billing options? We can customize billing plans. Contact your Customer Success Manager.
+Custom apps that integrate in your monitoring stack to accelerate remediation tasks and reduce errors
+35 per published app
+Build apps using a low code drag-and-drop interface with blueprints and over 1,750+ out-of-the box actions to handle complex tasks and take action without having to leave Datadog
+*Billed annually or $ 51 on-demand
+Quickly build production ready internal ops tools without front end code knowledge
+Drag and drop 20+ UI components and customize your logic using custom JavaScript code.
+Integrate with a catalog of 1,750+ out-of-the-box action integration. Maintain the flexibility to interact with any rest API using HTTP requests. Ability to communicate with both cloud and on-prem resources
+Get value instantly with a library of pre-configured blueprints solving common use cases in DevOps, security, software delivery, project management and more
+Consolidate all your company’s monitoring data, tool development, and observability response in one place
+Empower teams with self-serve apps so they can proactively take action before issues arise
+Save time with minimized context switching by troubleshooting all within the same interface
+Embed apps into your existing monitoring stack as widgets to Datadog Dashboards
+Configure viewing and editing permissions of apps with granular role-based access control (RBAC)
+Gain visibility into every app with audit logging and usage tracking
+Can I use the product before I commit to it? Yes, App Builder is already available in your account and it is free to start using. App Builder becomes paid once you publish an app. What is a published app? When you create a new app it is “unpublished” even after you save it. Once you are ready to distribute your app to your teams or embed it in Datadog (e.g. Dashboards) you will need to publish it. Once your app is in a “published” status, it will become paid. Can I unpublish an app? Yes, you can easily unpublish an app at any time. Once your app is unpublished it will no longer be paid. Do I need to purchase other Datadog products to use App Builder? No, you can use App Builder without purchasing any other Datadog products. Having all your monitoring and security alerts and insights in one place is something we encourage for comprehensive visibility. I am an existing Infrastructure Monitoring customer. Can I add App Builder to my plan? Yes, you can add App Builder to your existing plan and it will show up on your plan as a different SKU. Reach out to your Customer Success Manager for further details.
+AI Credits
+Reduce time to incident resolution and help teams move faster with AI built for your stack.
+500 Per 500 credits,
+Explore telemetry and take action faster with Bits Chat
+Reduce MTTR with automated investigations from Bits Investigation
+Fix and deploy code autonomously with Bits Code
+Create custom AI agents for your operational workflows with Bits Agent Builder
+*Billed annually or $ 1.30 per credit on-demand.
+Bits Testing – Discover critical user workflows and generate Browser, API, and Network Path test coverage with a single prompt.
+Bits Database Optimization — Automatically detect, generate, and validate query optimizations for your database
+Bits Chat — Search and analyze telemetry, create dashboards and notebooks, and inspect monitors with natural language.
+Bits Agent Builder — Build custom AI agents that automate high-value workflows like incident response and custom reporting
+Bits Code — Turn Datadog context into faster fixes with AI-assisted code generation, review, and debugging.
+Bits Investigation — Automatically investigate alerts, correlate telemetry, identify root causes, summarize impact, and apply remediations.
+Bits Remediation — Fix issues directly from Datadog with automated remediation actions, governed by guardrails
+How Credits are Consumed by Feature Estimated Credits Per Use
+Bits Testing – Autonomous test generation job
+~7 credits
+Bits Database Optimization — Autonomous Database Optimization
+~0.3 credits
+Bits Chat — Message
+~0.5 credits
+Bits Agent Builder — Manual or Autonomous Run
+~1 credit
+Bits Code — Code Fix
+~5 credits
+Bits Investigate — Autonomous Investigation
+~2.5 credits
+Bits Remediation — Remediation Action Execution
+2.5 credits
+Average credit consumption for each feature set out above is provided only for reference. Actual consumption for any single request may vary with task complexity and the amount of context the model processes.
 What is an AI Credit? An AI credit represents one unit of intelligent work performed by Datadog's AI products listed above. Do unused credits roll over? AI Credits reset on the first day of each calendar month. Unused credits do not roll over to the next month. What happens if I run out of AI Credits? If your usage exceeds your purchased monthly bundle, additional credits are billed automatically at the On-Demand rate. You do not need to switch pricing models or top up manually. How is AI Credits billed? Annual, monthly, and on-demand plans are available. Annual and monthly plans are billed per 500 credits. On-demand is billed per individual credit. We can customize billing plans to meet your needs. For a detailed explanation of billing, please see our Billing FAQ .
 Code Coverage
 Track, enforce, and improve test coverage across your entire codebase in one platform
@@ -152,9 +194,7 @@ Gain unified visibility into test coverage across every repository
 Enforce consistent testing standards with automated PR quality gates
 Improve test reliability with context-driven insights
 *Billed annually or $ 12 on-demand
-Multi-Year/Volume discounts available
 Customers using Test Optimization or Code Security receive one Code Coverage committer for every billed committer of those products, at no additional cost
-Contact Us
 View test coverage for lines, files, and branches across mono- and multi-repo codebases
 Surface untested code with line-level annotations
 Monitor how coverage evolves across commits and branches
@@ -166,19 +206,20 @@ Log Management
 Analyze and explore log data in context with flexible retention
 $watch('product, selected_category', () => {
 " :class="selected_category == 'AWS LAMBDA' || selected_category == 'AWS' ? 'addon-group': ''">
+Flex
 Standard
 Flex Starter
-Flex
 Ingest
 Starting At
 0.10 Per ingested or scanned GB,
 per month* **
 Ingest, process, enrich, live tail, and archive all your logs
-Out-of-the-box parsing for 200+ log sources
+Out-of-the-box parsing and normalization for 500+ common log sources
+Fully-automatic parsing, normalization, and drift management for custom log sources
 Enrich and tag your logs for RBAC, cost control and usage allocation
-Generate log-based metrics for long term analysis
-Self-hosted archives, with the option to ad-hoc rehydrate back to Datadog
-Dynamic routing to desired retention tier options
+Generate log-based metrics for long-term analysis
+Self-hosted archives, with the option to rehydrate ad-hoc back to Datadog
+Dynamically route structured logs to any archive or indexing destination
 *Per GB of uncompressed data ingested for processing, or compressed data scanned for rehydrating.
 **Billed annually or $ 0.10 on-demand
 Standard Indexing
@@ -198,12 +239,11 @@ Best suited for frequently accessed logs i.e. infrastructure, application, opera
 Let's Talk
 Flex Storage
 0.05 Per million events stored,
-For historical investigations or security, audit, and compliance use cases
-Flexible long-term retention up to 15 months without the need to rehydrate
-Increased ROI on high-volume logs
-Correlate with metrics and traces for deeper analysis
-Best suited for infrequently accessed logs
-*Minimum retention of 1 month up to 15 months
+Your recommended default destination for indexed logs
+Natively correlated with metrics and traces for deeper analysis
+Retain logs up to 15 months with no need to rehydrate
+No configuration or maintenance required
+*Minimum retention of 1 month
 **Billed annually or $ 0.075 on-demand
 Flex Compute
 Extra Small
@@ -212,18 +252,18 @@ Medium
 Large
 Per instance-hour,
 Multiple preconfigured compute options to suit your search and analytics workloads
-Easily search for logs stored in both Standard and Flex Tier
+Readily power log queries, dashboards, and alerts (via conversion of logs to metrics)
 Datadog-managed compute infrastructure
 Scale up or down based on your query use cases
-Customize compute choices based on business priority and environment i.e. staging, production
+Search across logs stored in Standard and Flex Tier simultaneously
 Flex Logs Starter
 0.60 Per million events stored,
 For historical investigations and long-term retention
-Retention options of 3 months, 6 months, 12 months, and 15 months
-Bundled Starter Compute for log volumes below 2B per month (10B total stored)
+One simple rate for storage and query compute, with nothing to size or manage
+Retention options of 1 month, 3 months, 6 months, 12 months, and 15 months
+Recommended for up to 10B cumulative log events
 Easily search for logs stored in both Standard and Flex Tier without the need to rehydrate
-Best suited for infrequently accessed logs that need to be retained for longer periods
-*Minimum retention of 3 months, options for 6, 12, and 15 months
+*Minimum retention of 1 month, options for 3, 6, 12, and 15 months
 **Billed annually or $ 0.90 on-demand
 Multi-Year/Volume discounts available (3B+ events/mo)
 Log Forwarding to Custom Destinations
@@ -555,22 +595,6 @@ Flaky test full lifecycle management
 Test Impact Analysis that skips tests irrelevant to a code change
 Granular visibility into test performance with distributed tracing and stack traces
 How do you define a committer? A committer means an active Git committer; they are identified through their Git author email address. A committer is counted towards billing if they commit at least 3 times in a given month. Can I purchase more than one software delivery plan for my team? Yes, customers can purchase a combination of software delivery plans. For example, for a team of 10, you can have 10 committers billed for CI Visibility and 5 committers billed for Test Optimization. How do you define a span? Every individual test run is considered a span in Test Optimization. How many spans are allotted ? 1,000,000 spans per committer per month or 1,370 spans per committer per hour (both summed across all Test Optimization committers). Additional test spans can be purchased at $ 3 per million spans per month. What is the span retention period? Test spans are retained for 3 months. Can I modify the span retention period? No, the span retention period cannot be modified. What CI providers does Test Optimization support? Test Optimization is compatible with any CI provider(not limited to those supported by CI Visibility). What languages does Test Optimization support for tests? Test Optimization directly supports .NET, Java, JavaScript, Python, Swift, and Ruby. Other languages and test frameworks are supported by using JUnit xml. How does Test Impact Analysis identify which tests to skip? Datadog automatically collects which files are covered by any given test. Based on the files that have been modified in any given code commit, we skip all irrelevant tests. Learn more .
-App Builder
-Custom apps that integrate in your monitoring stack to accelerate remediation tasks and reduce errors
-35 per published app
-Build apps using a low code drag-and-drop interface with blueprints and over 1,750+ out-of-the box actions to handle complex tasks and take action without having to leave Datadog
-*Billed annually or $ 51 on-demand
-Quickly build production ready internal ops tools without front end code knowledge
-Drag and drop 20+ UI components and customize your logic using custom JavaScript code.
-Integrate with a catalog of 1,750+ out-of-the-box action integration. Maintain the flexibility to interact with any rest API using HTTP requests. Ability to communicate with both cloud and on-prem resources
-Get value instantly with a library of pre-configured blueprints solving common use cases in DevOps, security, software delivery, project management and more
-Consolidate all your company’s monitoring data, tool development, and observability response in one place
-Empower teams with self-serve apps so they can proactively take action before issues arise
-Save time with minimized context switching by troubleshooting all within the same interface
-Embed apps into your existing monitoring stack as widgets to Datadog Dashboards
-Configure viewing and editing permissions of apps with granular role-based access control (RBAC)
-Gain visibility into every app with audit logging and usage tracking
-Can I use the product before I commit to it? Yes, App Builder is already available in your account and it is free to start using. App Builder becomes paid once you publish an app. What is a published app? When you create a new app it is “unpublished” even after you save it. Once you are ready to distribute your app to your teams or embed it in Datadog (e.g. Dashboards) you will need to publish it. Once your app is in a “published” status, it will become paid. Can I unpublish an app? Yes, you can easily unpublish an app at any time. Once your app is unpublished it will no longer be paid. Do I need to purchase other Datadog products to use App Builder? No, you can use App Builder without purchasing any other Datadog products. Having all your monitoring and security alerts and insights in one place is something we encourage for comprehensive visibility. I am an existing Infrastructure Monitoring customer. Can I add App Builder to my plan? Yes, you can add App Builder to your existing plan and it will show up on your plan as a different SKU. Reach out to your Customer Success Manager for further details.
 Manage alerts and incidents alongside rich, contextual observability data
 })" :class="selected_category == 'AWS LAMBDA' || selected_category == 'AWS' ? 'addon-group': ''"> On-Call
 Standalone
@@ -747,14 +771,6 @@ Enable, disable, or update your export anytime, with visibility into your last s
 What counts as a &ldquo;session&rdquo; in Product Analytics pricing? Similar to Real User Monitoring, a session is a continuous period of user interaction on your website or app, typically grouped by user activity and timeout thresholds. A session is a user journey on your web application. It expires after 15 minutes of inactivity and lasts up to 4 hours. For a detailed explanation of user sessions, please see our docs . Is Product Analytics available for both Browser and Mobile Applications? Yes – Product Analytics is available for Browser and Mobile Applications. Can I use Product Analytics without enabling Session Replay? Yes—Product Analytics works independently, allowing you to analyze conversion, retention, and workflow metrics without recording visual replays. That said, pairing it with Session Replay gives you powerful visual context to see exactly why users drop off or struggle, making it easier to validate hypotheses and troubleshoot faster. How long is my data retained? Behavioral data in Product Analytics is retained for a minimum of 15 months, so you can analyze long-term adoption and validate the lasting impact of product changes over time. By default, Session Replays will be retained for 30 days. Can I get more than 15 months retention? Yes – please reach out to your dedicated Datadog account team for more information. How is Product Analytics different from Real User Monitoring? RUM focuses on frontend performance—like load times and errors—while Product Analytics measures user behavior, including conversions, drop-offs, and feature adoption. Both use the same SDKs, but Product Analytics includes 15-month retention for behavioral data. They can be used separately or together for a complete view. Does purchasing Product Analytics increase the retention period for Session Replays compared to RUM alone? No — Session Replays have a standard 30-day retention period whether accessed through RUM or Product Analytics. If you're interested in extending your replay retention, please reach out to your Datadog account team to discuss available options. Will I get double-billed on Session Replays if I purchase both RUM and Product Analytics? No — Session Replays are only billed once, even if you're using them across both RUM and Product Analytics. Is Product Analytics available in all regions? Product Analytics is available for all US-hosted and EU-hosted Datadog accounts. It is not yet supported on GovCloud, but we're actively working toward future availability. Should I export RUM data, Product Analytics data, or both to my warehouse? It depends on who will use the data and what they need to answer:
 Export Product Analytics data if your product, growth or data teams want to analyze user behavior and business outcomes, such as feature adoption, funnel conversion, retention or engagement by customer segment. It includes server-side events, labeled actions, and user and account profiles, so you can connect user behavior to complete user profiles.
 Export RUM data if your engineering teams want to analyze app performance and reliability in the warehouse, such as page load times, errors, failed requests or crash rates. RUM data is detailed, technical and tied to individual sessions.
-Eliminate unnecessary costs in your cloud object storage
-0.35 Per 1M objects monitored,
-Pinpoint cost drivers in your storage buckets
-Confidently move cold data to lower-cost storage classes
-Accelerate savings with granular recommendations
-Proactively detect and address anomalies
-*Billed annually or $ 0.50 on-demand
-How do I start using Storage Management for S3? You can start monitoring your S3 buckets by integrating your AWS account through the AWS integration. Once connected, Storage Management automatically displays your bucket-level insights. To unlock prefix-level visibility and recommendations, enable S3 Inventory and S3 Access Logs ( documentation ). Which cloud providers are supported? Storage Management is generally available for Amazon S3 and in preview for Azure Blob Storage and Google Cloud Storage. Can I use Storage Management without Cloud Cost Management (CCM)? Storage Management complements CCM by offering prefix-level visibility, anomaly detection, and cost-saving recommendations specific to object storage, helping you pinpoint and act on the root causes of storage cost growth. You don’t need CCM to use Storage Management.
 Runtime guardrails for your custom AI agents
 0.80 per 1M tokens scanned, per month
 Discover your agents and map their upstream and downstream dependencies
@@ -1147,6 +1163,21 @@ What’s the difference between API Tests and Browser Tests? API Tests monitor s
 For multistep API tests, each step counts as an individual API test.
 What counts as a browser test run? Each simulation of a full transaction (25 steps) counts as a single test run. A single test containing 50 steps counts as 2 test runs on each execution. So, running a 51 step test (counting as 3 test runs) every 15 minutes from 5 different locations and 2 different devices means the test will count as 120 test runs in an hour. How do browser test subtests participate in Synthetics billing? Subtests are treated just as any other step in the browser test. Therefore, we bill a subtest as part of the overall test execution. So if a user sets up a browser test with 3 subtests, that each have 5 steps nested, that would amount to a total of 15 steps. Is there any extra charge for enabling Synthetic RUM data collection on Browser Tests? No. Synthetic RUM data collection comes free of charge with Synthetic Testing and Monitoring.
 How is Mobile App Testing billed? Similar to API and Browser Synthetic Testing, Mobile App Testing is billed per test run. Is there a limit of the number of steps in a test run? No. However Mobile App Testing does group test steps into buckets with each set of 25 steps counted as an individual test run. For example, tests with 1-25 steps will count as 1 run, tests with 25-50 will count as 2 runs, tests with 51-75 will count as 3 runs and so on. How are test runs calculated in Mobile App Testing? To calculate test runs take the number of buckets (sets of 25 steps) you have in your test and multiply this by the number of devices you have selected for your test. For example, if you have a test with 26 steps and 2 devices selected this will count as 4 test runs (2 sets of 25 steps * 2 devices) and if you run this test on an hourly basis this will come out to 96 test runs per day (2 sets of 25 steps * 2 devices * 24 hours). Does Mobile App Testing use real devices or emulators / virtual devices? Mobile App Testing uses real devices, i.e. physical phones and tablets which are connected via the cloud, to provide the most realistic testing possible. With real devices we can more accurately represent the hardware, software and network conditions your actual users will face. How does Mobile App Testing on real devices work? We have a fleet of real devices maintained in our managed cloud infrastructure. Once you select your preferred device (iOS or Android) to test your app with, Datadog MAT connects with that real device over cloud and sets the app for the test. What devices does Mobile App Testing support? MAT supports the most popular devices (smartphones and tablets) across Android and iOS, including the iPhone, iPad, Samsung Galaxy, Google Pixel and more, and we are constantly increasing support for new devices and OS versions as they become available. What data center is Mobile App Testing available in? Datadog Mobile App Testing is currently available to all US1, US5, and EU1 customers. All app tests will be run from the AWS US West region. How can I begin setup for Mobile App Testing? To begin testing with MAT: (1) Upload the app you would like to test to the platform, (2) Select Mobile Application Test from the modal New Test under UX Monitoring or on the Synthetics home page, (3) Select the devices you would like to test with, (4) Record your test case and (5) execute your test! You can read more about how to configure your tests here . Can I run tests in parallel with Mobile App Testing? Yes. By default, tests executed through the API / CI are executed sequentially however if you would like to run your tests in parallel for faster execution you can purchase additional concurrency slots with our Continuous Testing SKU. Learn more about Continuous Testing here . Can I set up alerts on Mobile App Testing monitors? Yes, alerts are built in and triggered automatically when your tests fail. Datadog also integrates with your favorite collaboration/communication tools such as Slack, Pagerduty, ServiceNow, and more. Does Mobile App Testing support testing progressive web apps? No. Datadog Mobile App Testing only tests native Android and iOS apps. If you would like to test your progressive web app, you can use Datadog’s Browser Testing product which allows you to test both desktop and mobile websites. Learn more about Browser Testing here . What are “Self-maintaining Tests” and how do they work? The self-maintaining test capability uses an AI-driven multi-locator algorithm to detect UI changes in the app and automatically updates your tests. This reduces alert fatigue and makes test maintenance easy. Does Mobile App Testing currently provide end-to-end visibility with APM and RUM? Mobile App Testing currently integrates with RUM, similar to Browser Testing , allowing you to correlate synthetic tests with real-user data and insights. At this time, Mobile App Testing does not directly link with APM to provide out-of-the-box backend traces (traces are still available but requires you to manually correspond with your tests). How do mobile app test subtests participate in Synthetics billing? Subtests are treated just as any other step in the mobile app test. Therefore, we bill a subtest as part of the overall test execution. So if a user sets up a mobile app test with 3 subtests, that each have 5 steps nested, that would amount to a total of 15 steps. Are there other billing options available? Annual, monthly and hourly plans are available. We can customize billing plans to meet your needs. For a detailed explanation of billing, please see our Billing FAQ .
+Run IT Operations with the full picture, from signal to fix
+5 Per device,
+Fleet-wide visibility into device health, performance, and software
+Bits investigation for automated root cause analysis
+Rank support cases based on severity and number of impacted devices
+Sync and update cards in ticketing systems like ServiceNow and Jira
+See fleet health by device type and OS
+Pinpoint issues behind poor Zoom and Teams call quality
+Track software and OS versions to plan licenses and upgrades
+Troubleshoot devices with process, crash, Wi-Fi, and network path data
+Group related device issues into one case to avoid repeated investigations
+Get root-cause summaries, evidence, and recommended fixes from AI investigations
+Includes
+Windows and Mac-compatible integrations
+Custom metrics and basic dynamic Network Path allotments
 Unify network visibility across your clouds, applications, and devices
 Cloud Network Monitoring
 Network Device Monitoring
@@ -1257,17 +1288,17 @@ Correlate service performance and reliability with security signals
 What is Universal Service Monitoring (USM) and how does it work? Universal Service Monitoring (USM) uses the revolutionary eBPF technology (kernel-level) to provide request, error, and latency metrics for the entire fleet of services in seconds, with no code changes and regardless of programming language. To learn more please read our documentation and blog . What kind of billing plan do I need to run USM? Datadog USM must be purchased in addition to Infrastructure Monitoring. One option is to purchase USM for all Infrastructure Monitoring hosts on your plan (starting at $ 9 per host per month). Can I purchase USM for a subset of my Pro or Enterprise Infrastructure hosts? Yes. If you would like to set up USM on a subset of your Pro or Enterprise Infrastructure hosts, you would need to purchase APM. Every purchase of an APM host now includes USM on that host at no additional cost, starting at $ 31 per host per month. I am an existing Infrastructure Monitoring customer. Can I add USM to my plan? Yes. Existing Infrastructure Monitoring customers can add USM to all their Pro or Enterprise hosts for an additional $ 9 per host per month (starting price with an annual commitment). Reach out to your Customer Success Manager for further details. What types of Infrastructure does USM support? USM currently supports containerized environments and non-containerized environments. For more information please visit our documentation . Does USM support serverless technologies? Serverless technologies such as ECS Fargate, EKS Fargate, and AWS Lambda are not currently supported. What operating systems does USM support? USM currently supports most Linux (4.14+) or CentOS/RHEL (8.0+) environments and Windows IIS-based services (Windows 2012 R2+). For more information please visit our documentation . Which programming languages and network protocols does USM support? USM is programming language-agnostic and currently supports containerized applications that communicate using HTTP and HTTPS (OpenSSL and GnuTLS are supported). For more information please visit our documentation . What is the difference between USM and Datadog APM? USM automatically discovers, maps, and catalogs your 1st- and 3rd-party services without requiring any redeployment and regardless of programming language. This allows you to gain instant visibility into their health metrics and dependencies, and quickly detect issues anywhere in your application. Datadog APM allows you to easily troubleshoot issues with distributed traces and code profiles that provide request- and code-level visibility for fast root-cause analysis and resolution. Can I purchase USM and APM on the same host? Yes. You can set up USM on all your Pro or Enterprise Infrastructure hosts and set up APM and distributed tracing on all or a subset of these hosts. This applies to both existing and new Datadog APM customers. How does billing work if I purchase USM and APM on the same host? If both USM and APM are purchased and/or installed on the same host, you will only pay the APM price, based on your APM plan. Are there other billing options? Annual, monthly, and hourly plans are available in combination with Infrastructure Monitoring. We can customize billing plans to meet your needs. For a detailed explanation of billing, please see our Billing FAQ or reach out to your account manager.
 Detect security threats with a real-time detection engine and built-in threat intelligence; conduct investigations and threat hunts across 12-months of security data.
 })" :class="selected_category == 'AWS LAMBDA' || selected_category == 'AWS' ? 'addon-group': ''"> 12-months analysis & retention
-5 Per GB analyzed
+5 Per GB analyzed****
 More than 800, and growing, out-of-the-box detection rules maintained by Datadog’s detection engineering experts
 Autonomously investigate security alerts with Bits Security Analyst**
 Logs are analyzed in real time for detection within seconds
 Threat hunt and investigate across 12-months of security data using our easy-to-use log search tools
 Reduce time to insight in complex cloud environments using our graph-based, entity-focused investigation tools
 Accelerate mean time to response with automation workflows***
-Cloud SIEM is billed annually or $ 7.50 on-demand
+*Cloud SIEM is billed annually or $ 7.50 on-demand
 **Includes allotment of 100 free monthly Bits Security Analyst investigations per 1 TB analyzed (minimum of 50 free monthly investigations)
 ***Workflows triggered from security findings and signals are free; workflows triggered by other events are billed separately
-Multi-Year/Volume discounts available (1.2B+ events/mo)
+****Logs ingestion is waived for logs that are analyzed by Cloud SIEM
 Detection & Prioritization
 Detect threats in seconds, not minutes or hours
 Out-of-the-box detection rules identifying potential malicious behavior

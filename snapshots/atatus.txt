@@ -31,14 +31,14 @@ What happens if I exceed my plan's request limit?
 If you exceed your plan's request limit, Atatus will notify you. You can then choose to upgrade your plan to accommodate the increased volume.
 Is support included in the APM pricing?
 Yes, Atatus includes support in all subscription plans, with priority support available for enterprise plans.
-Compare & Estimate Why teams switch to Atatus for predictable costs
-Avoid per-seat user fees, custom metrics overages, and surprise renewal bills. Estimate your ROI or compare Atatus side-by-side against legacy APM vendors.
-ROI & TCO Observability Value Calculator
-Estimate how much engineering time and cloud monitoring spend your team can save by consolidating APM, logs, RUM, and infra into Atatus.
-Open Value Calculator
-Pricing Breakdown Atatus vs Datadog vs New Relic Pricing
-See how host-based pricing with unlimited team seats compares against per-user licensing and complex ingestion tiers at 10, 50, and 200+ hosts.
-Read Pricing Guide
-15-Minute Switch Migrate from Datadog, New Relic or Dynatrace
-Drop-in OpenTelemetry and lightweight agent migration with zero downtime. Compare features side-by-side before you switch.
-vs Datadog vs New Relic vs Dynatrace
+Compare See how Atatus compares before you switch
+Every plan includes unlimited team members. Compare Atatus side by side with the tools teams most often move from.
+Datadog Datadog alternative
+How Atatus compares with Datadog on APM, logs, RUM and infrastructure monitoring.
+Compare with Datadog
+New Relic New Relic alternative
+How Atatus compares with New Relic on APM, logs, RUM and infrastructure monitoring.
+Compare with New Relic
+Dynatrace Dynatrace alternative
+How Atatus compares with Dynatrace on APM, logs, RUM and infrastructure monitoring.
+Compare with Dynatrace

@@ -64,6 +64,7 @@ Adaptive Metrics eliminates unused time series data through aggregation and card
 Watch Adaptive Metrics at work
 FAQ
 What is metrics billable series?
+What is the Metrics query fair use policy?
 Do you provide discounts for higher usage volumes?
 Logs
 Fully-managed log aggregation system powered by Grafana Loki. Only pay for data you use with the Adaptive Logs feature.
@@ -82,6 +83,7 @@ Adaptive Logs identifies commonly ingested log patterns and creates a set of cus
 Watch Adaptive Logs at work
 How do you define process, write, retain, and query?
 Do you offer retention greater than 30 days?
+What is the Logs query fair use policy?
 Do you offer discounts for higher usage?
 Traces
 Fully-managed, easy-to-use, highly-scalable, and cost-effective distributed tracing backend.
@@ -106,11 +108,15 @@ Gain application performance insights and reduce MTTR out of the box, with nativ
 Limited to 2,232 host hours per month
 $0.025 / host hour ($18/host) i
 Frontend Observability
-Fully-managed real user monitoring (RUM) that provides immediate, clear, actionable insights into the end user experience of web applications.
+Fully-managed real user monitoring (RUM) and session replay that provide immediate, actionable insights into the end user experience of web applications.
 Limited to 50k sessions per month
+Limited to 10k replay sessions per month
 $0.75 / 1k sessions i
+$2 per 1k replay sessions i
 50k sessions per month then pay as you go
+10k replay sessions per month then pay as you go
 What is a session?
+Is session replay available without Frontend Observability?
 Database Observability
 Gain deep visibility into database performance and query behavior out of the box, with correlation across your stack.
 Limited to 2,232 host hours (3 database hosts)
@@ -123,10 +129,10 @@ What counts as a database host?
 What telemetry costs should I expect?
 Grafana Assistant
 Your AI teammate for Grafana Cloud — ask questions, build dashboards, run investigations, and automate routine work, from Grafana, Slack, your terminal, or your pocket.
-Limited to 3 active AI users per month (40M tokens / user / mo) & 25M tokens per month for service account usage
+Limited to 3 active AI users per month (40M tokens / user / mo) & 25M tokens per month for system-initiated usage
 $20 / active AI user (includes 40M tokens per user) i
 $2 / 1M tokens (for additional tokens)
-3 active AI users per month (40M tokens / user / mo) & 25M tokens per month for service account usage, then pay as you go
+3 active AI users per month (40M tokens / user / mo) & 25M tokens per month for system-initiated usage, then pay as you go
 What is an active AI user?
 What consumes my tokens?
 What is the system-initiated usage?
@@ -145,10 +151,19 @@ What is an investigation?
 How are investigations billed?
 How many tokens does an investigation use?
 What is a token?
+Watchers
+Proactive agents that inspect your telemetry on a schedule, surface potential issues, and notify your contact points or launch an investigation when something needs attention.
+Watcher runs and calibrations draw from the system-initiated token pool (25M tokens per month)
+$2 / 1M tokens
+25M tokens per month for system-initiated usage, then pay as you go
+What is a watcher?
+How are watchers billed?
+How many tokens does a watcher use?
+Do investigations started by a watcher consume tokens?
 Agent Observability
 Out-of-the-box observability for AI agents and LLM applications — trace every generation, evaluate output quality, and enforce guardrails in production.
 Limited to 30k generations per month & 25M tokens per month for system-initiated usage (Evals & Guards)
-$1.50 / 1k generations
+$1.50 / 1k generations i
 $2 / 1M tokens (for Evals & Guards)
 30k generations per month & 25M tokens per month for system-initiated usage (Evals & Guards), then pay as you go
 What is a generation?

@@ -48,7 +48,7 @@ Enterprise
 200+
 Custom
 Talk to us →
-Prices in EUR, ex. VAT · 30-day money-back guarantee · cancel anytime
+Prices in EUR , ex. VAT · 30-day money-back guarantee · cancel anytime
 Why pay for six tools when one will do? Oh Dear replaces your uptime monitor, status page, SSL checker, broken-link crawler, DNS watcher, and cron monitor.
 One bill, one login.
 Why teams pick Oh Dear
@@ -61,7 +61,7 @@ Single sign-on, two-factor, and multi-user access are on every plan. Security is
 Boring, reliable, still here
 We&#039;ve been monitoring sites for years, for teams like HBO, Stanford, and Laravel.
 Everything's included. On every plan.
-No feature is locked behind a higher tier - not single sign-on, not two-factor, not unlimited users, status pages or notification destinations. The only thing that changes between plans is how many sites you monitor.
+No feature is locked behind a higher tier - not single sign-on, not two-factor, not unlimited users or status pages, and not alerts to as many places as you like. The only thing that changes between plans is how many sites you monitor.
 Website monitoring
 Uptime monitoring
 Broken links & mixed content
@@ -101,12 +101,10 @@ HBO Nordic
 Obsidian
 Laravel
 Fathom Analytics
-PHP 8
 Stanford University
 Takeaway.com
 IGN
 VRT NWS
-spatie
 For agencies
 Monitoring a whole roster of clients?
 Oh Dear is built to sit behind your agency, watching every client's sites without any of them ever knowing we're there. It's all in the standard plans, priced by how many sites you're watching. No agency tier, no per-client fees.
@@ -124,8 +122,8 @@ headers: {
 },
 body: JSON.stringify({
 url: this.url,
-'my_name_uH2WNQ9QvaWfUltc': '',
-'valid_from': 'eyJpdiI6IldhNTdNYjdNQ2pjK2VRLzkwUnFJZWc9PSIsInZhbHVlIjoiZm1NVFJEZ29WbUw4QkVxalBiR20rZz09IiwibWFjIjoiMTI3NWQyODU3ZTgyMTQ5M2Q0YzQzNWVlNGEwODhhYTlmZWEyMGFhNzI2NzQ1YTAxMWU0YWVhZWFlYmExOWQ3ZSIsInRhZyI6IiJ9',
+'my_name_zzOBdRHYxOnSvhD6': '',
+'valid_from': 'eyJpdiI6Ing2Z2pPVGROYzhRbld4bHdwVnI1OFE9PSIsInZhbHVlIjoiNkxmTTdPUmZuTmRzaVhRTGlBeGN0QT09IiwibWFjIjoiMmU5NmM3YmY2Mzc4ZmZlMTQwMDUyZGM5ZWFlODliMjUyYmYwYjQxM2I5ZDVjNDAzNzkxZThlN2RmNjkzMDkxOCIsInRhZyI6IiJ9',
 }),
 }).catch(() => null);
 this.loading = false;
@@ -174,40 +172,37 @@ It&#039;s very developer-friendly, plenty of customization is available and ther
 Very well-suited for developers, agencies, and businesses that prioritize performance and security.
 Sagar Nakul, Associate Director, Ascendion
 From a review rated 10/10.
-&ldquo;Oh Dear is a really nice monitoring tool! Just subscribed directly after the beta invite.&rdquo;
-Lukas Kämmerling
-First ever Oh Dear Customer
-It really is an all-in-one monitoring tool.
-Oh Dear combines many monitoring features into one tool. It even allows us to track custom metrics via custom Health Checks. It would be cool though to see snoozed notifications on the dashboard so that you do not forget to "unsnooze" them after fixing the issue.
-NW
-Nils Walter Lüpke
-Co-founder, Biotaktix
-Full-featured site monitoring for a reasonable price.
-Excellent, thoughtfully designed product created by a great team! Oh Dear has an awesome UI, and they have continued to add more and more features over the years. One remark, their crawler does not parse JavaScript, which means that one of my sites can&#039;t be crawled by Oh Dear. Oh Dear had way more features and a far superior UI than alternatives.
-Kevin Markam
-Founder, Data School
-It’s a truly great tool that I constant recommend. We migrated from a competitor and would do it again any time.
-It has an impressive variety of checks, ensuring you really are monitoring every little detail. On top of that you can implement custom checks. It also has great alerting settings with account and site granularity and fallbacks. You can even snooze alerts. The product is constantly evolving and improving. It occasionally takes a while to load, maybe related to the amount of sites we have.
+&ldquo;Never came across a monitoring tool as complete and easy to setup, it’s great and me and my team love it&rdquo;
 Franco Gilio
-Co-founder, publica.la
+CTO
+&ldquo;Oh Dear looks really good, it&#039;s fast, and it found some mixed content I had. 👌💯&rdquo;
+Nicolas Widart
+Creator of Asgard CMS
+Great tool, recommended!
+Very clean, good design. Very good features. There really is nothing that we don&#039;t like about Oh Dear. It&#039;s one of those set-and-forget tools that you configure once, and then you hope to not be notified by them. Super reliable, love all those various checks that I can set up for our domains.
+Peter Dyllick-Brenzinger
+Head of Product, Purple
 It&#039;s been great—I use it across multiple teams and works amazingly.
 Oh Dear offers us a simple reporting tool that has all the metrics we could ever need. It&#039;s a solid product that just keeps getting better over time.
 Ryan Scherler
 Developer, East Slope
-We’ve been using Oh Dear for a few years now and it has helped us get ahead of outages instead of hearing about it from customers.
-This has allowed us to let customers know we are on it before they can tell us. Monitoring sites helps us be proactive instead of waiting for support tickets to come in. We also monitor scheduled jobs and use the Slack integration to get notified when they are missed.
-Brandon Tanaka
-Director of Engineering, Integrated Rental Systems
-Brilliant site and error monitoring.
-We love being able to add a URL and have it instantly pull through uptime, performance, certificate checks etc. The integration into Laravel is great and the health monitoring, too. I don&#039;t use the status pages much, but I like knowing it&#039;s there for if a client asks. The downtime alerts have become invaluable, alerting me to an issue before a client spots it.
-Steve Edson
-Director, Spacestar Digital
-&ldquo;It took me 5 minutes to setup a status page for @FilmmusicDB and it just works. See for yourself: https://status.fmdb.net&rdquo;
-Marcus Stöhr
-Senior software developer
-&ldquo;Oh Dear detected an issue that our other uptime monitor did not!&rdquo;
-Casey Sprague
-Chief Technology Officer at thera-LINK
+&ldquo;Oh Dear allows us to always stay a step ahead of our customers regarding the performance and uptime of the website we develop. This builds trust that their application is in save hands with us.&rdquo;
+Niels Van Renselaar
+Co-Founder Underdock
+Really good monitoring tool!
+Going to have to persuade the boss if we can extend our package as there are now more than 10 sites we would like to add. Really simple to use, able to configure alerts where you want them, great stuff.
+Fred Bradley
+Developer, Cranleigh School
+&ldquo;DevOps is already a full-time job, and having Oh Dear monitor SSL is just one less thing to worry about. It&#039;s fast, detailed and easy to use.&rdquo;
+Neo Ighodaro
+CTO at Hotels.ng and organiser of Laravel Nigeria
+Great tool for tracking your site health!
+It&#039;s a great tool for keeping track of our sites and services health plus a bunch of other more in depth tests than they can run, like domain certificates. I think compared to other services pricing could be a little better, specifically when you are working with microservices or load balancing, so we need to track multiple endpoints or servers for the same site.
+Marco Rivadeneyra
+CTO, Binnacle
+It’s a truly great tool that I constant recommend. We migrated from a competitor and would do it again any time.
+It has an impressive variety of checks, ensuring you really are monitoring every little detail. On top of that you can implement custom checks. It also has great alerting settings with account and site granularity and fallbacks. You can even snooze alerts. The product is constantly evolving and improving. It occasionally takes a while to load, maybe related to the amount of sites we have.
+Co-founder, publica.la
 Show more
 Read every review
 &rarr;
@@ -231,7 +226,7 @@ More answers in the full FAQ
 Start monitoring instantly
 Start a free 10-day trial with no commitment. You're all set in less than a minute.
 (No credit card needed.)
-'my_name_6I2wgfHmuCSV5yqG': '',
-'valid_from': 'eyJpdiI6Ikp6UG1URGV6YnVNcmE1UDQ3blpSa3c9PSIsInZhbHVlIjoiQnJramZ5ektPRk95ZXh3VjQ4MUdyZz09IiwibWFjIjoiZTU4MWJjZGVkZTU3NzgwYjMwODUzZWYyMGMwOTY2Y2Y0NTcyZGM3OTYzNmY2OTYxODFlNmRjMTllNmI1Njg1NiIsInRhZyI6IiJ9',
+'my_name_r0lbUE18LzLWQ7aF': '',
+'valid_from': 'eyJpdiI6Img2anB5LzVDQWQ3aVlNYVFrUURWT3c9PSIsInZhbHVlIjoiNFhEbnBlMWthdUYwREczaEZhQkZHdz09IiwibWFjIjoiZmRhMmUzMGQyY2JlNDg5YmM0ZTFkMjY1ZTdjMjFkODg1NzY5M2FlNGY2NDM0NTQwM2I3MDhhN2RkNGEzZDFhZSIsInRhZyI6IiJ9',
 Not convinced yet? Need help?
 Get in touch via support@ohdear.app .
