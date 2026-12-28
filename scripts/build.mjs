@@ -584,7 +584,7 @@ if(bad.length){console.error(`Ops-leak guard: ${bad.length} internal note(s) in 
 for(const g of FLY.altAudit||[]){const v=byId[g.id],f=path.join(out,'guides',g.id+'-alternatives.html');if(!fs.existsSync(f)){bad.push(g.id+': page missing');continue}const s=fs.readFileSync(f,'utf8');
  if(/lower numeric paid_from|Lower stated paid_from/.test(s))bad.push(g.id+': old cross-unit wording');
  const m=s.match(/(\d+) states? a lower entry price in the same billing unit/);if(m&&Number(m[1])!==g.lowerIds.length)bad.push(`${g.id}: answer says ${m[1]} lower, recomputed ${g.lowerIds.length}`);
- for(const [,id,why] of s.matchAll(/<a href="\.\.\/vendors\/([a-z0-9-]+)"><b>[\s\S]*?<\/tr>/g).map(x=>[x[0],x[1],x[0]])){if(!/Lower entry price, same billing unit/.test(why))continue;const a=byId[id],pa=parsePrice(a?.paid_from),pv=parsePrice(v.paid_from);
+ for(const [,id,why] of [...s.matchAll(/<a href="\.\.\/vendors\/([a-z0-9-]+)"><b>[\s\S]*?<\/tr>/g)].map(x=>[x[0],x[1],x[0]])){if(!/Lower entry price, same billing unit/.test(why))continue;const a=byId[id],pa=parsePrice(a?.paid_from),pv=parsePrice(v.paid_from);
   if(!pa||!pv||pa.unit!==pv.unit||pa.cur!==pv.cur||pa.unit==='other'||a.paid_from_scope||!(pa.amount<pv.amount))bad.push(`${g.id}: ${id} (${a?.paid_from}) labelled lower than ${v.paid_from}`)}}
 if(bad.length){console.error(`Answer-box unit guard: ${bad.length} problem(s):\n`+bad.slice(0,20).join('\n'));process.exit(1)}console.log(`answer-box unit guard: ${(FLY.altAudit||[]).length} alternatives pages, 0 cross-unit "lower" claims`)}
 // Build guard (RT-20261031-32): Pro/home/vendor promises must stay literally true (no "every version", "the moment", "as they are prepared", "full snapshot history").
