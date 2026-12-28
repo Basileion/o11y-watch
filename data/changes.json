@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-28",
+    "vendor": "Cronitor (now Monitor.io)",
+    "type": "price change",
+    "summary": "cronitor.io/pricing now redirects to monitor.io/pricing, which says \"Cronitor is now Monitor.io.\" Business is \"$2 /monitor per month\" with \"Unlimited users\". The previous entry paid price on O11y Watch was \"$2/mo per monitor + $5/mo per user\". The free Hacker plan is still $0 with 5 monitors, 1 user, email and Slack alerts, and a basic status page. SSO and SCIM are listed as a $100/mo add-on. Read 2026-12-28.",
+    "source": "https://monitor.io/pricing"
+  },
+  {
     "date": "2026-12-11",
     "vendor": "ilert",
     "type": "correction",

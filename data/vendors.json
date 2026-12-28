@@ -276,18 +276,20 @@
  },
  {
   "id": "cronitor",
-  "name": "Cronitor",
+  "name": "Cronitor (now Monitor.io)",
   "type": "Cron / uptime monitoring",
-  "url": "https://cronitor.io/pricing",
+  "url": "https://monitor.io/pricing",
   "free_plan": "Free forever",
-  "free_tier": "5 monitors; email & Slack alerts; basic status page",
+  "free_tier": "5 monitors; 1 user; email & Slack alerts; basic status page",
   "has_free_tier": true,
-  "checked": "2026-11-07",
-  "paid_from": "$2/mo per monitor + $5/mo per user",
-  "pricing_model": "Per monitor + per user",
+  "checked": "2026-12-28",
+  "paid_from": "$2/mo per monitor",
+  "pricing_model": "Per monitor",
   "card_required": "not stated",
   "oss_self_host": "not stated",
-  "gotchas": [],
+  "gotchas": [
+   "Business includes unlimited users. SSO and SCIM are a $100/mo add-on."
+  ],
   "confidence": "verified"
  },
  {
